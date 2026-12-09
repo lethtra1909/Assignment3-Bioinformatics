@@ -1,0 +1,54 @@
+##gff-version 3
+# This output was generated with AUGUSTUS (version 3.5.0).
+# AUGUSTUS is a gene prediction tool written by M. Stanke (mario.stanke@uni-greifswald.de),
+# O. Keller, S. König, L. Gerischer, L. Romoth, Katharina Hoff, Henry Mehlan and Daniel Honsel.
+# Please cite: Mario Stanke, Mark Diekhans, Robert Baertsch, David Haussler (2008),
+# Using native and syntenically mapped cDNA alignments to improve de novo gene finding
+# Bioinformatics 24: 637-644, doi 10.1093/bioinformatics/btn013
+# No extrinsic information on sequences given.
+# Sources of extrinsic information: M RM 
+# Initializing the parameters using config directory /usr/share/augustus/config/ ...
+# human version. Using default transition matrix.
+# Looks like genomic_fasta/FBXW7_genomic.fasta is in fasta format.
+# We have hints for 0 sequences and for 0 of the sequences in the input set.
+#
+# ----- prediction on sequence number 1 (length = 215549, name = NC_000004.12:c152536092-152320544) -----
+#
+# Predicted genes for sequence number 1 on forward strand
+# start gene g1
+NC_000004.12:c152536092-152320544	AUGUSTUS	gene	83598	213212	1	+	.	ID=g1
+NC_000004.12:c152536092-152320544	AUGUSTUS	transcript	83598	213212	.	+	.	ID=g1.t1;Parent=g1
+NC_000004.12:c152536092-152320544	AUGUSTUS	start_codon	83598	83600	.	+	0	Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	83598	83671	.	+	0	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	87587	87641	.	+	1	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	124221	124790	.	+	0	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	185969	186051	.	+	0	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	189022	189163	.	+	1	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	203374	203497	.	+	0	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	205225	205361	.	+	2	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	206308	206421	.	+	0	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	207704	207885	.	+	0	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	209862	210009	.	+	1	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	211699	211909	.	+	0	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	CDS	212944	213212	.	+	2	ID=g1.t1.cds;Parent=g1.t1
+NC_000004.12:c152536092-152320544	AUGUSTUS	stop_codon	213210	213212	.	+	0	Parent=g1.t1
+# protein sequence = [MKMAKNWVLKITVKIQKHFILAILNHTSDQLQRLSIECPRQPKNVKTFASSDSLAKVQEVASWLLEMNQELLSVGSKR
+# RRTGGSLRGNPSSSQVDEEQMNRVVEEEQQQQLRQQEEEHTARNGEVVGVEPRPGGQNDSQQGQLEENNNRFISVDEDSSGNQEEQEEDEEHAGEQDE
+# EDEEEEEMDQESDDFDQSDDSSREDEHTHTNSVTNSSSIVDLPVHQLSSPFYTKTTKMKRKLDHGSEVRSFSLGKKPCKVSEYTSTTGLVPCSATPTT
+# FGDLRAANGQGQQRRRITSVQPPTGLQEWLKMFQLALYVLSFLEPKDLLQAAQTCRYWRILAEDNLLWREKCKEEGIDEPLHIKRRKVIKPGFIHSPW
+# KSAYIRQHRIDTNWRRGELKSPKVLKGHDDHVITCLQFCGNRIVSGSDDNTLKVWSAVTGKCLRTLVGHTGGVWSSQMRDNIIISGSTDRTLKVWNAE
+# TGECIHTLYGHTSTVRCMHLHEKRVVSGSRDATLRVWDIETGQCLHVLMGHVAAVRCVQYDGRRVVSGAYDFMFDGIHVVSGSLDTSIRVWDVETGNC
+# IHTLTGHQSLTSGMELKDNILVSGNADSTVKIWDIKTGQCLQTLQGPNKHQSAVTCLQFNKNFVITSSDDGTVKLWDLKTGEFIRNLVTLESGGSGGV
+# VWRIRASNTKLVCAVGSRNGTEETKLLVLDFDVDMK]
+# Evidence for and against this transcript:
+# % of transcript supported by hints (any source): 0
+# CDS exons: 0/12
+# CDS introns: 0/11
+# 5'UTR exons and introns: 0/0
+# 3'UTR exons and introns: 0/0
+# hint groups fully obeyed: 0
+# incompatible hint groups: 0
+# end gene g1
+###
+# command line:
+# augustus --species=human --strand=forward --genemodel=partial --gff3=on genomic_fasta/FBXW7_genomic.fasta
