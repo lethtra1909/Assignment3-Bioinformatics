@@ -1,0 +1,6 @@
+strand,frame,start,end,size_nt,size_aa,ORF,A1_size_aa,identical_to_A1
++,+1,73,576,504,167,ORF1,167,True
++,+1,604,1449,846,281,ORF2,290,False
++,+2,437,667,231,76,ORF3,76,True
+-,-2,893,705,189,62,ORF4,62,True
+-,-1,438,247,192,63,ORF5,63,True

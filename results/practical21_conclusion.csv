@@ -1,0 +1,6 @@
+ORF,length_aa,n_hits_E_lt_1e10,best_hit,organism,bitscore,evalue,identity_pct,query_cover_pct,verdict
+ORF1,167,100,MIO5456593.1 – L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.],Duodenibacillus sp.,330.0,1.07e-110,98.204,100.0,"True ORF (strong homology: E<1e-10, identity>=90%, coverage>=80%)"
+ORF2,290,100,MIO5456594.1 – glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,546.0,0.0,99.281,96.0,"True ORF (strong homology: E<1e-10, identity>=90%, coverage>=80%)"
+ORF3,76,0,—,—,,,,,Not a true ORF (no significant similarity in nr)
+ORF4,62,0,—,—,,,,,Not a true ORF (no significant similarity in nr)
+ORF5,63,0,—,—,,,,,Not a true ORF (no significant similarity in nr)

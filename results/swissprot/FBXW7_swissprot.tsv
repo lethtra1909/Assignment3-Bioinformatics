@@ -1,0 +1,275 @@
+qseqid	saccver	stitle	evalue	bitscore	length	pident	qcovs	qstart	qend	sstart	send	nident	gapopen	gaps	qlen	slen
+FBXW7	Q969H0	F-box/WD repeat-containing protein 7 OS=Homo sapiens OX=9606 GN=FBXW7 PE=1 SV=1	0.0	1041.0	707	89.958	91	67	702	1	707	636	2	71	702	707
+FBXW7	F1MNN4	F-box/WD repeat-containing protein 7 OS=Bos taurus OX=9913 GN=FBXW7 PE=1 SV=3	0.0	1028.0	707	87.836	91	67	702	1	706	621	3	72	702	706
+FBXW7	D3Z902	F-box/WD repeat-containing protein 7 OS=Rattus norvegicus OX=10116 GN=Fbxw7 PE=1 SV=2	0.0	1021.0	713	83.17	91	67	702	1	713	593	3	77	702	713
+FBXW7	Q8VBV4	F-box/WD repeat-containing protein 7 OS=Mus musculus OX=10090 GN=Fbxw7 PE=1 SV=2	0.0	1021.0	710	84.93	91	67	702	1	710	603	3	74	702	710
+FBXW7	Q9VZF4	F-box/WD repeat-containing protein 7 OS=Drosophila melanogaster OX=7227 GN=ago PE=1 SV=1	0.0	651.0	422	73.934	56	308	700	898	1319	312	2	29	702	1326
+FBXW7	Q93794	F-box/WD repeat-containing protein sel-10 OS=Caenorhabditis elegans OX=6239 GN=sel-10 PE=1 SV=3	1.88e-121	377.0	458	47.162	56	308	699	130	584	216	9	69	702	587
+FBXW7	Q61FW2	F-box/WD repeat-containing protein sel-10 OS=Caenorhabditis briggsae OX=6238 GN=sel-10 PE=3 SV=1	1.7500000000000001e-118	370.0	459	46.187	56	308	700	132	587	212	10	69	702	589
+FBXW7	P53699	Cell division control protein 4 OS=Candida albicans OX=5476 GN=CDC4 PE=3 SV=1	5.900000000000001e-56	206.0	467	30.407	56	307	697	220	678	142	12	84	702	684
+FBXW7	P39014	F-box protein MET30 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=MET30 PE=1 SV=1	3.96e-53	197.0	418	31.1	50	308	655	190	588	130	11	89	702	640
+FBXW7	P39014	F-box protein MET30 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=MET30 PE=1 SV=1	3.9e-12	73.2	198	26.263	50	390	576	410	592	52	6	26	702	640
+FBXW7	A0A2R8QFQ6	F-box and WD repeat domain-containing 11-A OS=Danio rerio OX=7955 GN=fbxw11a PE=2 SV=1	4.38e-53	195.0	373	29.491	51	296	649	144	493	110	7	42	702	562
+FBXW7	A0A2R8QFQ6	F-box and WD repeat domain-containing 11-A OS=Danio rerio OX=7955 GN=fbxw11a PE=2 SV=1	4.79e-25	113.0	171	29.825	51	485	655	263	419	51	1	14	702	562
+FBXW7	Q09990	F-box/WD repeat-containing protein lin-23 OS=Caenorhabditis elegans OX=6239 GN=lin-23 PE=1 SV=2	8.24e-53	197.0	315	34.921	45	343	649	160	455	110	7	27	702	665
+FBXW7	Q09990	F-box/WD repeat-containing protein lin-23 OS=Caenorhabditis elegans OX=6239 GN=lin-23 PE=1 SV=2	2.2e-34	143.0	270	32.222	45	386	603	247	501	87	4	67	702	665
+FBXW7	Q09990	F-box/WD repeat-containing protein lin-23 OS=Caenorhabditis elegans OX=6239 GN=lin-23 PE=1 SV=2	7e-27	120.0	177	32.203	45	485	661	225	387	57	1	14	702	665
+FBXW7	Q9UKB1	F-box/WD repeat-containing protein 11 OS=Homo sapiens OX=9606 GN=FBXW11 PE=1 SV=1	4.98e-52	192.0	361	29.363	49	308	649	130	473	106	6	36	702	542
+FBXW7	Q5SRY7	F-box/WD repeat-containing protein 11 OS=Mus musculus OX=10090 GN=Fbxw11 PE=1 SV=1	5.8999999999999995e-52	192.0	361	29.363	49	308	649	130	473	106	6	36	702	542
+FBXW7	A0A2R8RWN9	F-box and WD repeat domain-containing 11-B OS=Danio rerio OX=7955 GN=fbxw11b PE=2 SV=1	1.08e-51	191.0	373	29.491	50	296	649	116	465	110	7	42	702	534
+FBXW7	Q91854	Beta-TrCP OS=Xenopus laevis OX=8355 GN=fbxw1 PE=1 SV=1	2.48e-51	189.0	360	30.833	56	308	646	120	462	111	7	38	702	518
+FBXW7	Q91854	Beta-TrCP OS=Xenopus laevis OX=8355 GN=fbxw1 PE=1 SV=1	3.8100000000000003e-35	143.0	257	32.685	56	444	697	234	462	84	5	31	702	518
+FBXW7	Q91854	Beta-TrCP OS=Xenopus laevis OX=8355 GN=fbxw1 PE=1 SV=1	5.500000000000001e-35	143.0	270	32.963	56	386	603	257	511	89	4	67	702	518
+FBXW7	Q9Y297	F-box/WD repeat-containing protein 1A OS=Homo sapiens OX=9606 GN=BTRC PE=1 SV=1	1.61e-50	189.0	360	31.111	56	308	646	191	533	112	7	38	702	605
+FBXW7	Q9Y297	F-box/WD repeat-containing protein 1A OS=Homo sapiens OX=9606 GN=BTRC PE=1 SV=1	8.890000000000001e-35	143.0	270	32.593	56	386	603	328	582	88	4	67	702	605
+FBXW7	Q9Y297	F-box/WD repeat-containing protein 1A OS=Homo sapiens OX=9606 GN=BTRC PE=1 SV=1	1.18e-34	143.0	257	32.685	56	444	697	305	533	84	5	31	702	605
+FBXW7	Q3ULA2	F-box/WD repeat-containing protein 1A OS=Mus musculus OX=10090 GN=Btrc PE=1 SV=2	3.9e-50	188.0	360	30.833	56	308	646	191	533	111	7	38	702	605
+FBXW7	Q3ULA2	F-box/WD repeat-containing protein 1A OS=Mus musculus OX=10090 GN=Btrc PE=1 SV=2	2.64e-34	142.0	270	32.222	56	386	603	328	582	87	4	67	702	605
+FBXW7	Q3ULA2	F-box/WD repeat-containing protein 1A OS=Mus musculus OX=10090 GN=Btrc PE=1 SV=2	4.39e-34	141.0	259	32.046	56	442	697	303	533	83	5	31	702	605
+FBXW7	Q3ULA2	F-box/WD repeat-containing protein 1A OS=Mus musculus OX=10090 GN=Btrc PE=1 SV=2	5.14e-14	79.3	172	29.07	56	395	517	420	590	50	2	50	702	605
+FBXW7	P87053	F-box/WD repeat-containing protein pof1 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pof1 PE=1 SV=1	7.76e-50	187.0	403	30.769	49	308	645	116	500	124	10	83	702	605
+FBXW7	P87053	F-box/WD repeat-containing protein pof1 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pof1 PE=1 SV=1	9.51e-15	81.6	142	31.69	49	512	652	262	386	45	3	18	702	605
+FBXW7	P87053	F-box/WD repeat-containing protein pof1 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pof1 PE=1 SV=1	7.55e-12	72.4	103	38.835	49	405	507	437	537	40	1	2	702	605
+FBXW7	C5FP68	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Arthroderma otae (strain ATCC MYA-4605 / CBS 113480) OX=554155 GN=sconB PE=3 SV=1	1.0999999999999999e-48	185.0	459	27.015	48	308	647	221	673	124	10	125	702	674
+FBXW7	D4AM37	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371) OX=663331 GN=sconB PE=3 SV=1	1.18e-45	176.0	426	29.812	53	308	678	204	608	127	12	76	702	663
+FBXW7	D4AM37	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371) OX=663331 GN=sconB PE=3 SV=1	9.33e-14	78.6	96	36.458	53	415	510	567	662	35	0	0	702	663
+FBXW7	D4AM37	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371) OX=663331 GN=sconB PE=3 SV=1	9.9e-13	75.1	112	33.036	53	493	604	565	662	37	1	14	702	663
+FBXW7	D4D8P3	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Trichophyton verrucosum (strain HKI 0517) OX=663202 GN=sconB PE=3 SV=1	1.4099999999999998e-45	176.0	426	29.812	53	308	678	204	608	127	12	76	702	663
+FBXW7	D4D8P3	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Trichophyton verrucosum (strain HKI 0517) OX=663202 GN=sconB PE=3 SV=1	9.17e-14	78.6	96	36.458	53	415	510	567	662	35	0	0	702	663
+FBXW7	D4D8P3	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Trichophyton verrucosum (strain HKI 0517) OX=663202 GN=sconB PE=3 SV=1	9.16e-13	75.5	112	33.036	53	493	604	565	662	37	1	14	702	663
+FBXW7	P07834	Cell division control protein 4 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=CDC4 PE=1 SV=2	2.5899999999999998e-45	176.0	474	27.215	56	307	697	280	743	129	15	93	702	779
+FBXW7	B6Q4Z5	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Talaromyces marneffei (strain ATCC 18224 / CBS 334.59 / QM 7333) OX=441960 GN=sconB PE=3 SV=1	3.49e-45	175.0	352	31.818	39	371	647	313	659	112	7	80	702	660
+FBXW7	O14170	WD repeat-containing protein pop2 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pop2 PE=1 SV=1	3.5399999999999996e-45	175.0	360	30.556	43	402	697	351	698	110	7	76	702	703
+FBXW7	O14170	WD repeat-containing protein pop2 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pop2 PE=1 SV=1	1.41e-17	90.9	184	29.348	43	397	539	503	685	54	3	42	702	703
+FBXW7	Q09855	F-box/WD repeat-containing protein pof11 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pof11 PE=1 SV=2	2.09e-44	170.0	397	27.456	49	308	650	79	460	109	10	69	702	506
+FBXW7	Q09855	F-box/WD repeat-containing protein pof11 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pof11 PE=1 SV=2	1.8e-18	92.8	173	29.48	49	396	566	342	500	51	4	16	702	506
+FBXW7	B8M7Q5	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Talaromyces stipitatus (strain ATCC 10500 / CBS 375.48 / QM 6759 / NRRL 1006) OX=441959 GN=sconB PE=3 SV=1	2.83e-44	172.0	352	31.818	42	371	647	320	666	112	7	80	702	667
+FBXW7	B8M7Q5	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Talaromyces stipitatus (strain ATCC 10500 / CBS 375.48 / QM 6759 / NRRL 1006) OX=441959 GN=sconB PE=3 SV=1	8.23e-13	75.5	103	38.835	42	566	667	338	433	40	3	8	702	667
+FBXW7	Q00808	Vegetative incompatibility protein HET-E-1 OS=Podospora anserina OX=2587412 GN=HET-E1 PE=4 SV=1	5.93e-44	174.0	332	35.241	43	395	687	835	1158	117	10	47	702	1356
+FBXW7	Q00808	Vegetative incompatibility protein HET-E-1 OS=Podospora anserina OX=2587412 GN=HET-E1 PE=4 SV=1	2.0499999999999998e-42	169.0	309	33.657	43	386	655	952	1257	104	8	42	702	1356
+FBXW7	Q00808	Vegetative incompatibility protein HET-E-1 OS=Podospora anserina OX=2587412 GN=HET-E1 PE=4 SV=1	3.97e-38	156.0	238	36.975	43	412	643	1063	1284	88	5	22	702	1356
+FBXW7	A1C7E4	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus clavatus (strain ATCC 1007 / CBS 513.65 / DSM 816 / NCTC 3887 / NRRL 1 / QM 1276 / 107) OX=344612 GN=sconB PE=3 SV=1	1.3099999999999999e-42	168.0	366	30.601	43	369	648	340	700	112	7	91	702	700
+FBXW7	A1C7E4	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus clavatus (strain ATCC 1007 / CBS 513.65 / DSM 816 / NCTC 3887 / NRRL 1 / QM 1276 / 107) OX=344612 GN=sconB PE=3 SV=1	1.55e-13	77.8	103	38.835	43	566	667	360	455	40	3	8	702	700
+FBXW7	Q8YRI1	Uncharacterized WD repeat-containing protein alr3466 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr3466 PE=4 SV=1	1.57e-42	170.0	280	35.357	43	386	655	891	1154	99	8	26	702	1526
+FBXW7	Q8YRI1	Uncharacterized WD repeat-containing protein alr3466 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr3466 PE=4 SV=1	2.33e-41	166.0	252	36.508	43	412	655	1254	1490	92	6	23	702	1526
+FBXW7	Q8YRI1	Uncharacterized WD repeat-containing protein alr3466 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr3466 PE=4 SV=1	4.01e-39	159.0	311	32.476	43	386	687	1185	1475	101	8	29	702	1526
+FBXW7	Q8YRI1	Uncharacterized WD repeat-containing protein alr3466 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr3466 PE=4 SV=1	6.740000000000001e-37	152.0	280	32.857	43	412	667	876	1140	92	7	39	702	1526
+FBXW7	Q8YRI1	Uncharacterized WD repeat-containing protein alr3466 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr3466 PE=4 SV=1	8.200000000000001e-37	152.0	277	31.769	43	412	650	1086	1359	88	7	41	702	1526
+FBXW7	Q8YRI1	Uncharacterized WD repeat-containing protein alr3466 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr3466 PE=4 SV=1	5.17e-34	143.0	214	35.514	43	412	619	1296	1497	76	4	18	702	1526
+FBXW7	Q8YRI1	Uncharacterized WD repeat-containing protein alr3466 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr3466 PE=4 SV=1	8.600000000000001e-29	127.0	210	35.714	43	383	584	1305	1501	75	6	21	702	1526
+FBXW7	Q8YRI1	Uncharacterized WD repeat-containing protein alr3466 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr3466 PE=4 SV=1	1.06e-11	72.4	113	37.168	43	542	650	872	981	42	3	7	702	1526
+FBXW7	Q0CY32	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus terreus (strain NIH 2624 / FGSC A1156) OX=341663 GN=sconB PE=3 SV=1	1.79e-42	167.0	366	30.601	40	369	648	313	673	112	7	91	702	673
+FBXW7	Q4X0A9	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) OX=330879 GN=sconB PE=3 SV=1	4.01e-42	166.0	366	30.328	40	369	648	336	696	111	7	91	702	696
+FBXW7	B0XTS1	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus fumigatus (strain CBS 144.89 / FGSC A1163 / CEA10) OX=451804 GN=sconB PE=3 SV=1	4.01e-42	166.0	366	30.328	40	369	648	336	696	111	7	91	702	696
+FBXW7	B8NGT5	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus flavus (strain ATCC 200026 / FGSC A1120 / IAM 13836 / NRRL 3357 / JCM 12722 / SRRC 167) OX=332952 GN=sconB PE=3 SV=1	4.9299999999999993e-42	166.0	363	31.129	40	369	647	348	705	113	7	89	702	706
+FBXW7	Q2UFN8	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus oryzae (strain ATCC 42149 / RIB 40) OX=510516 GN=sconB PE=3 SV=1	5.32e-42	166.0	363	31.129	40	369	647	347	704	113	7	89	702	705
+FBXW7	A1DHW6	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus fischeri (strain ATCC 1020 / DSM 3700 / CBS 544.65 / FGSC A1164 / JCM 1740 / NRRL 181 / WB 181) OX=331117 GN=sconB PE=3 SV=1	5.979999999999999e-42	166.0	366	30.328	40	369	648	329	689	111	7	91	702	689
+FBXW7	Q00659	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) OX=227321 GN=sconB PE=3 SV=2	2.44e-41	164.0	366	30.328	40	369	648	318	678	111	7	91	702	678
+FBXW7	P90648	Myosin heavy chain kinase B OS=Dictyostelium discoideum OX=44689 GN=mhkB PE=1 SV=1	4.71e-40	160.0	271	35.424	39	391	659	451	699	96	6	24	702	732
+FBXW7	P90648	Myosin heavy chain kinase B OS=Dictyostelium discoideum OX=44689 GN=mhkB PE=1 SV=1	1.06e-37	153.0	262	32.824	39	385	644	486	729	86	4	20	702	732
+FBXW7	P90648	Myosin heavy chain kinase B OS=Dictyostelium discoideum OX=44689 GN=mhkB PE=1 SV=1	3.08e-21	102.0	184	33.696	39	468	648	447	611	62	5	22	702	732
+FBXW7	Q5BK30	Dynein assembly factor with WD repeat domains 1 OS=Rattus norvegicus OX=10116 GN=Daw1 PE=2 SV=1	7.81e-40	155.0	301	30.565	37	395	655	86	383	92	8	43	702	415
+FBXW7	Q5BK30	Dynein assembly factor with WD repeat domains 1 OS=Rattus norvegicus OX=10116 GN=Daw1 PE=2 SV=1	2.45e-19	94.7	151	37.086	37	415	561	276	414	56	4	16	702	415
+FBXW7	Q5BK30	Dynein assembly factor with WD repeat domains 1 OS=Rattus norvegicus OX=10116 GN=Daw1 PE=2 SV=1	1.26e-18	92.4	165	31.515	37	496	656	108	258	52	4	18	702	415
+FBXW7	A2QCU8	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus niger (strain ATCC MYA-4892 / CBS 513.88 / FGSC A1513) OX=425011 GN=sconB PE=3 SV=1	3.23e-39	157.0	366	28.689	40	369	648	310	670	105	7	91	702	670
+FBXW7	Q8N136	Dynein assembly factor with WD repeat domains 1 OS=Homo sapiens OX=9606 GN=DAW1 PE=1 SV=1	9.14e-39	152.0	301	30.233	39	395	655	86	383	91	8	43	702	415
+FBXW7	Q8N136	Dynein assembly factor with WD repeat domains 1 OS=Homo sapiens OX=9606 GN=DAW1 PE=1 SV=1	2.56e-36	145.0	300	30.667	39	386	644	119	414	92	9	45	702	415
+FBXW7	Q8N136	Dynein assembly factor with WD repeat domains 1 OS=Homo sapiens OX=9606 GN=DAW1 PE=1 SV=1	2.04e-18	91.7	165	31.515	39	496	656	108	258	52	4	18	702	415
+FBXW7	Q498M4	WD repeat-containing protein 5 OS=Rattus norvegicus OX=10116 GN=Wdr5 PE=1 SV=1	2.69e-38	148.0	275	32.364	39	397	655	41	297	89	10	34	702	334
+FBXW7	Q498M4	WD repeat-containing protein 5 OS=Rattus norvegicus OX=10116 GN=Wdr5 PE=1 SV=1	5.48e-22	101.0	186	30.108	39	477	656	40	210	56	5	21	702	334
+FBXW7	Q498M4	WD repeat-containing protein 5 OS=Rattus norvegicus OX=10116 GN=Wdr5 PE=1 SV=1	5e-13	74.3	191	27.225	39	386	525	114	304	52	4	51	702	334
+FBXW7	P61965	WD repeat-containing protein 5 OS=Mus musculus OX=10090 GN=Wdr5 PE=1 SV=1	2.69e-38	148.0	275	32.364	39	397	655	41	297	89	10	34	702	334
+FBXW7	P61965	WD repeat-containing protein 5 OS=Mus musculus OX=10090 GN=Wdr5 PE=1 SV=1	5.48e-22	101.0	186	30.108	39	477	656	40	210	56	5	21	702	334
+FBXW7	P61965	WD repeat-containing protein 5 OS=Mus musculus OX=10090 GN=Wdr5 PE=1 SV=1	5e-13	74.3	191	27.225	39	386	525	114	304	52	4	51	702	334
+FBXW7	P61964	WD repeat-containing protein 5 OS=Homo sapiens OX=9606 GN=WDR5 PE=1 SV=1	2.69e-38	148.0	275	32.364	39	397	655	41	297	89	10	34	702	334
+FBXW7	P61964	WD repeat-containing protein 5 OS=Homo sapiens OX=9606 GN=WDR5 PE=1 SV=1	5.48e-22	101.0	186	30.108	39	477	656	40	210	56	5	21	702	334
+FBXW7	P61964	WD repeat-containing protein 5 OS=Homo sapiens OX=9606 GN=WDR5 PE=1 SV=1	5e-13	74.3	191	27.225	39	386	525	114	304	52	4	51	702	334
+FBXW7	D3Z7A5	Dynein assembly factor with WD repeat domains 1 OS=Mus musculus OX=10090 GN=Daw1 PE=2 SV=1	2.98e-38	150.0	301	30.233	39	395	655	86	383	91	8	43	702	415
+FBXW7	D3Z7A5	Dynein assembly factor with WD repeat domains 1 OS=Mus musculus OX=10090 GN=Daw1 PE=2 SV=1	3.65e-36	144.0	300	31.0	39	386	644	119	414	93	9	45	702	415
+FBXW7	D3Z7A5	Dynein assembly factor with WD repeat domains 1 OS=Mus musculus OX=10090 GN=Daw1 PE=2 SV=1	1.23e-18	92.4	165	31.515	39	496	656	108	258	52	4	18	702	415
+FBXW7	Q2KIG2	WD repeat-containing protein 5 OS=Bos taurus OX=9913 GN=WDR5 PE=2 SV=1	3.44e-38	148.0	275	32.364	39	397	655	41	297	89	10	34	702	334
+FBXW7	Q2KIG2	WD repeat-containing protein 5 OS=Bos taurus OX=9913 GN=WDR5 PE=2 SV=1	5.96e-22	101.0	186	30.108	39	477	656	40	210	56	5	21	702	334
+FBXW7	Q2KIG2	WD repeat-containing protein 5 OS=Bos taurus OX=9913 GN=WDR5 PE=2 SV=1	5.73e-13	74.3	191	27.225	39	386	525	114	304	52	4	51	702	334
+FBXW7	Q0P593	Dynein assembly factor with WD repeat domains 1 OS=Bos taurus OX=9913 GN=DAW1 PE=2 SV=1	4.19e-38	150.0	301	29.9	40	395	655	86	383	90	8	43	702	415
+FBXW7	Q0P593	Dynein assembly factor with WD repeat domains 1 OS=Bos taurus OX=9913 GN=DAW1 PE=2 SV=1	9.78e-20	95.9	240	30.0	40	373	561	188	414	72	9	64	702	415
+FBXW7	Q0P593	Dynein assembly factor with WD repeat domains 1 OS=Bos taurus OX=9913 GN=DAW1 PE=2 SV=1	1.36e-19	95.5	165	32.121	40	496	656	108	258	53	4	18	702	415
+FBXW7	Q8YTC2	Uncharacterized WD repeat-containing protein alr2800 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr2800 PE=4 SV=1	5.87e-38	155.0	301	34.884	39	395	655	762	1058	105	9	44	702	1258
+FBXW7	Q8YTC2	Uncharacterized WD repeat-containing protein alr2800 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr2800 PE=4 SV=1	3.5000000000000004e-32	137.0	281	32.384	39	385	655	964	1226	91	10	28	702	1258
+FBXW7	Q8YTC2	Uncharacterized WD repeat-containing protein alr2800 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr2800 PE=4 SV=1	1.2900000000000001e-31	135.0	244	34.016	39	415	650	951	1179	83	6	23	702	1258
+FBXW7	Q8YTC2	Uncharacterized WD repeat-containing protein alr2800 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr2800 PE=4 SV=1	1.8900000000000001e-31	135.0	269	31.227	39	395	655	888	1142	84	7	22	702	1258
+FBXW7	Q8YTC2	Uncharacterized WD repeat-containing protein alr2800 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr2800 PE=4 SV=1	2.82e-29	128.0	218	33.945	39	412	619	1032	1233	74	6	26	702	1258
+FBXW7	Q8YTC2	Uncharacterized WD repeat-containing protein alr2800 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr2800 PE=4 SV=1	1e-28	127.0	252	32.143	39	412	655	654	890	81	6	23	702	1258
+FBXW7	Q8YTC2	Uncharacterized WD repeat-containing protein alr2800 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr2800 PE=4 SV=1	2.2e-24	113.0	195	34.872	39	395	584	1056	1237	68	5	18	702	1258
+FBXW7	Q3Y8L7	Dynein assembly factor with WD repeat domains 1 OS=Chlamydomonas reinhardtii OX=3055 GN=DAW1 PE=1 SV=1	8.87e-38	149.0	317	31.546	44	353	659	54	347	100	8	33	702	446
+FBXW7	Q3Y8L7	Dynein assembly factor with WD repeat domains 1 OS=Chlamydomonas reinhardtii OX=3055 GN=DAW1 PE=1 SV=1	5.67e-37	147.0	289	35.294	44	397	644	132	416	102	10	45	702	446
+FBXW7	Q3Y8L7	Dynein assembly factor with WD repeat domains 1 OS=Chlamydomonas reinhardtii OX=3055 GN=DAW1 PE=1 SV=1	1.22e-17	89.7	177	32.203	44	396	567	258	422	57	5	17	702	446
+FBXW7	P87060	WD repeat-containing protein pop1 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pop1 PE=1 SV=1	1.4e-37	153.0	463	25.918	55	313	685	312	760	120	15	104	702	775
+FBXW7	P87060	WD repeat-containing protein pop1 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pop1 PE=1 SV=1	1.33e-17	90.9	287	24.739	55	449	698	413	689	71	7	47	702	775
+FBXW7	Q5FWQ6	Dynein assembly factor with WD repeat domains 1 OS=Xenopus laevis OX=8355 GN=daw1 PE=2 SV=1	1.43e-37	148.0	281	30.605	40	412	655	104	383	86	6	38	702	415
+FBXW7	Q5FWQ6	Dynein assembly factor with WD repeat domains 1 OS=Xenopus laevis OX=8355 GN=daw1 PE=2 SV=1	2.29e-17	88.6	240	26.667	40	373	561	188	414	64	7	64	702	415
+FBXW7	Q5FWQ6	Dynein assembly factor with WD repeat domains 1 OS=Xenopus laevis OX=8355 GN=daw1 PE=2 SV=1	3.03e-14	79.0	114	34.211	40	542	650	100	210	39	3	8	702	415
+FBXW7	Q6P2Y2	Dynein assembly factor with WD repeat domains 1 OS=Xenopus tropicalis OX=8364 GN=daw1 PE=2 SV=1	2.1900000000000002e-37	148.0	281	30.249	40	412	655	104	383	85	6	38	702	415
+FBXW7	Q6P2Y2	Dynein assembly factor with WD repeat domains 1 OS=Xenopus tropicalis OX=8364 GN=daw1 PE=2 SV=1	1.58e-16	85.9	240	25.833	40	373	561	188	414	62	7	64	702	415
+FBXW7	Q6P2Y2	Dynein assembly factor with WD repeat domains 1 OS=Xenopus tropicalis OX=8364 GN=daw1 PE=2 SV=1	1.47e-14	80.1	114	34.211	40	542	650	100	210	39	3	8	702	415
+FBXW7	Q6P2Y2	Dynein assembly factor with WD repeat domains 1 OS=Xenopus tropicalis OX=8364 GN=daw1 PE=2 SV=1	1.6e-13	76.6	144	32.639	40	372	507	271	414	47	5	8	702	415
+FBXW7	Q86VZ2	WD repeat-containing protein 5B OS=Homo sapiens OX=9606 GN=WDR5B PE=1 SV=1	4.69e-37	144.0	271	33.21	39	386	644	68	326	90	8	24	702	330
+FBXW7	Q86VZ2	WD repeat-containing protein 5B OS=Homo sapiens OX=9606 GN=WDR5B PE=1 SV=1	1.26e-33	135.0	275	30.909	39	397	655	37	293	85	10	34	702	330
+FBXW7	Q86VZ2	WD repeat-containing protein 5B OS=Homo sapiens OX=9606 GN=WDR5B PE=1 SV=1	1.7500000000000002e-32	131.0	227	33.04	39	433	653	34	246	75	5	20	702	330
+FBXW7	Q86VZ2	WD repeat-containing protein 5B OS=Homo sapiens OX=9606 GN=WDR5B PE=1 SV=1	2.72e-20	96.3	186	30.645	39	477	656	36	206	57	5	21	702	330
+FBXW7	Q4V8C4	WD repeat-containing protein 5B OS=Rattus norvegicus OX=10116 GN=Wdr5b PE=2 SV=1	6.690000000000001e-37	144.0	271	32.472	38	386	644	66	324	88	8	24	702	328
+FBXW7	Q4V8C4	WD repeat-containing protein 5B OS=Rattus norvegicus OX=10116 GN=Wdr5b PE=2 SV=1	1.46e-35	140.0	273	31.502	38	397	655	35	291	86	10	30	702	328
+FBXW7	Q4V8C4	WD repeat-containing protein 5B OS=Rattus norvegicus OX=10116 GN=Wdr5b PE=2 SV=1	2.52e-33	134.0	225	33.778	38	437	653	34	244	76	6	22	702	328
+FBXW7	Q5M786	WD repeat-containing protein 5 OS=Xenopus tropicalis OX=8364 GN=wdr5 PE=2 SV=1	7.9e-37	144.0	275	32.0	39	397	655	41	297	88	10	34	702	334
+FBXW7	Q5M786	WD repeat-containing protein 5 OS=Xenopus tropicalis OX=8364 GN=wdr5 PE=2 SV=1	6.92e-22	100.0	186	30.108	39	477	656	40	210	56	5	21	702	334
+FBXW7	Q5M786	WD repeat-containing protein 5 OS=Xenopus tropicalis OX=8364 GN=wdr5 PE=2 SV=1	5.48e-12	71.2	191	26.702	39	386	525	114	304	51	4	51	702	334
+FBXW7	Q9V3J8	Protein will die slowly OS=Drosophila melanogaster OX=7227 GN=wds PE=1 SV=1	1.6200000000000002e-36	144.0	275	32.727	39	397	655	68	324	90	10	34	702	361
+FBXW7	Q9V3J8	Protein will die slowly OS=Drosophila melanogaster OX=7227 GN=wds PE=1 SV=1	9.31e-35	139.0	273	31.868	39	386	644	99	357	87	7	28	702	361
+FBXW7	Q9V3J8	Protein will die slowly OS=Drosophila melanogaster OX=7227 GN=wds PE=1 SV=1	3.08e-20	96.7	186	29.57	39	477	656	67	237	55	5	21	702	361
+FBXW7	Q5RE95	WD repeat-containing protein 5B OS=Pongo abelii OX=9601 PE=2 SV=1	1.72e-36	143.0	243	34.568	37	413	644	96	326	84	7	23	702	330
+FBXW7	Q5RE95	WD repeat-containing protein 5B OS=Pongo abelii OX=9601 PE=2 SV=1	6.8799999999999994e-34	135.0	275	31.273	37	397	655	37	293	86	10	34	702	330
+FBXW7	Q5RE95	WD repeat-containing protein 5B OS=Pongo abelii OX=9601 PE=2 SV=1	2.73e-32	131.0	227	33.04	37	433	653	34	246	75	5	20	702	330
+FBXW7	Q5RE95	WD repeat-containing protein 5B OS=Pongo abelii OX=9601 PE=2 SV=1	7.05e-20	94.7	186	30.108	37	477	656	36	206	56	5	21	702	330
+FBXW7	Q1LV15	Dynein assembly factor with WD repeat domains 1 OS=Danio rerio OX=7955 GN=daw1 PE=1 SV=2	2.13e-36	145.0	281	32.028	40	412	655	104	383	90	8	38	702	415
+FBXW7	Q1LV15	Dynein assembly factor with WD repeat domains 1 OS=Danio rerio OX=7955 GN=daw1 PE=1 SV=2	3.6800000000000003e-32	132.0	323	29.721	40	375	644	111	414	96	10	72	702	415
+FBXW7	Q1LV15	Dynein assembly factor with WD repeat domains 1 OS=Danio rerio OX=7955 GN=daw1 PE=1 SV=2	2.88e-25	112.0	239	29.707	40	373	601	188	414	71	6	22	702	415
+FBXW7	Q1LV15	Dynein assembly factor with WD repeat domains 1 OS=Danio rerio OX=7955 GN=daw1 PE=1 SV=2	5.18e-14	78.2	120	33.333	40	542	656	100	216	40	3	8	702	415
+FBXW7	Q4R8E7	Dynein assembly factor with WD repeat domains 1 OS=Macaca fascicularis OX=9541 GN=DAW1 PE=2 SV=1	7.02e-36	143.0	281	30.605	39	386	655	119	383	86	8	27	702	415
+FBXW7	Q4R8E7	Dynein assembly factor with WD repeat domains 1 OS=Macaca fascicularis OX=9541 GN=DAW1 PE=2 SV=1	1.12e-17	89.7	213	30.047	39	397	561	215	414	64	7	61	702	415
+FBXW7	Q4R8E7	Dynein assembly factor with WD repeat domains 1 OS=Macaca fascicularis OX=9541 GN=DAW1 PE=2 SV=1	3.32e-17	88.2	127	35.433	39	386	507	288	414	45	3	5	702	415
+FBXW7	Q4R8E7	Dynein assembly factor with WD repeat domains 1 OS=Macaca fascicularis OX=9541 GN=DAW1 PE=2 SV=1	6.77e-17	87.0	165	30.909	39	496	656	108	258	51	4	18	702	415
+FBXW7	Q90ZL4	Lissencephaly-1 homolog OS=Xenopus laevis OX=8355 GN=pafah1b1 PE=2 SV=3	7.05e-36	143.0	270	34.074	37	395	647	144	410	92	7	20	702	410
+FBXW7	Q90ZL4	Lissencephaly-1 homolog OS=Xenopus laevis OX=8355 GN=pafah1b1 PE=2 SV=3	2.0100000000000002e-32	133.0	269	32.714	37	415	655	123	376	88	7	43	702	410
+FBXW7	Q90ZL4	Lissencephaly-1 homolog OS=Xenopus laevis OX=8355 GN=pafah1b1 PE=2 SV=3	4.93e-24	108.0	230	28.696	37	453	656	121	335	66	5	41	702	410
+FBXW7	Q6NZH4	Lissencephaly-1 homolog OS=Xenopus tropicalis OX=8364 GN=pafah1b1 PE=2 SV=3	1.21e-35	142.0	270	33.704	37	395	647	144	410	91	7	20	702	410
+FBXW7	Q6NZH4	Lissencephaly-1 homolog OS=Xenopus tropicalis OX=8364 GN=pafah1b1 PE=2 SV=3	5.12e-33	135.0	269	33.086	37	415	655	123	376	89	7	43	702	410
+FBXW7	Q6NZH4	Lissencephaly-1 homolog OS=Xenopus tropicalis OX=8364 GN=pafah1b1 PE=2 SV=3	8.419999999999999e-24	108.0	230	28.261	37	453	656	121	335	65	5	41	702	410
+FBXW7	Q9D7H2	WD repeat-containing protein 5B OS=Mus musculus OX=10090 GN=Wdr5b PE=1 SV=1	1.9400000000000002e-35	140.0	243	33.333	38	413	644	94	324	81	7	23	702	328
+FBXW7	Q9D7H2	WD repeat-containing protein 5B OS=Mus musculus OX=10090 GN=Wdr5b PE=1 SV=1	5.02e-35	139.0	275	31.636	38	397	655	35	291	87	11	34	702	328
+FBXW7	Q9D7H2	WD repeat-containing protein 5B OS=Mus musculus OX=10090 GN=Wdr5b PE=1 SV=1	1.4000000000000001e-33	134.0	225	34.222	38	437	653	34	244	77	6	22	702	328
+FBXW7	Q9D7H2	WD repeat-containing protein 5B OS=Mus musculus OX=10090 GN=Wdr5b PE=1 SV=1	2.31e-24	108.0	231	31.602	38	386	601	108	324	73	8	29	702	328
+FBXW7	P63004	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Rattus norvegicus OX=10116 GN=Pafah1b1 PE=1 SV=2	4.28e-35	141.0	270	33.704	37	395	647	144	410	91	7	20	702	410
+FBXW7	P63004	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Rattus norvegicus OX=10116 GN=Pafah1b1 PE=1 SV=2	1.25e-32	134.0	269	33.086	37	415	655	123	376	89	7	43	702	410
+FBXW7	P63004	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Rattus norvegicus OX=10116 GN=Pafah1b1 PE=1 SV=2	1.0099999999999999e-24	110.0	230	29.13	37	453	656	121	335	67	5	41	702	410
+FBXW7	P63005	Platelet-activating factor acetylhydrolase IB subunit beta OS=Mus musculus OX=10090 GN=Pafah1b1 PE=1 SV=2	4.28e-35	141.0	270	33.704	37	395	647	144	410	91	7	20	702	410
+FBXW7	P63005	Platelet-activating factor acetylhydrolase IB subunit beta OS=Mus musculus OX=10090 GN=Pafah1b1 PE=1 SV=2	1.25e-32	134.0	269	33.086	37	415	655	123	376	89	7	43	702	410
+FBXW7	P63005	Platelet-activating factor acetylhydrolase IB subunit beta OS=Mus musculus OX=10090 GN=Pafah1b1 PE=1 SV=2	1.0099999999999999e-24	110.0	230	29.13	37	453	656	121	335	67	5	41	702	410
+FBXW7	B0LSW3	Platelet-activating factor acetylhydrolase IB subunit beta OS=Felis catus OX=9685 GN=PAFAH1B1 PE=2 SV=1	4.28e-35	141.0	270	33.704	37	395	647	144	410	91	7	20	702	410
+FBXW7	B0LSW3	Platelet-activating factor acetylhydrolase IB subunit beta OS=Felis catus OX=9685 GN=PAFAH1B1 PE=2 SV=1	1.25e-32	134.0	269	33.086	37	415	655	123	376	89	7	43	702	410
+FBXW7	B0LSW3	Platelet-activating factor acetylhydrolase IB subunit beta OS=Felis catus OX=9685 GN=PAFAH1B1 PE=2 SV=1	1.0099999999999999e-24	110.0	230	29.13	37	453	656	121	335	67	5	41	702	410
+FBXW7	P43033	Platelet-activating factor acetylhydrolase IB subunit beta OS=Bos taurus OX=9913 GN=PAFAH1B1 PE=1 SV=2	4.6700000000000004e-35	141.0	270	33.704	37	395	647	144	410	91	7	20	702	410
+FBXW7	P43033	Platelet-activating factor acetylhydrolase IB subunit beta OS=Bos taurus OX=9913 GN=PAFAH1B1 PE=1 SV=2	1.48e-32	134.0	269	33.086	37	415	655	123	376	89	7	43	702	410
+FBXW7	P43033	Platelet-activating factor acetylhydrolase IB subunit beta OS=Bos taurus OX=9913 GN=PAFAH1B1 PE=1 SV=2	1.24e-24	110.0	230	29.13	37	453	656	121	335	67	5	41	702	410
+FBXW7	P43034	Platelet-activating factor acetylhydrolase IB subunit beta OS=Homo sapiens OX=9606 GN=PAFAH1B1 PE=1 SV=2	5.19e-35	140.0	270	33.704	37	395	647	144	410	91	7	20	702	410
+FBXW7	P43034	Platelet-activating factor acetylhydrolase IB subunit beta OS=Homo sapiens OX=9606 GN=PAFAH1B1 PE=1 SV=2	1.48e-32	134.0	269	33.086	37	415	655	123	376	89	7	43	702	410
+FBXW7	P43034	Platelet-activating factor acetylhydrolase IB subunit beta OS=Homo sapiens OX=9606 GN=PAFAH1B1 PE=1 SV=2	1.11e-24	110.0	230	29.13	37	453	656	121	335	67	5	41	702	410
+FBXW7	Q5REG7	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Pongo abelii OX=9601 GN=PAFAH1B1 PE=2 SV=3	6.59e-35	140.0	270	33.333	37	395	647	144	410	90	7	20	702	410
+FBXW7	Q5REG7	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Pongo abelii OX=9601 GN=PAFAH1B1 PE=2 SV=3	3.91e-32	132.0	269	32.342	37	415	655	123	376	87	7	43	702	410
+FBXW7	Q5REG7	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Pongo abelii OX=9601 GN=PAFAH1B1 PE=2 SV=3	1.63e-24	110.0	230	28.696	37	453	656	121	335	66	5	41	702	410
+FBXW7	Q9PTR5	Lissencephaly-1 homolog OS=Gallus gallus OX=9031 GN=PAFAH1B1 PE=2 SV=3	8.14e-35	140.0	270	33.333	37	395	647	144	410	90	7	20	702	410
+FBXW7	Q9PTR5	Lissencephaly-1 homolog OS=Gallus gallus OX=9031 GN=PAFAH1B1 PE=2 SV=3	6.87e-33	134.0	269	33.457	37	415	655	123	376	90	7	43	702	410
+FBXW7	Q9PTR5	Lissencephaly-1 homolog OS=Gallus gallus OX=9031 GN=PAFAH1B1 PE=2 SV=3	9.69e-25	110.0	230	29.13	37	453	656	121	335	67	5	41	702	410
+FBXW7	Q9GL51	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Sus scrofa OX=9823 GN=PAFAH1B1 PE=2 SV=3	9.4e-35	140.0	270	33.333	37	395	647	144	410	90	7	20	702	410
+FBXW7	Q9GL51	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Sus scrofa OX=9823 GN=PAFAH1B1 PE=2 SV=3	2.78e-32	133.0	269	32.714	37	415	655	123	376	88	7	43	702	410
+FBXW7	Q9GL51	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Sus scrofa OX=9823 GN=PAFAH1B1 PE=2 SV=3	2.11e-24	109.0	230	28.696	37	453	656	121	335	66	5	41	702	410
+FBXW7	Q8HXX0	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Macaca fascicularis OX=9541 GN=PAFAH1B1 PE=2 SV=3	1.22e-34	140.0	270	33.333	37	395	647	144	410	90	7	20	702	410
+FBXW7	Q8HXX0	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Macaca fascicularis OX=9541 GN=PAFAH1B1 PE=2 SV=3	2.52e-32	133.0	269	33.086	37	415	655	123	376	89	7	43	702	410
+FBXW7	Q8HXX0	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Macaca fascicularis OX=9541 GN=PAFAH1B1 PE=2 SV=3	2.19e-24	109.0	230	29.13	37	453	656	121	335	67	5	41	702	410
+FBXW7	Q4RJN5	Lissencephaly-1 homolog OS=Tetraodon nigroviridis OX=99883 GN=pafah1b1 PE=3 SV=1	1.78e-34	139.0	274	33.577	38	395	647	144	410	92	8	28	702	410
+FBXW7	Q4RJN5	Lissencephaly-1 homolog OS=Tetraodon nigroviridis OX=99883 GN=pafah1b1 PE=3 SV=1	2.0500000000000001e-32	133.0	273	32.234	38	415	659	123	380	88	7	43	702	410
+FBXW7	Q4RJN5	Lissencephaly-1 homolog OS=Tetraodon nigroviridis OX=99883 GN=pafah1b1 PE=3 SV=1	4.49e-24	108.0	230	28.261	38	453	656	121	335	65	5	41	702	410
+FBXW7	A8X8C6	WD repeat-containing protein wdr-5.1 OS=Caenorhabditis briggsae OX=6238 GN=wdr-5.1 PE=4 SV=1	2.46e-34	138.0	275	32.0	38	397	655	75	331	88	10	34	702	368
+FBXW7	A8X8C6	WD repeat-containing protein wdr-5.1 OS=Caenorhabditis briggsae OX=6238 GN=wdr-5.1 PE=4 SV=1	4.38e-28	120.0	227	30.396	38	433	653	70	284	69	4	18	702	368
+FBXW7	A8X8C6	WD repeat-containing protein wdr-5.1 OS=Caenorhabditis briggsae OX=6238 GN=wdr-5.1 PE=4 SV=1	1.3400000000000002e-21	100.0	221	30.317	38	391	601	153	364	67	8	19	702	368
+FBXW7	A8X8C6	WD repeat-containing protein wdr-5.1 OS=Caenorhabditis briggsae OX=6238 GN=wdr-5.1 PE=4 SV=1	1.06e-17	89.0	194	27.835	38	475	660	72	248	54	6	25	702	368
+FBXW7	Q5IS43	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Pan troglodytes OX=9598 GN=PAFAH1B1 PE=2 SV=3	2.6099999999999997e-34	139.0	270	33.333	37	395	647	144	410	90	7	20	702	410
+FBXW7	Q5IS43	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Pan troglodytes OX=9598 GN=PAFAH1B1 PE=2 SV=3	1.24e-32	134.0	269	33.086	37	415	655	123	376	89	7	43	702	410
+FBXW7	Q5IS43	Platelet-activating factor acetylhydrolase IB subunit alpha OS=Pan troglodytes OX=9598 GN=PAFAH1B1 PE=2 SV=3	1.05e-24	110.0	230	29.13	37	453	656	121	335	67	5	41	702	410
+FBXW7	C4Q0P6	Lissencephaly-1 homolog OS=Schistosoma mansoni OX=6183 GN=Smp_129340 PE=3 SV=1	4.05e-34	138.0	273	32.234	38	385	647	150	417	88	8	15	702	417
+FBXW7	C4Q0P6	Lissencephaly-1 homolog OS=Schistosoma mansoni OX=6183 GN=Smp_129340 PE=3 SV=1	4.2999999999999994e-23	105.0	216	30.093	38	453	649	135	335	65	5	34	702	417
+FBXW7	C4Q0P6	Lissencephaly-1 homolog OS=Schistosoma mansoni OX=6183 GN=Smp_129340 PE=3 SV=1	1.29e-19	95.5	178	33.146	38	477	650	117	281	59	5	17	702	417
+FBXW7	B5X3Z6	Lissencephaly-1 homolog A OS=Salmo salar OX=8030 GN=pafah1b1-1 PE=2 SV=1	5.3999999999999995e-34	138.0	274	33.212	37	395	647	144	410	91	8	28	702	410
+FBXW7	B5X3Z6	Lissencephaly-1 homolog A OS=Salmo salar OX=8030 GN=pafah1b1-1 PE=2 SV=1	2.4099999999999997e-23	106.0	230	28.261	37	453	656	121	335	65	5	41	702	410
+FBXW7	C3XVT5	Lissencephaly-1 homolog OS=Branchiostoma floridae OX=7739 GN=BRAFLDRAFT_59218 PE=3 SV=1	1.93e-33	136.0	268	33.209	40	395	647	142	406	89	7	18	702	406
+FBXW7	C3XVT5	Lissencephaly-1 homolog OS=Branchiostoma floridae OX=7739 GN=BRAFLDRAFT_59218 PE=3 SV=1	5.33e-24	108.0	256	28.516	40	453	678	119	358	73	7	46	702	406
+FBXW7	Q17963	WD repeat-containing protein wdr-5.1 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.1 PE=1 SV=1	2.22e-33	135.0	274	32.117	38	397	655	83	339	88	9	32	702	376
+FBXW7	Q17963	WD repeat-containing protein wdr-5.1 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.1 PE=1 SV=1	3.19e-28	120.0	234	32.479	38	433	653	78	292	76	5	32	702	376
+FBXW7	Q17963	WD repeat-containing protein wdr-5.1 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.1 PE=1 SV=1	4.51e-25	111.0	209	28.23	38	415	614	144	341	59	4	20	702	376
+FBXW7	Q17963	WD repeat-containing protein wdr-5.1 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.1 PE=1 SV=1	3.64e-21	99.8	217	30.415	38	395	601	165	372	66	8	19	702	376
+FBXW7	Q17963	WD repeat-containing protein wdr-5.1 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.1 PE=1 SV=1	7.79e-18	89.7	190	28.947	38	477	660	82	256	55	5	21	702	376
+FBXW7	Q7T394	Lissencephaly-1 homolog A OS=Danio rerio OX=7955 GN=pafah1b1a PE=2 SV=3	3.85e-33	135.0	274	33.212	38	395	647	144	410	91	8	28	702	410
+FBXW7	Q7T394	Lissencephaly-1 homolog A OS=Danio rerio OX=7955 GN=pafah1b1a PE=2 SV=3	5.73e-31	129.0	271	32.103	38	415	659	123	380	87	6	39	702	410
+FBXW7	Q7T394	Lissencephaly-1 homolog A OS=Danio rerio OX=7955 GN=pafah1b1a PE=2 SV=3	2.5599999999999997e-24	109.0	230	29.13	38	453	656	121	335	67	5	41	702	410
+FBXW7	Q803D2	Lissencephaly-1 homolog B OS=Danio rerio OX=7955 GN=pafah1b1b PE=2 SV=3	4.07e-33	135.0	270	33.704	38	395	647	144	410	91	8	20	702	410
+FBXW7	Q803D2	Lissencephaly-1 homolog B OS=Danio rerio OX=7955 GN=pafah1b1b PE=2 SV=3	5.49e-32	132.0	273	33.333	38	415	659	123	380	91	7	43	702	410
+FBXW7	Q803D2	Lissencephaly-1 homolog B OS=Danio rerio OX=7955 GN=pafah1b1b PE=2 SV=3	3.47e-24	109.0	230	29.565	38	453	656	121	335	68	6	41	702	410
+FBXW7	Q86TI4	WD repeat-containing protein 86 OS=Homo sapiens OX=9606 GN=WDR86 PE=1 SV=3	8.88e-33	134.0	254	31.89	38	412	655	27	271	81	4	19	702	376
+FBXW7	Q86TI4	WD repeat-containing protein 86 OS=Homo sapiens OX=9606 GN=WDR86 PE=1 SV=3	1.3799999999999999e-30	127.0	284	28.521	38	386	653	42	309	81	4	32	702	376
+FBXW7	Q86TI4	WD repeat-containing protein 86 OS=Homo sapiens OX=9606 GN=WDR86 PE=1 SV=3	1.78e-30	127.0	271	29.151	38	395	647	91	343	79	5	36	702	376
+FBXW7	Q86TI4	WD repeat-containing protein 86 OS=Homo sapiens OX=9606 GN=WDR86 PE=1 SV=3	2.46e-13	75.9	111	34.234	38	545	655	26	133	38	1	3	702	376
+FBXW7	Q8YV57	Uncharacterized WD repeat-containing protein all2124 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=all2124 PE=4 SV=1	9.19e-33	139.0	288	32.986	42	390	666	1061	1325	95	10	34	702	1683
+FBXW7	Q8YV57	Uncharacterized WD repeat-containing protein all2124 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=all2124 PE=4 SV=1	1.48e-28	126.0	309	30.097	42	386	683	1224	1508	93	11	35	702	1683
+FBXW7	Q8YV57	Uncharacterized WD repeat-containing protein all2124 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=all2124 PE=4 SV=1	6.12e-26	118.0	284	28.521	42	386	661	1349	1615	81	8	25	702	1683
+FBXW7	Q8YV57	Uncharacterized WD repeat-containing protein all2124 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=all2124 PE=4 SV=1	5.98e-23	108.0	260	28.462	42	395	644	1107	1349	74	9	27	702	1683
+FBXW7	Q8YV57	Uncharacterized WD repeat-containing protein all2124 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=all2124 PE=4 SV=1	4.04e-22	106.0	231	31.602	42	386	608	1431	1647	73	8	22	702	1683
+FBXW7	Q23256	WD repeat-containing protein wdr-5.3 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.3 PE=3 SV=1	1.85e-32	135.0	284	30.282	38	387	655	199	465	86	9	32	702	501
+FBXW7	Q23256	WD repeat-containing protein wdr-5.3 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.3 PE=3 SV=1	3.1499999999999995e-23	107.0	243	27.16	38	415	644	270	498	66	7	27	702	501
+FBXW7	Q23256	WD repeat-containing protein wdr-5.3 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.3 PE=3 SV=1	2.81e-16	85.9	260	24.615	38	409	656	136	378	64	9	29	702	501
+FBXW7	P42527	Myosin heavy chain kinase A OS=Dictyostelium discoideum OX=44689 GN=mhkA PE=1 SV=2	1.8700000000000002e-32	138.0	240	34.583	38	412	645	922	1142	83	6	25	702	1146
+FBXW7	P42527	Myosin heavy chain kinase A OS=Dictyostelium discoideum OX=44689 GN=mhkA PE=1 SV=2	1.09e-26	120.0	252	30.159	38	405	650	872	1106	76	6	23	702	1146
+FBXW7	P42527	Myosin heavy chain kinase A OS=Dictyostelium discoideum OX=44689 GN=mhkA PE=1 SV=2	8.72e-20	98.2	219	28.767	38	387	602	940	1142	63	5	19	702	1146
+FBXW7	P42527	Myosin heavy chain kinase A OS=Dictyostelium discoideum OX=44689 GN=mhkA PE=1 SV=2	2.34e-16	87.4	178	28.652	38	386	562	979	1142	51	3	15	702	1146
+FBXW7	Q01277	Probable E3 ubiquitin ligase complex SCF subunit scon-2 OS=Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) OX=367110 GN=scon-2 PE=1 SV=1	2.3800000000000002e-32	136.0	204	38.235	49	372	575	266	454	78	4	15	702	650
+FBXW7	Q01277	Probable E3 ubiquitin ligase complex SCF subunit scon-2 OS=Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) OX=367110 GN=scon-2 PE=1 SV=1	9.18e-31	132.0	357	27.451	49	308	625	133	464	98	9	64	702	650
+FBXW7	Q01277	Probable E3 ubiquitin ligase complex SCF subunit scon-2 OS=Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) OX=367110 GN=scon-2 PE=1 SV=1	7.49e-18	91.7	136	33.824	49	515	650	287	405	46	2	17	702	650
+FBXW7	Q01277	Probable E3 ubiquitin ligase complex SCF subunit scon-2 OS=Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) OX=367110 GN=scon-2 PE=1 SV=1	2.5e-14	80.5	92	40.217	49	415	506	551	642	37	0	0	702	650
+FBXW7	Q01277	Probable E3 ubiquitin ligase complex SCF subunit scon-2 OS=Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) OX=367110 GN=scon-2 PE=1 SV=1	4.06e-12	73.2	257	25.292	49	392	604	404	646	65	6	58	702	650
+FBXW7	Q54R82	Mitogen-activated protein kinase kinase kinase A OS=Dictyostelium discoideum OX=44689 GN=mkkA PE=1 SV=2	2.85e-32	137.0	416	24.76	52	317	678	536	928	103	13	77	702	942
+FBXW7	Q54R82	Mitogen-activated protein kinase kinase kinase A OS=Dictyostelium discoideum OX=44689 GN=mkkA PE=1 SV=2	2.72e-25	115.0	227	28.634	52	391	603	725	941	65	5	24	702	942
+FBXW7	Q54KL5	WD repeat-containing protein 5 homolog OS=Dictyostelium discoideum OX=44689 GN=wdr5 PE=3 SV=1	9.76e-32	129.0	305	30.82	41	397	683	42	322	94	11	42	702	335
+FBXW7	Q54KL5	WD repeat-containing protein 5 homolog OS=Dictyostelium discoideum OX=44689 GN=wdr5 PE=3 SV=1	3.46e-26	113.0	214	30.841	41	437	644	41	242	66	4	18	702	335
+FBXW7	Q8W1K8	Protein Mut11 OS=Chlamydomonas reinhardtii OX=3055 GN=Mut11 PE=2 SV=1	1.1e-31	130.0	287	30.314	37	391	652	30	299	87	9	42	702	370
+FBXW7	Q8W1K8	Protein Mut11 OS=Chlamydomonas reinhardtii OX=3055 GN=Mut11 PE=2 SV=1	7.55e-31	128.0	230	30.435	37	430	653	28	246	70	4	17	702	370
+FBXW7	B6GZA1	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255) OX=500485 GN=sconB PE=3 SV=1	1.55e-31	134.0	366	28.962	49	308	653	174	497	106	13	62	702	673
+FBXW7	B6GZA1	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255) OX=500485 GN=sconB PE=3 SV=1	5.87e-31	132.0	346	28.902	49	369	650	312	637	100	10	84	702	673
+FBXW7	B6GZA1	Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255) OX=500485 GN=sconB PE=3 SV=1	2.55e-12	73.9	95	33.684	49	415	509	577	671	32	0	0	702	673
+FBXW7	Q9M2Z2	COMPASS-like H3K4 histone methylase component WDR5A OS=Arabidopsis thaliana OX=3702 GN=WDR5A PE=1 SV=1	1.92e-31	128.0	263	31.939	35	412	655	36	281	84	9	36	702	317
+FBXW7	B3S4I5	Lissencephaly-1 homolog OS=Trichoplax adhaerens OX=10228 GN=TRIADDRAFT_50647 PE=3 SV=1	4.58e-31	129.0	274	31.022	37	395	647	143	409	85	8	28	702	409
+FBXW7	B3S4I5	Lissencephaly-1 homolog OS=Trichoplax adhaerens OX=10228 GN=TRIADDRAFT_50647 PE=3 SV=1	1.7900000000000001e-29	124.0	281	32.028	37	397	647	103	367	90	10	46	702	409
+FBXW7	B3S4I5	Lissencephaly-1 homolog OS=Trichoplax adhaerens OX=10228 GN=TRIADDRAFT_50647 PE=3 SV=1	5.69e-18	90.5	179	29.05	37	476	650	101	266	52	4	17	702	409
+FBXW7	B3S4I5	Lissencephaly-1 homolog OS=Trichoplax adhaerens OX=10228 GN=TRIADDRAFT_50647 PE=3 SV=1	1.47e-16	86.3	142	35.211	37	516	655	101	229	50	4	15	702	409
+FBXW7	Q8I0F4	Lissencephaly-1 homolog OS=Dictyostelium discoideum OX=44689 GN=lis1 PE=1 SV=1	7.280000000000001e-31	129.0	302	29.801	39	401	655	98	384	90	8	62	702	419
+FBXW7	Q8I0F4	Lissencephaly-1 homolog OS=Dictyostelium discoideum OX=44689 GN=lis1 PE=1 SV=1	1.0700000000000001e-29	125.0	290	29.655	39	385	647	134	419	86	9	31	702	419
+FBXW7	Q8I0F4	Lissencephaly-1 homolog OS=Dictyostelium discoideum OX=44689 GN=lis1 PE=1 SV=1	2.27e-15	82.4	148	34.459	39	516	659	100	232	51	5	19	702	419
+FBXW7	B5X3C4	Lissencephaly-1 homolog B OS=Salmo salar OX=8030 GN=pafah1b1-2 PE=2 SV=1	1.12e-30	128.0	270	32.593	38	395	647	144	410	88	7	20	702	410
+FBXW7	B5X3C4	Lissencephaly-1 homolog B OS=Salmo salar OX=8030 GN=pafah1b1-2 PE=2 SV=1	1.41e-29	125.0	271	30.996	38	415	659	123	380	84	6	39	702	410
+FBXW7	B5X3C4	Lissencephaly-1 homolog B OS=Salmo salar OX=8030 GN=pafah1b1-2 PE=2 SV=1	7.269999999999999e-23	105.0	230	27.826	38	453	656	121	335	64	5	41	702	410
+FBXW7	Q9SY00	COMPASS-like H3K4 histone methylase component WDR5B OS=Arabidopsis thaliana OX=3702 GN=WDR5B PE=1 SV=1	1.3099999999999999e-30	126.0	278	31.295	40	395	655	37	296	87	11	35	702	333
+FBXW7	Q9SY00	COMPASS-like H3K4 histone methylase component WDR5B OS=Arabidopsis thaliana OX=3702 GN=WDR5B PE=1 SV=1	4.55e-28	119.0	228	32.456	40	435	653	36	249	74	7	23	702	333
+FBXW7	Q9SY00	COMPASS-like H3K4 histone methylase component WDR5B OS=Arabidopsis thaliana OX=3702 GN=WDR5B PE=1 SV=1	2.5699999999999997e-24	108.0	240	29.583	40	417	644	102	329	71	9	24	702	333
+FBXW7	Q9SY00	COMPASS-like H3K4 histone methylase component WDR5B OS=Arabidopsis thaliana OX=3702 GN=WDR5B PE=1 SV=1	3.3100000000000003e-22	102.0	243	32.51	40	374	601	97	329	79	10	25	702	333
+FBXW7	Q9SY00	COMPASS-like H3K4 histone methylase component WDR5B OS=Arabidopsis thaliana OX=3702 GN=WDR5B PE=1 SV=1	1.25e-17	88.2	189	25.926	40	475	656	36	209	49	6	22	702	333
+FBXW7	B4JWA1	Lissencephaly-1 homolog OS=Drosophila grimshawi OX=7222 GN=Lis-1 PE=3 SV=1	3.2999999999999996e-30	127.0	271	32.103	37	395	647	144	411	87	8	21	702	411
+FBXW7	B4JWA1	Lissencephaly-1 homolog OS=Drosophila grimshawi OX=7222 GN=Lis-1 PE=3 SV=1	1.8100000000000002e-27	119.0	270	30.0	37	415	655	123	377	81	8	44	702	411
+FBXW7	B4JWA1	Lissencephaly-1 homolog OS=Drosophila grimshawi OX=7222 GN=Lis-1 PE=3 SV=1	2.56e-18	91.7	229	27.511	37	454	655	122	335	63	7	42	702	411
+FBXW7	B4JWA1	Lissencephaly-1 homolog OS=Drosophila grimshawi OX=7222 GN=Lis-1 PE=3 SV=1	2.97e-15	82.0	174	28.736	37	476	644	102	262	50	5	18	702	411
+FBXW7	D3BUN1	Lissencephaly-1 homolog OS=Heterostelium pallidum (strain ATCC 26659 / Pp 5 / PN500) OX=670386 GN=PPL_11852 PE=3 SV=1	3.8699999999999995e-30	127.0	316	30.696	39	387	655	84	382	97	10	64	702	417
+FBXW7	D3BUN1	Lissencephaly-1 homolog OS=Heterostelium pallidum (strain ATCC 26659 / Pp 5 / PN500) OX=670386 GN=PPL_11852 PE=3 SV=1	6.3099999999999995e-28	120.0	279	28.315	39	395	646	140	416	79	7	29	702	417
+FBXW7	D3BUN1	Lissencephaly-1 homolog OS=Heterostelium pallidum (strain ATCC 26659 / Pp 5 / PN500) OX=670386 GN=PPL_11852 PE=3 SV=1	3.07e-13	75.9	148	30.405	39	516	659	98	230	45	4	19	702	417
+FBXW7	Q4P9P9	Nuclear distribution protein PAC1 OS=Mycosarcoma maydis OX=5270 GN=PAC1 PE=3 SV=1	5.93e-30	127.0	308	32.143	40	385	644	150	451	99	10	54	702	453
+FBXW7	Q4P9P9	Nuclear distribution protein PAC1 OS=Mycosarcoma maydis OX=5270 GN=PAC1 PE=3 SV=1	6.51e-30	127.0	291	31.271	40	413	668	135	408	91	9	52	702	453
+FBXW7	Q4P9P9	Nuclear distribution protein PAC1 OS=Mycosarcoma maydis OX=5270 GN=PAC1 PE=3 SV=1	7.360000000000001e-21	99.8	211	32.227	40	448	650	86	282	68	7	22	702	453
+FBXW7	A7S338	Lissencephaly-1 homolog OS=Nematostella vectensis OX=45351 GN=v1g242515 PE=3 SV=1	6.18e-30	126.0	271	32.841	38	395	647	142	409	89	7	21	702	409
+FBXW7	A7S338	Lissencephaly-1 homolog OS=Nematostella vectensis OX=45351 GN=v1g242515 PE=3 SV=1	1.0900000000000001e-29	125.0	274	32.482	38	415	659	121	379	89	7	44	702	409
+FBXW7	A7S338	Lissencephaly-1 homolog OS=Nematostella vectensis OX=45351 GN=v1g242515 PE=3 SV=1	8.83e-19	92.8	231	25.541	38	453	656	119	334	59	5	42	702	409
+FBXW7	A7S338	Lissencephaly-1 homolog OS=Nematostella vectensis OX=45351 GN=v1g242515 PE=3 SV=1	4.66e-18	90.5	181	32.597	38	476	650	100	265	59	5	21	702	409
+FBXW7	B7PS00	Lissencephaly-1 homolog OS=Ixodes scapularis OX=6945 GN=IscW_ISCW007420 PE=3 SV=2	1.0400000000000001e-29	125.0	275	32.364	37	395	647	142	411	89	8	27	702	411
+FBXW7	B7PS00	Lissencephaly-1 homolog OS=Ixodes scapularis OX=6945 GN=IscW_ISCW007420 PE=3 SV=2	1.34e-26	116.0	263	30.798	37	415	646	121	368	81	6	46	702	411
+FBXW7	B7PS00	Lissencephaly-1 homolog OS=Ixodes scapularis OX=6945 GN=IscW_ISCW007420 PE=3 SV=2	4.39e-23	105.0	233	29.614	37	453	656	119	336	69	5	44	702	411
+FBXW7	B3MEY6	Lissencephaly-1 homolog OS=Drosophila ananassae OX=7217 GN=Lis-1 PE=3 SV=1	1.43e-29	125.0	271	32.103	37	395	647	144	411	87	8	21	702	411
+FBXW7	B3MEY6	Lissencephaly-1 homolog OS=Drosophila ananassae OX=7217 GN=Lis-1 PE=3 SV=1	6.5e-26	114.0	270	29.63	37	415	655	123	377	80	8	44	702	411
+FBXW7	B3MEY6	Lissencephaly-1 homolog OS=Drosophila ananassae OX=7217 GN=Lis-1 PE=3 SV=1	2.34e-17	88.6	223	26.906	37	454	649	122	329	60	7	42	702	411
+FBXW7	B3MEY6	Lissencephaly-1 homolog OS=Drosophila ananassae OX=7217 GN=Lis-1 PE=3 SV=1	2.46e-15	82.4	174	29.31	37	476	644	102	262	51	5	18	702	411
+FBXW7	B4QHG6	Lissencephaly-1 homolog OS=Drosophila simulans OX=7240 GN=Lis-1 PE=3 SV=1	1.47e-29	125.0	271	31.734	37	395	647	144	411	86	8	21	702	411
+FBXW7	B4QHG6	Lissencephaly-1 homolog OS=Drosophila simulans OX=7240 GN=Lis-1 PE=3 SV=1	1.23e-25	113.0	270	29.259	37	415	655	123	377	79	8	44	702	411
+FBXW7	B4QHG6	Lissencephaly-1 homolog OS=Drosophila simulans OX=7240 GN=Lis-1 PE=3 SV=1	5.37e-17	87.4	223	26.457	37	454	649	122	329	59	7	42	702	411
+FBXW7	B4QHG6	Lissencephaly-1 homolog OS=Drosophila simulans OX=7240 GN=Lis-1 PE=3 SV=1	3e-15	82.0	173	30.058	37	477	644	103	262	52	5	18	702	411

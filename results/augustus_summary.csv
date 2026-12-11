@@ -1,0 +1,4 @@
+gene,genomic_region,genome_len_nt,GC_pct,predicted_gene_start,predicted_gene_end,strand,gene_span_nt,n_CDS_exons,n_introns,CDS_len_nt,protein_len_aa,starts_with_M,ends_with_stop,internal_stops,translation_matches_GFF
+FGFR2,NC_000010.11:c121598458-121478330,120129,45.4,4642,118878,+,114237,17,16,2334,777,True,True,0,True
+ERBB2,NC_000017.11:39688094-39728658,40565,51.9,12146,39951,+,27806,26,25,3858,1285,True,True,0,True
+FBXW7,NC_000004.12:c152536092-152320544,215549,35.4,83598,213212,+,129615,12,11,2109,702,True,True,0,True

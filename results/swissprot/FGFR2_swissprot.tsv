@@ -1,0 +1,103 @@
+qseqid	saccver	stitle	evalue	bitscore	length	pident	qcovs	qstart	qend	sstart	send	nident	gapopen	gaps	qlen	slen
+FGFR2	P21802	Fibroblast growth factor receptor 2 OS=Homo sapiens OX=9606 GN=FGFR2 PE=1 SV=1	0.0	1456.0	781	95.134	98	1	762	1	781	743	2	19	777	821
+FGFR2	P21803	Fibroblast growth factor receptor 2 OS=Mus musculus OX=10090 GN=Fgfr2 PE=1 SV=4	0.0	1414.0	781	92.061	98	1	762	1	781	719	2	19	777	821
+FGFR2	P18461	Fibroblast growth factor receptor 2 OS=Gallus gallus OX=9031 GN=FGFR2 PE=2 SV=1	0.0	1353.0	784	88.393	98	1	762	1	783	693	5	23	777	823
+FGFR2	Q91286	Fibroblast growth factor receptor 2 OS=Pleurodeles waltl OX=8319 GN=FGFR2 PE=2 SV=1	0.0	1228.0	794	78.715	99	1	776	1	792	625	5	20	777	824
+FGFR2	Q8JG38	Fibroblast growth factor receptor 2 OS=Danio rerio OX=7955 GN=fgfr2 PE=1 SV=1	0.0	1112.0	766	74.935	96	16	762	17	777	574	5	24	777	817
+FGFR2	Q91147	Fibroblast growth factor receptor 2 OS=Notophthalmus viridescens OX=8316 GN=FGFR2 PE=2 SV=1	0.0	1102.0	637	83.83	80	143	762	54	689	534	3	18	777	729
+FGFR2	Q03364	Fibroblast growth factor receptor 2 OS=Xenopus laevis OX=8355 GN=fgfr2 PE=2 SV=1	0.0	1095.0	763	74.574	96	19	762	15	771	569	5	25	777	813
+FGFR2	P21804	Fibroblast growth factor receptor 1 OS=Gallus gallus OX=9031 GN=FGFR1 PE=2 SV=1	0.0	1084.0	784	68.622	98	1	762	1	776	538	4	30	777	819
+FGFR2	P11362	Fibroblast growth factor receptor 1 OS=Homo sapiens OX=9606 GN=FGFR1 PE=1 SV=3	0.0	1068.0	785	67.516	98	1	762	1	778	530	4	30	777	822
+FGFR2	Q91285	Fibroblast growth factor receptor 1 OS=Pleurodeles waltl OX=8319 GN=FGFR1 PE=2 SV=1	0.0	1062.0	784	69.005	98	1	762	1	774	541	7	32	777	816
+FGFR2	P16092	Fibroblast growth factor receptor 1 OS=Mus musculus OX=10090 GN=Fgfr1 PE=1 SV=2	0.0	1062.0	785	67.261	98	1	762	1	778	528	5	30	777	822
+FGFR2	Q04589	Fibroblast growth factor receptor 1 OS=Rattus norvegicus OX=10116 GN=Fgfr1 PE=1 SV=1	0.0	1054.0	785	67.006	98	1	762	1	778	526	5	30	777	822
+FGFR2	P22182	Fibroblast growth factor receptor 1 OS=Xenopus laevis OX=8355 GN=fgfr1 PE=1 SV=1	0.0	1005.0	787	63.914	99	1	766	7	775	503	9	39	777	812
+FGFR2	Q90Z00	Fibroblast growth factor receptor 1-A OS=Danio rerio OX=7955 GN=fgfr1a PE=1 SV=2	0.0	996.0	736	66.848	92	45	762	36	765	492	7	24	777	810
+FGFR2	P18460	Fibroblast growth factor receptor 3 OS=Gallus gallus OX=9031 GN=FGFR3 PE=2 SV=1	0.0	991.0	742	69.407	93	48	771	47	775	515	9	31	777	806
+FGFR2	Q9I8X3	Fibroblast growth factor receptor 3 OS=Danio rerio OX=7955 GN=fgfr3 PE=2 SV=1	0.0	967.0	741	66.397	93	48	771	41	769	492	9	29	777	800
+FGFR2	P22607	Fibroblast growth factor receptor 3 OS=Homo sapiens OX=9606 GN=FGFR3 PE=1 SV=1	0.0	964.0	738	67.209	92	46	762	45	772	496	9	31	777	806
+FGFR2	Q61851	Fibroblast growth factor receptor 3 OS=Mus musculus OX=10090 GN=Fgfr3 PE=1 SV=1	0.0	948.0	740	67.432	92	45	762	42	767	499	11	36	777	801
+FGFR2	Q91287	Fibroblast growth factor receptor 3 OS=Pleurodeles waltl OX=8319 GN=FGFR3 PE=2 SV=1	0.0	937.0	732	65.847	92	55	771	49	766	482	8	29	777	796
+FGFR2	Q90413	Fibroblast growth factor receptor 4 OS=Danio rerio OX=7955 GN=fgfr4 PE=1 SV=1	0.0	929.0	716	64.385	89	55	748	156	864	461	9	29	777	922
+FGFR2	Q90413	Fibroblast growth factor receptor 4 OS=Danio rerio OX=7955 GN=fgfr4 PE=1 SV=1	3.83e-11	70.5	90	40.0	89	255	344	36	120	36	2	5	777	922
+FGFR2	O42127	Fibroblast growth factor receptor 3 OS=Xenopus laevis OX=8355 GN=fgfr3 PE=2 SV=1	0.0	922.0	738	63.686	92	55	771	45	771	470	8	32	777	802
+FGFR2	Q91743	Fibroblast growth factor receptor 4 OS=Xenopus laevis OX=8355 GN=fgfr4 PE=2 SV=1	0.0	895.0	809	58.962	99	1	776	12	802	477	16	51	777	828
+FGFR2	Q91288	Fibroblast growth factor receptor 4 OS=Pleurodeles waltl OX=8319 GN=FGFR4 PE=2 SV=1	0.0	894.0	750	59.733	93	46	771	53	794	448	11	32	777	822
+FGFR2	Q90330	Fibroblast growth factor receptor 4 OS=Coturnix coturnix OX=9091 GN=FGFR4 PE=2 SV=1	0.0	879.0	638	67.555	80	152	771	57	687	431	8	25	777	713
+FGFR2	Q498D6	Fibroblast growth factor receptor 4 OS=Rattus norvegicus OX=10116 GN=Fgfr4 PE=1 SV=1	0.0	815.0	758	56.069	95	13	748	3	751	425	9	31	777	800
+FGFR2	Q03142	Fibroblast growth factor receptor 4 OS=Mus musculus OX=10090 GN=Fgfr4 PE=1 SV=3	0.0	807.0	725	57.379	90	46	748	38	750	416	10	34	777	799
+FGFR2	P22455	Fibroblast growth factor receptor 4 OS=Homo sapiens OX=9606 GN=FGFR4 PE=1 SV=2	0.0	806.0	699	59.657	87	72	748	66	753	417	9	33	777	802
+FGFR2	Q95YM9	Fibroblast growth factor receptor OS=Halocynthia roretzi OX=7729 GN=FGFR PE=2 SV=1	0.0	571.0	634	47.95	78	145	748	64	678	304	9	49	777	763
+FGFR2	Q4H3K6	Fibroblast growth factor receptor OS=Ciona intestinalis OX=7719 GN=FGFR PE=2 SV=1	4.39e-174	521.0	651	42.55	81	144	770	64	681	277	9	57	777	747
+FGFR2	Q26614	Fibroblast growth factor receptor OS=Strongylocentrotus purpuratus OX=7668 GN=FGFR PE=2 SV=1	4.1000000000000004e-169	516.0	764	39.005	87	72	749	188	923	298	17	114	777	972
+FGFR2	Q09147	Fibroblast growth factor receptor homolog 2 OS=Drosophila melanogaster OX=7227 GN=btl PE=2 SV=3	7.209999999999999e-136	431.0	617	41.491	75	164	742	401	1000	256	13	55	777	1052
+FGFR2	Q07407	Fibroblast growth factor receptor homolog 1 OS=Drosophila melanogaster OX=7227 GN=htl PE=1 SV=3	6.71e-134	417.0	630	39.683	76	149	742	96	692	250	15	69	777	729
+FGFR2	Q86PM4	Fibroblast growth factor receptor OS=Hydra vulgaris OX=6087 GN=FGFR PE=2 SV=1	5.75e-118	378.0	626	37.061	74	173	749	141	754	232	13	61	777	816
+FGFR2	P52583	Vascular endothelial growth factor receptor 2 OS=Coturnix japonica OX=93934 GN=KDR PE=1 SV=1	3e-105	355.0	645	37.209	74	178	751	582	1166	240	19	131	777	1348
+FGFR2	P35546	Proto-oncogene tyrosine-protein kinase receptor Ret OS=Mus musculus OX=10090 GN=Ret PE=1 SV=2	8.18e-100	336.0	321	51.713	40	430	742	693	1010	166	3	11	777	1115
+FGFR2	G3V9H8	Proto-oncogene tyrosine-protein kinase receptor Ret OS=Rattus norvegicus OX=10116 GN=Ret PE=1 SV=1	2.04e-99	335.0	321	51.402	40	430	742	693	1010	165	3	11	777	1115
+FGFR2	P35968	Vascular endothelial growth factor receptor 2 OS=Homo sapiens OX=9606 GN=KDR PE=1 SV=2	1.81e-98	336.0	603	38.972	69	216	751	625	1173	235	19	121	777	1356
+FGFR2	P07949	Proto-oncogene tyrosine-protein kinase receptor Ret OS=Homo sapiens OX=9606 GN=RET PE=1 SV=3	8.9e-97	328.0	431	42.923	52	337	742	604	1009	185	7	50	777	1114
+FGFR2	Q5MD89	Vascular endothelial growth factor receptor 3 OS=Danio rerio OX=7955 GN=flt4 PE=2 SV=1	2.03e-96	330.0	590	36.102	69	206	742	647	1181	213	14	108	777	1357
+FGFR2	P35969	Vascular endothelial growth factor receptor 1 OS=Mus musculus OX=10090 GN=Flt1 PE=1 SV=2	1.09e-94	325.0	590	36.102	69	215	751	621	1167	213	15	96	777	1333
+FGFR2	Q5GIT4	Vascular endothelial growth factor receptor 2 OS=Danio rerio OX=7955 GN=kdr PE=1 SV=2	1.37e-94	325.0	593	36.256	68	225	751	645	1184	215	12	119	777	1357
+FGFR2	P53767	Vascular endothelial growth factor receptor 1 OS=Rattus norvegicus OX=10116 GN=Flt1 PE=2 SV=1	3.61e-94	323.0	591	35.871	69	215	751	620	1167	212	15	97	777	1336
+FGFR2	P79701	Vascular endothelial growth factor receptor 3 OS=Coturnix coturnix OX=9091 GN=FLT4 PE=2 SV=1	1.49e-93	322.0	606	35.479	70	216	760	651	1203	215	14	114	777	1379
+FGFR2	P35918	Vascular endothelial growth factor receptor 2 OS=Mus musculus OX=10090 GN=Kdr PE=1 SV=2	5.15e-92	318.0	356	47.753	39	449	751	818	1171	170	6	55	777	1345
+FGFR2	Q8AXB3	Vascular endothelial growth factor receptor kdr-like OS=Danio rerio OX=7955 GN=kdrl PE=1 SV=1	3.8399999999999996e-91	315.0	356	48.034	39	449	751	795	1148	171	6	55	777	1302
+FGFR2	O08775	Vascular endothelial growth factor receptor 2 OS=Rattus norvegicus OX=10116 GN=Kdr PE=1 SV=1	2.58e-90	313.0	356	47.191	39	449	751	816	1169	168	6	55	777	1343
+FGFR2	Q10656	Myoblast growth factor receptor egl-15 OS=Caenorhabditis elegans OX=6239 GN=egl-15 PE=1 SV=1	3.2399999999999997e-90	308.0	321	50.156	64	444	746	622	936	161	3	24	777	1040
+FGFR2	Q10656	Myoblast growth factor receptor egl-15 OS=Caenorhabditis elegans OX=6239 GN=egl-15 PE=1 SV=1	7.58e-24	111.0	202	33.168	64	154	345	287	488	67	3	10	777	1040
+FGFR2	P17948	Vascular endothelial growth factor receptor 1 OS=Homo sapiens OX=9606 GN=FLT1 PE=1 SV=2	7.739999999999999e-90	311.0	358	47.207	39	449	751	813	1167	169	10	58	777	1338
+FGFR2	P35917	Vascular endothelial growth factor receptor 3 OS=Mus musculus OX=10090 GN=Flt4 PE=1 SV=1	1.7200000000000001e-87	305.0	599	34.558	69	209	742	631	1173	207	13	121	777	1363
+FGFR2	Q91ZT1	Vascular endothelial growth factor receptor 3 OS=Rattus norvegicus OX=10116 GN=Flt4 PE=1 SV=1	4.46e-87	304.0	599	34.558	69	209	742	631	1173	207	13	121	777	1363
+FGFR2	Q8QHL3	Vascular endothelial growth factor receptor 1 OS=Gallus gallus OX=9031 GN=FLT1 PE=2 SV=1	7.92e-87	303.0	605	33.388	69	215	751	610	1160	202	15	122	777	1327
+FGFR2	P35916	Vascular endothelial growth factor receptor 3 OS=Homo sapiens OX=9606 GN=FLT4 PE=1 SV=3	1.31e-86	302.0	610	34.426	71	209	756	631	1187	210	14	115	777	1363
+FGFR2	Q9VBW3	Tyrosine kinase receptor Cad96Ca OS=Drosophila melanogaster OX=7227 GN=Cad96Ca PE=2 SV=2	1.5400000000000002e-85	290.0	289	46.021	37	454	742	462	745	133	2	5	777	773
+FGFR2	Q8UVR8	Macrophage colony-stimulating factor 1 receptor 2 OS=Takifugu rubripes OX=31033 GN=csf1r2 PE=3 SV=1	5.57e-84	291.0	339	44.543	38	449	742	628	963	151	5	48	777	1019
+FGFR2	P36888	Receptor-type tyrosine-protein kinase FLT3 OS=Homo sapiens OX=9606 GN=FLT3 PE=1 SV=2	5.67e-84	291.0	457	38.074	51	361	757	542	962	174	10	96	777	993
+FGFR2	P79750	Macrophage colony-stimulating factor 1 receptor 1 OS=Takifugu rubripes OX=31033 GN=csf1r1 PE=3 SV=1	1.89e-83	289.0	388	41.237	41	448	767	570	956	160	7	69	777	975
+FGFR2	Q8MY86	Fibroblast growth factor receptor 1 OS=Dugesia japonica OX=6161 GN=FGFR1 PE=2 SV=1	1.9e-83	286.0	312	48.077	40	445	753	533	833	150	5	14	777	854
+FGFR2	Q08156	Mast/stem cell growth factor receptor Kit OS=Gallus gallus OX=9031 GN=KIT PE=2 SV=1	2.26e-83	288.0	356	43.82	38	448	743	561	914	156	6	62	777	960
+FGFR2	Q91909	Mast/stem cell growth factor receptor-related protein Kit OS=Xenopus laevis OX=8355 GN=kit PE=2 SV=1	6.64e-83	287.0	353	43.626	38	448	743	563	913	154	6	59	777	954
+FGFR2	P05532	Mast/stem cell growth factor receptor Kit OS=Mus musculus OX=10090 GN=Kit PE=1 SV=3	1.2699999999999999e-81	284.0	379	41.953	41	448	766	578	951	159	7	65	777	979
+FGFR2	Q8MY85	Fibroblast growth factor receptor 2 OS=Dugesia japonica OX=6161 GN=FGFR2 PE=2 SV=1	2.0300000000000002e-80	279.0	297	45.118	38	445	741	568	860	134	2	4	777	887
+FGFR2	P07333	Macrophage colony-stimulating factor 1 receptor OS=Homo sapiens OX=9606 GN=CSF1R PE=1 SV=2	2.6000000000000002e-79	277.0	345	42.899	37	448	738	568	910	148	5	56	777	972
+FGFR2	P09581	Macrophage colony-stimulating factor 1 receptor OS=Mus musculus OX=10090 GN=Csf1r PE=1 SV=3	3.52e-79	277.0	341	42.522	37	448	734	566	904	145	4	56	777	977
+FGFR2	Q9I8N6	Macrophage colony-stimulating factor 1 receptor OS=Danio rerio OX=7955 GN=csf1r PE=2 SV=1	1.29e-78	275.0	360	40.833	39	448	752	570	927	147	4	57	777	977
+FGFR2	Q00495	Macrophage colony-stimulating factor 1 receptor OS=Rattus norvegicus OX=10116 GN=Csf1r PE=1 SV=1	3.63e-78	274.0	341	42.229	37	448	734	566	904	144	4	56	777	978
+FGFR2	P13369	Macrophage colony-stimulating factor 1 receptor OS=Felis catus OX=9685 GN=CSF1R PE=2 SV=1	4.01e-77	271.0	348	42.241	38	448	740	565	910	147	5	57	777	980
+FGFR2	P00545	Tyrosine-protein kinase transforming protein fms OS=Feline sarcoma virus (strain McDonough) OX=11778 GN=V-FMS PE=1 SV=2	4.2400000000000004e-77	271.0	348	42.241	38	448	740	599	944	147	5	57	777	978
+FGFR2	D2IYS2	Tyrosine-protein kinase receptor torso OS=Bombyx mori OX=7091 GN=tor PE=1 SV=1	2.7700000000000003e-75	263.0	346	41.908	41	452	766	429	764	145	5	41	777	807
+FGFR2	Q02763	Angiopoietin-1 receptor OS=Homo sapiens OX=9606 GN=TEK PE=1 SV=2	4.18e-71	256.0	297	44.781	38	468	759	830	1118	133	4	13	777	1124
+FGFR2	Q06807	Angiopoietin-1 receptor OS=Bos taurus OX=9913 GN=TEK PE=2 SV=1	6.67e-71	255.0	297	44.781	38	468	759	831	1119	133	4	13	777	1125
+FGFR2	Q02858	Angiopoietin-1 receptor OS=Mus musculus OX=10090 GN=Tek PE=1 SV=2	7.93e-71	255.0	297	44.444	38	468	759	828	1116	132	4	13	777	1122
+FGFR2	O73791	Angiopoietin-1 receptor OS=Danio rerio OX=7955 GN=tek PE=1 SV=1	8.22e-71	255.0	297	45.118	38	468	759	822	1110	134	4	13	777	1116
+FGFR2	P04048	Tyrosine-protein kinase transforming protein kit OS=Feline sarcoma virus (strain Hardy-Zuckerman 4) OX=11777 GN=V-KIT PE=3 SV=1	8.02e-70	237.0	356	40.449	38	448	740	13	364	144	11	67	777	370
+FGFR2	Q06806	Tyrosine-protein kinase receptor Tie-1 OS=Mus musculus OX=10090 GN=Tie1 PE=1 SV=3	1.01e-69	252.0	283	46.643	36	460	742	833	1107	132	3	8	777	1134
+FGFR2	P35590	Tyrosine-protein kinase receptor Tie-1 OS=Homo sapiens OX=9606 GN=TIE1 PE=1 SV=1	1.5599999999999998e-69	251.0	283	46.643	36	460	742	837	1111	132	3	8	777	1138
+FGFR2	Q2HWD6	Mast/stem cell growth factor receptor Kit OS=Sus scrofa OX=9823 GN=KIT PE=2 SV=1	5.05e-69	248.0	668	29.94	69	216	748	275	930	200	22	147	777	972
+FGFR2	Q06805	Tyrosine-protein kinase receptor Tie-1 OS=Bos taurus OX=9913 GN=TIE1 PE=2 SV=1	8.859999999999999e-69	249.0	283	46.29	36	460	742	835	1109	131	3	8	777	1136
+FGFR2	Q8JFR5	Mast/stem cell growth factor receptor kita OS=Danio rerio OX=7955 GN=kita PE=2 SV=2	7.089999999999999e-68	245.0	355	40.563	38	448	746	566	917	144	10	59	777	976
+FGFR2	P10721	Mast/stem cell growth factor receptor Kit OS=Homo sapiens OX=9606 GN=KIT PE=1 SV=1	2.3899999999999997e-67	244.0	364	40.11	39	448	748	575	934	146	11	67	777	976
+FGFR2	Q76II0	Mast/stem cell growth factor receptor Kit OS=Callithrix jacchus OX=9483 GN=KIT PE=2 SV=1	4.5399999999999995e-67	243.0	363	39.945	39	448	747	571	929	145	11	67	777	972
+FGFR2	P43481	Mast/stem cell growth factor receptor Kit OS=Bos taurus OX=9913 GN=KIT PE=2 SV=1	5.34e-67	243.0	364	40.11	39	448	748	576	935	146	11	67	777	977
+FGFR2	Q25410	Putative molluscan insulin-related peptide(s) receptor OS=Lymnaea stagnalis OX=6523 PE=2 SV=1	6.59e-67	245.0	289	43.945	37	454	738	1029	1304	127	5	17	777	1607
+FGFR2	Q28317	Mast/stem cell growth factor receptor Kit OS=Capra hircus OX=9925 GN=KIT PE=2 SV=1	7.65e-67	242.0	365	40.0	39	448	748	576	936	146	11	68	777	978
+FGFR2	O97799	Mast/stem cell growth factor receptor Kit OS=Canis lupus familiaris OX=9615 GN=KIT PE=2 SV=2	7.869999999999999e-67	242.0	364	39.835	39	448	748	578	937	145	9	67	777	979
+FGFR2	Q28889	Mast/stem cell growth factor receptor Kit OS=Felis catus OX=9685 GN=KIT PE=2 SV=1	8.349999999999999e-67	242.0	364	40.11	39	448	748	576	935	146	11	67	777	978
+FGFR2	Q9DE49	Platelet-derived growth factor receptor alpha OS=Danio rerio OX=7955 GN=pdgfra PE=2 SV=1	1.2400000000000001e-65	239.0	382	36.387	38	444	742	550	926	139	7	88	777	1059
+FGFR2	Q05688	Insulin-like growth factor 1 receptor (Fragment) OS=Bos taurus OX=9913 GN=IGF1R PE=2 SV=1	2.1e-65	233.0	285	40.0	37	454	738	264	539	114	4	9	777	640
+FGFR2	Q8AXC7	Platelet-derived growth factor receptor alpha OS=Takifugu rubripes OX=31033 GN=pdgfra PE=3 SV=1	1.9800000000000002e-64	236.0	381	36.22	38	444	742	551	929	138	7	84	777	1062
+FGFR2	O73798	Insulin-like growth factor 1 receptor OS=Xenopus laevis OX=8355 GN=igf1r PE=1 SV=1	4.7000000000000005e-64	236.0	301	39.203	39	438	738	973	1262	118	4	11	777	1358
+FGFR2	O02466	Insulin-like peptide receptor OS=Branchiostoma lanceolatum OX=7740 PE=2 SV=1	1.11e-63	235.0	307	40.391	38	454	748	986	1289	124	4	15	777	1363
+FGFR2	P00529	Tyrosine-protein kinase transforming protein ros OS=UR2 avian sarcoma virus OX=354090 GN=V-ROS PE=3 SV=1	1.8900000000000001e-63	221.0	291	42.612	37	457	741	93	372	124	4	17	777	402
+FGFR2	P26619	Platelet-derived growth factor receptor alpha OS=Xenopus laevis OX=8355 GN=pdgfra PE=2 SV=1	2.2e-63	233.0	385	36.104	39	444	744	577	956	139	8	89	777	1087
+FGFR2	P10447	Tyrosine-protein kinase transforming protein Abl OS=Feline sarcoma virus (strain Hardy-Zuckerman 2) OX=11776 GN=ABL PE=2 SV=1	3.31e-63	221.0	298	40.604	38	437	734	170	438	121	8	29	777	439
+FGFR2	P24062	Insulin-like growth factor 1 receptor OS=Rattus norvegicus OX=10116 GN=Igf1r PE=2 SV=2	3.35e-63	234.0	282	40.426	36	454	735	992	1264	114	4	9	777	1370
+FGFR2	Q60751	Insulin-like growth factor 1 receptor OS=Mus musculus OX=10090 GN=Igf1r PE=1 SV=3	1.53e-62	232.0	282	40.071	36	454	735	992	1265	113	3	8	777	1373
+FGFR2	P00521	Tyrosine-protein kinase transforming protein Abl OS=Abelson murine leukemia virus OX=11788 GN=ABL PE=3 SV=1	2.13e-62	226.0	314	38.854	40	437	750	107	391	122	8	29	777	746
+FGFR2	Q9PVZ4	Insulin receptor OS=Xenopus laevis OX=8355 GN=insr PE=1 SV=1	2.31e-62	231.0	304	39.145	39	435	738	987	1279	119	4	11	777	1362
+FGFR2	P08069	Insulin-like growth factor 1 receptor OS=Homo sapiens OX=9606 GN=IGF1R PE=1 SV=1	2.77e-62	231.0	285	40.351	37	454	738	991	1266	115	4	9	777	1367
+FGFR2	Q9PUF6	Platelet-derived growth factor receptor alpha OS=Gallus gallus OX=9031 GN=PDGFRA PE=2 SV=1	2.99e-62	230.0	383	36.815	38	444	742	575	954	141	8	87	777	1087
+FGFR2	P42684	Tyrosine-protein kinase ABL2 OS=Homo sapiens OX=9606 GN=ABL2 PE=1 SV=1	1.26e-61	229.0	314	40.446	40	437	750	267	551	127	8	29	777	1182

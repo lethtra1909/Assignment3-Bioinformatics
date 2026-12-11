@@ -1,0 +1,4 @@
+gene,predicted_len_aa,n_hits_E_lt_1e10,best_accession,best_hit,organism,subject_len_aa,bitscore,evalue,identity_pct,query_cover_pct,aln_len,gap_openings,gap_positions,length_diff_vs_subject,verdict
+FGFR2,777,100,P21802,fibroblast growth factor receptor 2 os=homo sapiens ox=9606 gn=fgfr2 pe=1 sv=1,Homo sapiens,821,1456.0,0.0,95.13,98.0,781,2,19,-44,"True ORF (strong homology: E<1e-10, identity>=90%, coverage>=80%)"
+ERBB2,1285,100,P04626,receptor tyrosine-protein kinase erbb-2 os=homo sapiens ox=9606 gn=erbb2 pe=1 sv,Homo sapiens,1255,2311.0,0.0,95.16,98.0,1280,2,62,30,"True ORF (strong homology: E<1e-10, identity>=90%, coverage>=80%)"
+FBXW7,702,100,Q969H0,f-box/wd repeat-containing protein 7 os=homo sapiens ox=9606 gn=fbxw7 pe=1 sv=1,Homo sapiens,707,1041.0,0.0,89.96,91.0,707,2,71,-5,Possible ORF - inspect manually

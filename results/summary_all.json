@@ -1,0 +1,443 @@
+{
+ "bacterial": {
+  "ORF1": {
+   "orf": "ORF1",
+   "query_len": 167,
+   "n_listed": 100,
+   "n_sig": 100,
+   "capped": true,
+   "best": {
+    "accession": "MIO5456593.1",
+    "description": "L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.]",
+    "organism": "Duodenibacillus sp.",
+    "subject_len": 340,
+    "bitscore": 330.0,
+    "evalue": 1.07e-110,
+    "pident": 98.204,
+    "identities": 164,
+    "aln_len": 167,
+    "qcov": 100.0,
+    "gap_open": 0,
+    "gaps": null,
+    "q_start": 1,
+    "q_end": 167,
+    "s_start": 174,
+    "s_end": 340,
+    "ppos": 98.8
+   },
+   "ranges": {
+    "aln_len": [
+     142.0,
+     169.0
+    ],
+    "pident": [
+     46.296,
+     98.204
+    ],
+    "qcov": [
+     85.0,
+     100.0
+    ],
+    "evalue": [
+     1.07e-110,
+     1.3000000000000001e-37
+    ],
+    "bitscore": [
+     138.0,
+     330.0
+    ]
+   },
+   "n_with_gaps": 79,
+   "top_functions": {
+    "l-threonylcarbamoyladenylate synthase": 79,
+    "threonylcarbamoyl-amp synthase": 17,
+    "sua5/ycio/yrdc/ywlc family protein": 2,
+    "translation factor sua5": 1,
+    "hypothetical protein": 1
+   },
+   "top_genera": {
+    "Duodenibacillus": 37,
+    "Sutterella": 31,
+    "Burkholderiaceae": 9,
+    "Aphodousia": 8,
+    "Parasutterella": 4,
+    "Pseudomonadota": 3,
+    "Betaproteobacteria": 2,
+    "unclassified": 1
+   },
+   "top_organisms": {
+    "Sutterella sp.": 15,
+    "Duodenibacillus sp.": 12,
+    "Sutterella wadsworthensis": 12,
+    "Candidatus Duodenibacillus intestinavium": 11,
+    "Burkholderiaceae bacterium": 9,
+    "Candidatus Duodenibacillus intestinigallinarum": 8
+   },
+   "n_identity_ge_90": 1,
+   "n_identity_lt_60": 79
+  },
+  "ORF2": {
+   "orf": "ORF2",
+   "query_len": 290,
+   "n_listed": 100,
+   "n_sig": 100,
+   "capped": true,
+   "best": {
+    "accession": "MIO5456594.1",
+    "description": "glutamate racemase [Duodenibacillus sp.]",
+    "organism": "Duodenibacillus sp.",
+    "subject_len": 285,
+    "bitscore": 546.0,
+    "evalue": 0.0,
+    "pident": 99.281,
+    "identities": 276,
+    "aln_len": 278,
+    "qcov": 96.0,
+    "gap_open": 0,
+    "gaps": null,
+    "q_start": 1,
+    "q_end": 278,
+    "s_start": 5,
+    "s_end": 282,
+    "ppos": 99.64
+   },
+   "ranges": {
+    "aln_len": [
+     214.0,
+     281.0
+    ],
+    "pident": [
+     49.219,
+     99.281
+    ],
+    "qcov": [
+     74.0,
+     97.0
+    ],
+    "evalue": [
+     0.0,
+     3.15e-76
+    ],
+    "bitscore": [
+     244.0,
+     546.0
+    ]
+   },
+   "n_with_gaps": 81,
+   "top_functions": {
+    "glutamate racemase": 96,
+    "glutamate racemase, partial": 3,
+    "pseudomonas pseudoalcaligenes strain cect 5344 wgs project caig00000000 data contig ppseudo_draft_110510_contig_6": 1
+   },
+   "top_genera": {
+    "Duodenibacillus": 36,
+    "Parasutterella": 35,
+    "Methylobacillus": 7,
+    "Sutterella": 5,
+    "Gallionella": 3,
+    "Burkholderiales": 2,
+    "Halopseudomonas": 2,
+    "Aphodousia": 1
+   },
+   "top_organisms": {
+    "Parasutterella excrementihominis": 18,
+    "Candidatus Duodenibacillus intestinigallinarum": 10,
+    "Duodenibacillus sp.": 10,
+    "uncultured Parasutterella sp.": 9,
+    "Duodenibacillus massiliensis": 8,
+    "Candidatus Duodenibacillus intestinavium": 8
+   },
+   "n_identity_ge_90": 1,
+   "n_identity_lt_60": 73
+  }
+ },
+ "human": {
+  "FGFR2": {
+   "orf": "FGFR2",
+   "query_len": 777,
+   "n_listed": 100,
+   "n_sig": 100,
+   "capped": true,
+   "best": {
+    "accession": "P21802",
+    "description": "Fibroblast growth factor receptor 2 OS=Homo sapiens OX=9606 GN=FGFR2 PE=1 SV=1",
+    "organism": "Homo sapiens",
+    "subject_len": 821,
+    "bitscore": 1456.0,
+    "evalue": 0.0,
+    "pident": 95.134,
+    "identities": 743,
+    "aln_len": 781,
+    "qcov": 98.0,
+    "gap_open": 2,
+    "gaps": 19,
+    "q_start": 1,
+    "q_end": 762,
+    "s_start": 1,
+    "s_end": 781,
+    "ppos": null
+   },
+   "ranges": {
+    "aln_len": [
+     282.0,
+     809.0
+    ],
+    "pident": [
+     29.94,
+     95.134
+    ],
+    "qcov": [
+     36.0,
+     99.0
+    ],
+    "evalue": [
+     0.0,
+     1.26e-61
+    ],
+    "bitscore": [
+     221.0,
+     1456.0
+    ]
+   },
+   "n_with_gaps": 100,
+   "top_functions": {
+    "fibroblast growth factor receptor 2 os=homo sapiens ox=9606 gn=fgfr2 pe=1 sv=1": 1,
+    "fibroblast growth factor receptor 2 os=mus musculus ox=10090 gn=fgfr2 pe=1 sv=4": 1,
+    "fibroblast growth factor receptor 2 os=gallus gallus ox=9031 gn=fgfr2 pe=2 sv=1": 1,
+    "fibroblast growth factor receptor 2 os=pleurodeles waltl ox=8319 gn=fgfr2 pe=2 sv=1": 1,
+    "fibroblast growth factor receptor 2 os=danio rerio ox=7955 gn=fgfr2 pe=1 sv=1": 1,
+    "fibroblast growth factor receptor 2 os=notophthalmus viridescens ox=8316 gn=fgfr2 pe=2 sv=1": 1
+   },
+   "top_genera": {
+    "Homo": 15,
+    "Mus": 13,
+    "Danio": 11,
+    "Rattus": 8,
+    "Xenopus": 8,
+    "Gallus": 6,
+    "Pleurodeles": 4,
+    "Bos": 4
+   },
+   "top_organisms": {
+    "Homo sapiens": 15,
+    "Mus musculus": 13,
+    "Danio rerio": 11,
+    "Xenopus laevis": 8,
+    "Rattus norvegicus": 8,
+    "Gallus gallus": 6
+   },
+   "n_identity_ge_90": 2,
+   "n_identity_lt_60": 78
+  },
+  "ERBB2": {
+   "orf": "ERBB2",
+   "query_len": 1285,
+   "n_listed": 100,
+   "n_sig": 100,
+   "capped": true,
+   "best": {
+    "accession": "P04626",
+    "description": "Receptor tyrosine-protein kinase erbB-2 OS=Homo sapiens OX=9606 GN=ERBB2 PE=1 SV=1",
+    "organism": "Homo sapiens",
+    "subject_len": 1255,
+    "bitscore": 2311.0,
+    "evalue": 0.0,
+    "pident": 95.156,
+    "identities": 1218,
+    "aln_len": 1280,
+    "qcov": 98.0,
+    "gap_open": 2,
+    "gaps": 62,
+    "q_start": 22,
+    "q_end": 1285,
+    "s_start": 22,
+    "s_end": 1255,
+    "ppos": null
+   },
+   "ranges": {
+    "aln_len": [
+     245.0,
+     1333.0
+    ],
+    "pident": [
+     34.043,
+     95.156
+    ],
+    "qcov": [
+     19.0,
+     98.0
+    ],
+    "evalue": [
+     0.0,
+     4.05e-50
+    ],
+    "bitscore": [
+     188.0,
+     2311.0
+    ]
+   },
+   "n_with_gaps": 100,
+   "top_functions": {
+    "receptor tyrosine-protein kinase erbb-2 os=homo sapiens ox=9606 gn=erbb2 pe=1 sv=1": 1,
+    "receptor tyrosine-protein kinase erbb-2 os=canis lupus familiaris ox=9615 gn=erbb2 pe=2 sv=1": 1,
+    "receptor tyrosine-protein kinase erbb-2 os=rattus norvegicus ox=10116 gn=erbb2 pe=1 sv=3": 1,
+    "receptor tyrosine-protein kinase erbb-2 os=mesocricetus auratus ox=10036 gn=erbb2 pe=2 sv=1": 1,
+    "receptor tyrosine-protein kinase erbb-2 os=mus musculus ox=10090 gn=erbb2 pe=1 sv=3": 1,
+    "epidermal growth factor receptor os=mus musculus ox=10090 gn=egfr pe=1 sv=1": 1
+   },
+   "top_genera": {
+    "Homo": 19,
+    "Mus": 18,
+    "Rattus": 10,
+    "Gallus": 10,
+    "Xenopus": 6,
+    "Danio": 5,
+    "Avian": 3,
+    "Drosophila": 3
+   },
+   "top_organisms": {
+    "Homo sapiens": 19,
+    "Mus musculus": 18,
+    "Gallus gallus": 10,
+    "Rattus norvegicus": 10,
+    "Xenopus laevis": 6,
+    "Danio rerio": 5
+   },
+   "n_identity_ge_90": 1,
+   "n_identity_lt_60": 94
+  },
+  "FBXW7": {
+   "orf": "FBXW7",
+   "query_len": 702,
+   "n_listed": 100,
+   "n_sig": 100,
+   "capped": true,
+   "best": {
+    "accession": "Q969H0",
+    "description": "F-box/WD repeat-containing protein 7 OS=Homo sapiens OX=9606 GN=FBXW7 PE=1 SV=1",
+    "organism": "Homo sapiens",
+    "subject_len": 707,
+    "bitscore": 1041.0,
+    "evalue": 0.0,
+    "pident": 89.958,
+    "identities": 636,
+    "aln_len": 707,
+    "qcov": 91.0,
+    "gap_open": 2,
+    "gaps": 71,
+    "q_start": 67,
+    "q_end": 702,
+    "s_start": 1,
+    "s_end": 707,
+    "ppos": null
+   },
+   "ranges": {
+    "aln_len": [
+     204.0,
+     713.0
+    ],
+    "pident": [
+     24.76,
+     89.958
+    ],
+    "qcov": [
+     35.0,
+     91.0
+    ],
+    "evalue": [
+     0.0,
+     1.47e-29
+    ],
+    "bitscore": [
+     125.0,
+     1041.0
+    ]
+   },
+   "n_with_gaps": 100,
+   "top_functions": {
+    "f-box/wd repeat-containing protein 7 os=homo sapiens ox=9606 gn=fbxw7 pe=1 sv=1": 1,
+    "f-box/wd repeat-containing protein 7 os=bos taurus ox=9913 gn=fbxw7 pe=1 sv=3": 1,
+    "f-box/wd repeat-containing protein 7 os=rattus norvegicus ox=10116 gn=fbxw7 pe=1 sv=2": 1,
+    "f-box/wd repeat-containing protein 7 os=mus musculus ox=10090 gn=fbxw7 pe=1 sv=2": 1,
+    "f-box/wd repeat-containing protein 7 os=drosophila melanogaster ox=7227 gn=ago pe=1 sv=1": 1,
+    "f-box/wd repeat-containing protein sel-10 os=caenorhabditis elegans ox=6239 gn=sel-10 pe=1 sv=3": 1
+   },
+   "top_genera": {
+    "Aspergillus": 9,
+    "Homo": 8,
+    "Mus": 7,
+    "Caenorhabditis": 6,
+    "Xenopus": 6,
+    "Dictyostelium": 5,
+    "Drosophila": 5,
+    "Rattus": 5
+   },
+   "top_organisms": {
+    "Homo sapiens": 8,
+    "Mus musculus": 7,
+    "Rattus norvegicus": 5,
+    "Danio rerio": 5,
+    "Dictyostelium discoideum": 5,
+    "Bos taurus": 4
+   },
+   "n_identity_ge_90": 0,
+   "n_identity_lt_60": 95
+  }
+ },
+ "augustus": [
+  {
+   "gene": "FGFR2",
+   "genomic_region": "NC_000010.11:c121598458-121478330",
+   "genome_len_nt": 120129,
+   "GC_pct": 45.4,
+   "predicted_gene_start": 4642,
+   "predicted_gene_end": 118878,
+   "strand": "+",
+   "gene_span_nt": 114237,
+   "n_CDS_exons": 17,
+   "n_introns": 16,
+   "CDS_len_nt": 2334,
+   "protein_len_aa": 777,
+   "starts_with_M": true,
+   "ends_with_stop": true,
+   "internal_stops": 0,
+   "translation_matches_GFF": true
+  },
+  {
+   "gene": "ERBB2",
+   "genomic_region": "NC_000017.11:39688094-39728658",
+   "genome_len_nt": 40565,
+   "GC_pct": 51.9,
+   "predicted_gene_start": 12146,
+   "predicted_gene_end": 39951,
+   "strand": "+",
+   "gene_span_nt": 27806,
+   "n_CDS_exons": 26,
+   "n_introns": 25,
+   "CDS_len_nt": 3858,
+   "protein_len_aa": 1285,
+   "starts_with_M": true,
+   "ends_with_stop": true,
+   "internal_stops": 0,
+   "translation_matches_GFF": true
+  },
+  {
+   "gene": "FBXW7",
+   "genomic_region": "NC_000004.12:c152536092-152320544",
+   "genome_len_nt": 215549,
+   "GC_pct": 35.4,
+   "predicted_gene_start": 83598,
+   "predicted_gene_end": 213212,
+   "strand": "+",
+   "gene_span_nt": 129615,
+   "n_CDS_exons": 12,
+   "n_introns": 11,
+   "CDS_len_nt": 2109,
+   "protein_len_aa": 702,
+   "starts_with_M": true,
+   "ends_with_stop": true,
+   "internal_stops": 0,
+   "translation_matches_GFF": true
+  }
+ ]
+}

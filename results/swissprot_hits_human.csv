@@ -1,0 +1,301 @@
+orf,accession,description,organism,subject_len,bitscore,evalue,pident,ppos,aln_len,identities,gap_open,gaps,q_start,q_end,s_start,s_end,qcov,query_len
+FGFR2,P21802,Fibroblast growth factor receptor 2 OS=Homo sapiens OX=9606 GN=FGFR2 PE=1 SV=1,Homo sapiens,821,1456.0,0.0,95.134,,781,743,2,19,1,762,1,781,98,777
+FGFR2,P21803,Fibroblast growth factor receptor 2 OS=Mus musculus OX=10090 GN=Fgfr2 PE=1 SV=4,Mus musculus,821,1414.0,0.0,92.061,,781,719,2,19,1,762,1,781,98,777
+FGFR2,P18461,Fibroblast growth factor receptor 2 OS=Gallus gallus OX=9031 GN=FGFR2 PE=2 SV=1,Gallus gallus,823,1353.0,0.0,88.393,,784,693,5,23,1,762,1,783,98,777
+FGFR2,Q91286,Fibroblast growth factor receptor 2 OS=Pleurodeles waltl OX=8319 GN=FGFR2 PE=2 SV=1,Pleurodeles waltl,824,1228.0,0.0,78.715,,794,625,5,20,1,776,1,792,99,777
+FGFR2,Q8JG38,Fibroblast growth factor receptor 2 OS=Danio rerio OX=7955 GN=fgfr2 PE=1 SV=1,Danio rerio,817,1112.0,0.0,74.935,,766,574,5,24,16,762,17,777,96,777
+FGFR2,Q91147,Fibroblast growth factor receptor 2 OS=Notophthalmus viridescens OX=8316 GN=FGFR2 PE=2 SV=1,Notophthalmus viridescens,729,1102.0,0.0,83.83,,637,534,3,18,143,762,54,689,80,777
+FGFR2,Q03364,Fibroblast growth factor receptor 2 OS=Xenopus laevis OX=8355 GN=fgfr2 PE=2 SV=1,Xenopus laevis,813,1095.0,0.0,74.574,,763,569,5,25,19,762,15,771,96,777
+FGFR2,P21804,Fibroblast growth factor receptor 1 OS=Gallus gallus OX=9031 GN=FGFR1 PE=2 SV=1,Gallus gallus,819,1084.0,0.0,68.622,,784,538,4,30,1,762,1,776,98,777
+FGFR2,P11362,Fibroblast growth factor receptor 1 OS=Homo sapiens OX=9606 GN=FGFR1 PE=1 SV=3,Homo sapiens,822,1068.0,0.0,67.516,,785,530,4,30,1,762,1,778,98,777
+FGFR2,Q91285,Fibroblast growth factor receptor 1 OS=Pleurodeles waltl OX=8319 GN=FGFR1 PE=2 SV=1,Pleurodeles waltl,816,1062.0,0.0,69.005,,784,541,7,32,1,762,1,774,98,777
+FGFR2,P16092,Fibroblast growth factor receptor 1 OS=Mus musculus OX=10090 GN=Fgfr1 PE=1 SV=2,Mus musculus,822,1062.0,0.0,67.261,,785,528,5,30,1,762,1,778,98,777
+FGFR2,Q04589,Fibroblast growth factor receptor 1 OS=Rattus norvegicus OX=10116 GN=Fgfr1 PE=1 SV=1,Rattus norvegicus,822,1054.0,0.0,67.006,,785,526,5,30,1,762,1,778,98,777
+FGFR2,P22182,Fibroblast growth factor receptor 1 OS=Xenopus laevis OX=8355 GN=fgfr1 PE=1 SV=1,Xenopus laevis,812,1005.0,0.0,63.914,,787,503,9,39,1,766,7,775,99,777
+FGFR2,Q90Z00,Fibroblast growth factor receptor 1-A OS=Danio rerio OX=7955 GN=fgfr1a PE=1 SV=2,Danio rerio,810,996.0,0.0,66.848,,736,492,7,24,45,762,36,765,92,777
+FGFR2,P18460,Fibroblast growth factor receptor 3 OS=Gallus gallus OX=9031 GN=FGFR3 PE=2 SV=1,Gallus gallus,806,991.0,0.0,69.407,,742,515,9,31,48,771,47,775,93,777
+FGFR2,Q9I8X3,Fibroblast growth factor receptor 3 OS=Danio rerio OX=7955 GN=fgfr3 PE=2 SV=1,Danio rerio,800,967.0,0.0,66.397,,741,492,9,29,48,771,41,769,93,777
+FGFR2,P22607,Fibroblast growth factor receptor 3 OS=Homo sapiens OX=9606 GN=FGFR3 PE=1 SV=1,Homo sapiens,806,964.0,0.0,67.209,,738,496,9,31,46,762,45,772,92,777
+FGFR2,Q61851,Fibroblast growth factor receptor 3 OS=Mus musculus OX=10090 GN=Fgfr3 PE=1 SV=1,Mus musculus,801,948.0,0.0,67.432,,740,499,11,36,45,762,42,767,92,777
+FGFR2,Q91287,Fibroblast growth factor receptor 3 OS=Pleurodeles waltl OX=8319 GN=FGFR3 PE=2 SV=1,Pleurodeles waltl,796,937.0,0.0,65.847,,732,482,8,29,55,771,49,766,92,777
+FGFR2,Q90413,Fibroblast growth factor receptor 4 OS=Danio rerio OX=7955 GN=fgfr4 PE=1 SV=1,Danio rerio,922,929.0,0.0,64.385,,716,461,9,29,55,748,156,864,89,777
+FGFR2,O42127,Fibroblast growth factor receptor 3 OS=Xenopus laevis OX=8355 GN=fgfr3 PE=2 SV=1,Xenopus laevis,802,922.0,0.0,63.686,,738,470,8,32,55,771,45,771,92,777
+FGFR2,Q91743,Fibroblast growth factor receptor 4 OS=Xenopus laevis OX=8355 GN=fgfr4 PE=2 SV=1,Xenopus laevis,828,895.0,0.0,58.962,,809,477,16,51,1,776,12,802,99,777
+FGFR2,Q91288,Fibroblast growth factor receptor 4 OS=Pleurodeles waltl OX=8319 GN=FGFR4 PE=2 SV=1,Pleurodeles waltl,822,894.0,0.0,59.733,,750,448,11,32,46,771,53,794,93,777
+FGFR2,Q90330,Fibroblast growth factor receptor 4 OS=Coturnix coturnix OX=9091 GN=FGFR4 PE=2 SV=1,Coturnix coturnix,713,879.0,0.0,67.555,,638,431,8,25,152,771,57,687,80,777
+FGFR2,Q498D6,Fibroblast growth factor receptor 4 OS=Rattus norvegicus OX=10116 GN=Fgfr4 PE=1 SV=1,Rattus norvegicus,800,815.0,0.0,56.069,,758,425,9,31,13,748,3,751,95,777
+FGFR2,Q03142,Fibroblast growth factor receptor 4 OS=Mus musculus OX=10090 GN=Fgfr4 PE=1 SV=3,Mus musculus,799,807.0,0.0,57.379,,725,416,10,34,46,748,38,750,90,777
+FGFR2,P22455,Fibroblast growth factor receptor 4 OS=Homo sapiens OX=9606 GN=FGFR4 PE=1 SV=2,Homo sapiens,802,806.0,0.0,59.657,,699,417,9,33,72,748,66,753,87,777
+FGFR2,Q95YM9,Fibroblast growth factor receptor OS=Halocynthia roretzi OX=7729 GN=FGFR PE=2 SV=1,Halocynthia roretzi,763,571.0,0.0,47.95,,634,304,9,49,145,748,64,678,78,777
+FGFR2,Q4H3K6,Fibroblast growth factor receptor OS=Ciona intestinalis OX=7719 GN=FGFR PE=2 SV=1,Ciona intestinalis,747,521.0,4.39e-174,42.55,,651,277,9,57,144,770,64,681,81,777
+FGFR2,Q26614,Fibroblast growth factor receptor OS=Strongylocentrotus purpuratus OX=7668 GN=FGFR PE=2 SV=1,Strongylocentrotus purpuratus,972,516.0,4.1000000000000004e-169,39.005,,764,298,17,114,72,749,188,923,87,777
+FGFR2,Q09147,Fibroblast growth factor receptor homolog 2 OS=Drosophila melanogaster OX=7227 GN=btl PE=2 SV=3,Drosophila melanogaster,1052,431.0,7.209999999999999e-136,41.491,,617,256,13,55,164,742,401,1000,75,777
+FGFR2,Q07407,Fibroblast growth factor receptor homolog 1 OS=Drosophila melanogaster OX=7227 GN=htl PE=1 SV=3,Drosophila melanogaster,729,417.0,6.71e-134,39.683,,630,250,15,69,149,742,96,692,76,777
+FGFR2,Q86PM4,Fibroblast growth factor receptor OS=Hydra vulgaris OX=6087 GN=FGFR PE=2 SV=1,Hydra vulgaris,816,378.0,5.75e-118,37.061,,626,232,13,61,173,749,141,754,74,777
+FGFR2,P52583,Vascular endothelial growth factor receptor 2 OS=Coturnix japonica OX=93934 GN=KDR PE=1 SV=1,Coturnix japonica,1348,355.0,3e-105,37.209,,645,240,19,131,178,751,582,1166,74,777
+FGFR2,P35546,Proto-oncogene tyrosine-protein kinase receptor Ret OS=Mus musculus OX=10090 GN=Ret PE=1 SV=2,Mus musculus,1115,336.0,8.18e-100,51.713,,321,166,3,11,430,742,693,1010,40,777
+FGFR2,G3V9H8,Proto-oncogene tyrosine-protein kinase receptor Ret OS=Rattus norvegicus OX=10116 GN=Ret PE=1 SV=1,Rattus norvegicus,1115,335.0,2.04e-99,51.402,,321,165,3,11,430,742,693,1010,40,777
+FGFR2,P35968,Vascular endothelial growth factor receptor 2 OS=Homo sapiens OX=9606 GN=KDR PE=1 SV=2,Homo sapiens,1356,336.0,1.81e-98,38.972,,603,235,19,121,216,751,625,1173,69,777
+FGFR2,P07949,Proto-oncogene tyrosine-protein kinase receptor Ret OS=Homo sapiens OX=9606 GN=RET PE=1 SV=3,Homo sapiens,1114,328.0,8.9e-97,42.923,,431,185,7,50,337,742,604,1009,52,777
+FGFR2,Q5MD89,Vascular endothelial growth factor receptor 3 OS=Danio rerio OX=7955 GN=flt4 PE=2 SV=1,Danio rerio,1357,330.0,2.03e-96,36.102,,590,213,14,108,206,742,647,1181,69,777
+FGFR2,P35969,Vascular endothelial growth factor receptor 1 OS=Mus musculus OX=10090 GN=Flt1 PE=1 SV=2,Mus musculus,1333,325.0,1.09e-94,36.102,,590,213,15,96,215,751,621,1167,69,777
+FGFR2,Q5GIT4,Vascular endothelial growth factor receptor 2 OS=Danio rerio OX=7955 GN=kdr PE=1 SV=2,Danio rerio,1357,325.0,1.37e-94,36.256,,593,215,12,119,225,751,645,1184,68,777
+FGFR2,P53767,Vascular endothelial growth factor receptor 1 OS=Rattus norvegicus OX=10116 GN=Flt1 PE=2 SV=1,Rattus norvegicus,1336,323.0,3.61e-94,35.871,,591,212,15,97,215,751,620,1167,69,777
+FGFR2,P79701,Vascular endothelial growth factor receptor 3 OS=Coturnix coturnix OX=9091 GN=FLT4 PE=2 SV=1,Coturnix coturnix,1379,322.0,1.49e-93,35.479,,606,215,14,114,216,760,651,1203,70,777
+FGFR2,P35918,Vascular endothelial growth factor receptor 2 OS=Mus musculus OX=10090 GN=Kdr PE=1 SV=2,Mus musculus,1345,318.0,5.15e-92,47.753,,356,170,6,55,449,751,818,1171,39,777
+FGFR2,Q8AXB3,Vascular endothelial growth factor receptor kdr-like OS=Danio rerio OX=7955 GN=kdrl PE=1 SV=1,Danio rerio,1302,315.0,3.8399999999999996e-91,48.034,,356,171,6,55,449,751,795,1148,39,777
+FGFR2,O08775,Vascular endothelial growth factor receptor 2 OS=Rattus norvegicus OX=10116 GN=Kdr PE=1 SV=1,Rattus norvegicus,1343,313.0,2.58e-90,47.191,,356,168,6,55,449,751,816,1169,39,777
+FGFR2,Q10656,Myoblast growth factor receptor egl-15 OS=Caenorhabditis elegans OX=6239 GN=egl-15 PE=1 SV=1,Caenorhabditis elegans,1040,308.0,3.2399999999999997e-90,50.156,,321,161,3,24,444,746,622,936,64,777
+FGFR2,P17948,Vascular endothelial growth factor receptor 1 OS=Homo sapiens OX=9606 GN=FLT1 PE=1 SV=2,Homo sapiens,1338,311.0,7.739999999999999e-90,47.207,,358,169,10,58,449,751,813,1167,39,777
+FGFR2,P35917,Vascular endothelial growth factor receptor 3 OS=Mus musculus OX=10090 GN=Flt4 PE=1 SV=1,Mus musculus,1363,305.0,1.7200000000000001e-87,34.558,,599,207,13,121,209,742,631,1173,69,777
+FGFR2,Q91ZT1,Vascular endothelial growth factor receptor 3 OS=Rattus norvegicus OX=10116 GN=Flt4 PE=1 SV=1,Rattus norvegicus,1363,304.0,4.46e-87,34.558,,599,207,13,121,209,742,631,1173,69,777
+FGFR2,Q8QHL3,Vascular endothelial growth factor receptor 1 OS=Gallus gallus OX=9031 GN=FLT1 PE=2 SV=1,Gallus gallus,1327,303.0,7.92e-87,33.388,,605,202,15,122,215,751,610,1160,69,777
+FGFR2,P35916,Vascular endothelial growth factor receptor 3 OS=Homo sapiens OX=9606 GN=FLT4 PE=1 SV=3,Homo sapiens,1363,302.0,1.31e-86,34.426,,610,210,14,115,209,756,631,1187,71,777
+FGFR2,Q9VBW3,Tyrosine kinase receptor Cad96Ca OS=Drosophila melanogaster OX=7227 GN=Cad96Ca PE=2 SV=2,Drosophila melanogaster,773,290.0,1.5400000000000002e-85,46.021,,289,133,2,5,454,742,462,745,37,777
+FGFR2,Q8UVR8,Macrophage colony-stimulating factor 1 receptor 2 OS=Takifugu rubripes OX=31033 GN=csf1r2 PE=3 SV=1,Takifugu rubripes,1019,291.0,5.57e-84,44.543,,339,151,5,48,449,742,628,963,38,777
+FGFR2,P36888,Receptor-type tyrosine-protein kinase FLT3 OS=Homo sapiens OX=9606 GN=FLT3 PE=1 SV=2,Homo sapiens,993,291.0,5.67e-84,38.074,,457,174,10,96,361,757,542,962,51,777
+FGFR2,P79750,Macrophage colony-stimulating factor 1 receptor 1 OS=Takifugu rubripes OX=31033 GN=csf1r1 PE=3 SV=1,Takifugu rubripes,975,289.0,1.89e-83,41.237,,388,160,7,69,448,767,570,956,41,777
+FGFR2,Q8MY86,Fibroblast growth factor receptor 1 OS=Dugesia japonica OX=6161 GN=FGFR1 PE=2 SV=1,Dugesia japonica,854,286.0,1.9e-83,48.077,,312,150,5,14,445,753,533,833,40,777
+FGFR2,Q08156,Mast/stem cell growth factor receptor Kit OS=Gallus gallus OX=9031 GN=KIT PE=2 SV=1,Gallus gallus,960,288.0,2.26e-83,43.82,,356,156,6,62,448,743,561,914,38,777
+FGFR2,Q91909,Mast/stem cell growth factor receptor-related protein Kit OS=Xenopus laevis OX=8355 GN=kit PE=2 SV=1,Xenopus laevis,954,287.0,6.64e-83,43.626,,353,154,6,59,448,743,563,913,38,777
+FGFR2,P05532,Mast/stem cell growth factor receptor Kit OS=Mus musculus OX=10090 GN=Kit PE=1 SV=3,Mus musculus,979,284.0,1.2699999999999999e-81,41.953,,379,159,7,65,448,766,578,951,41,777
+FGFR2,Q8MY85,Fibroblast growth factor receptor 2 OS=Dugesia japonica OX=6161 GN=FGFR2 PE=2 SV=1,Dugesia japonica,887,279.0,2.0300000000000002e-80,45.118,,297,134,2,4,445,741,568,860,38,777
+FGFR2,P07333,Macrophage colony-stimulating factor 1 receptor OS=Homo sapiens OX=9606 GN=CSF1R PE=1 SV=2,Homo sapiens,972,277.0,2.6000000000000002e-79,42.899,,345,148,5,56,448,738,568,910,37,777
+FGFR2,P09581,Macrophage colony-stimulating factor 1 receptor OS=Mus musculus OX=10090 GN=Csf1r PE=1 SV=3,Mus musculus,977,277.0,3.52e-79,42.522,,341,145,4,56,448,734,566,904,37,777
+FGFR2,Q9I8N6,Macrophage colony-stimulating factor 1 receptor OS=Danio rerio OX=7955 GN=csf1r PE=2 SV=1,Danio rerio,977,275.0,1.29e-78,40.833,,360,147,4,57,448,752,570,927,39,777
+FGFR2,Q00495,Macrophage colony-stimulating factor 1 receptor OS=Rattus norvegicus OX=10116 GN=Csf1r PE=1 SV=1,Rattus norvegicus,978,274.0,3.63e-78,42.229,,341,144,4,56,448,734,566,904,37,777
+FGFR2,P13369,Macrophage colony-stimulating factor 1 receptor OS=Felis catus OX=9685 GN=CSF1R PE=2 SV=1,Felis catus,980,271.0,4.01e-77,42.241,,348,147,5,57,448,740,565,910,38,777
+FGFR2,P00545,Tyrosine-protein kinase transforming protein fms OS=Feline sarcoma virus (strain McDonough) OX=11778 GN=V-FMS PE=1 SV=2,Feline sarcoma virus (strain McDonough),978,271.0,4.2400000000000004e-77,42.241,,348,147,5,57,448,740,599,944,38,777
+FGFR2,D2IYS2,Tyrosine-protein kinase receptor torso OS=Bombyx mori OX=7091 GN=tor PE=1 SV=1,Bombyx mori,807,263.0,2.7700000000000003e-75,41.908,,346,145,5,41,452,766,429,764,41,777
+FGFR2,Q02763,Angiopoietin-1 receptor OS=Homo sapiens OX=9606 GN=TEK PE=1 SV=2,Homo sapiens,1124,256.0,4.18e-71,44.781,,297,133,4,13,468,759,830,1118,38,777
+FGFR2,Q06807,Angiopoietin-1 receptor OS=Bos taurus OX=9913 GN=TEK PE=2 SV=1,Bos taurus,1125,255.0,6.67e-71,44.781,,297,133,4,13,468,759,831,1119,38,777
+FGFR2,Q02858,Angiopoietin-1 receptor OS=Mus musculus OX=10090 GN=Tek PE=1 SV=2,Mus musculus,1122,255.0,7.93e-71,44.444,,297,132,4,13,468,759,828,1116,38,777
+FGFR2,O73791,Angiopoietin-1 receptor OS=Danio rerio OX=7955 GN=tek PE=1 SV=1,Danio rerio,1116,255.0,8.22e-71,45.118,,297,134,4,13,468,759,822,1110,38,777
+FGFR2,P04048,Tyrosine-protein kinase transforming protein kit OS=Feline sarcoma virus (strain Hardy-Zuckerman 4) OX=11777 GN=V-KIT PE=3 SV=1,Feline sarcoma virus (strain Hardy-Zuckerman 4),370,237.0,8.02e-70,40.449,,356,144,11,67,448,740,13,364,38,777
+FGFR2,Q06806,Tyrosine-protein kinase receptor Tie-1 OS=Mus musculus OX=10090 GN=Tie1 PE=1 SV=3,Mus musculus,1134,252.0,1.01e-69,46.643,,283,132,3,8,460,742,833,1107,36,777
+FGFR2,P35590,Tyrosine-protein kinase receptor Tie-1 OS=Homo sapiens OX=9606 GN=TIE1 PE=1 SV=1,Homo sapiens,1138,251.0,1.5599999999999998e-69,46.643,,283,132,3,8,460,742,837,1111,36,777
+FGFR2,Q2HWD6,Mast/stem cell growth factor receptor Kit OS=Sus scrofa OX=9823 GN=KIT PE=2 SV=1,Sus scrofa,972,248.0,5.05e-69,29.94,,668,200,22,147,216,748,275,930,69,777
+FGFR2,Q06805,Tyrosine-protein kinase receptor Tie-1 OS=Bos taurus OX=9913 GN=TIE1 PE=2 SV=1,Bos taurus,1136,249.0,8.859999999999999e-69,46.29,,283,131,3,8,460,742,835,1109,36,777
+FGFR2,Q8JFR5,Mast/stem cell growth factor receptor kita OS=Danio rerio OX=7955 GN=kita PE=2 SV=2,Danio rerio,976,245.0,7.089999999999999e-68,40.563,,355,144,10,59,448,746,566,917,38,777
+FGFR2,P10721,Mast/stem cell growth factor receptor Kit OS=Homo sapiens OX=9606 GN=KIT PE=1 SV=1,Homo sapiens,976,244.0,2.3899999999999997e-67,40.11,,364,146,11,67,448,748,575,934,39,777
+FGFR2,Q76II0,Mast/stem cell growth factor receptor Kit OS=Callithrix jacchus OX=9483 GN=KIT PE=2 SV=1,Callithrix jacchus,972,243.0,4.5399999999999995e-67,39.945,,363,145,11,67,448,747,571,929,39,777
+FGFR2,P43481,Mast/stem cell growth factor receptor Kit OS=Bos taurus OX=9913 GN=KIT PE=2 SV=1,Bos taurus,977,243.0,5.34e-67,40.11,,364,146,11,67,448,748,576,935,39,777
+FGFR2,Q25410,Putative molluscan insulin-related peptide(s) receptor OS=Lymnaea stagnalis OX=6523 PE=2 SV=1,Lymnaea stagnalis,1607,245.0,6.59e-67,43.945,,289,127,5,17,454,738,1029,1304,37,777
+FGFR2,Q28317,Mast/stem cell growth factor receptor Kit OS=Capra hircus OX=9925 GN=KIT PE=2 SV=1,Capra hircus,978,242.0,7.65e-67,40.0,,365,146,11,68,448,748,576,936,39,777
+FGFR2,O97799,Mast/stem cell growth factor receptor Kit OS=Canis lupus familiaris OX=9615 GN=KIT PE=2 SV=2,Canis lupus familiaris,979,242.0,7.869999999999999e-67,39.835,,364,145,9,67,448,748,578,937,39,777
+FGFR2,Q28889,Mast/stem cell growth factor receptor Kit OS=Felis catus OX=9685 GN=KIT PE=2 SV=1,Felis catus,978,242.0,8.349999999999999e-67,40.11,,364,146,11,67,448,748,576,935,39,777
+FGFR2,Q9DE49,Platelet-derived growth factor receptor alpha OS=Danio rerio OX=7955 GN=pdgfra PE=2 SV=1,Danio rerio,1059,239.0,1.2400000000000001e-65,36.387,,382,139,7,88,444,742,550,926,38,777
+FGFR2,Q05688,Insulin-like growth factor 1 receptor (Fragment) OS=Bos taurus OX=9913 GN=IGF1R PE=2 SV=1,Bos taurus,640,233.0,2.1e-65,40.0,,285,114,4,9,454,738,264,539,37,777
+FGFR2,Q8AXC7,Platelet-derived growth factor receptor alpha OS=Takifugu rubripes OX=31033 GN=pdgfra PE=3 SV=1,Takifugu rubripes,1062,236.0,1.9800000000000002e-64,36.22,,381,138,7,84,444,742,551,929,38,777
+FGFR2,O73798,Insulin-like growth factor 1 receptor OS=Xenopus laevis OX=8355 GN=igf1r PE=1 SV=1,Xenopus laevis,1358,236.0,4.7000000000000005e-64,39.203,,301,118,4,11,438,738,973,1262,39,777
+FGFR2,O02466,Insulin-like peptide receptor OS=Branchiostoma lanceolatum OX=7740 PE=2 SV=1,Branchiostoma lanceolatum,1363,235.0,1.11e-63,40.391,,307,124,4,15,454,748,986,1289,38,777
+FGFR2,P00529,Tyrosine-protein kinase transforming protein ros OS=UR2 avian sarcoma virus OX=354090 GN=V-ROS PE=3 SV=1,UR2 avian sarcoma virus,402,221.0,1.8900000000000001e-63,42.612,,291,124,4,17,457,741,93,372,37,777
+FGFR2,P26619,Platelet-derived growth factor receptor alpha OS=Xenopus laevis OX=8355 GN=pdgfra PE=2 SV=1,Xenopus laevis,1087,233.0,2.2e-63,36.104,,385,139,8,89,444,744,577,956,39,777
+FGFR2,P10447,Tyrosine-protein kinase transforming protein Abl OS=Feline sarcoma virus (strain Hardy-Zuckerman 2) OX=11776 GN=ABL PE=2 SV=1,Feline sarcoma virus (strain Hardy-Zuckerman 2),439,221.0,3.31e-63,40.604,,298,121,8,29,437,734,170,438,38,777
+FGFR2,P24062,Insulin-like growth factor 1 receptor OS=Rattus norvegicus OX=10116 GN=Igf1r PE=2 SV=2,Rattus norvegicus,1370,234.0,3.35e-63,40.426,,282,114,4,9,454,735,992,1264,36,777
+FGFR2,Q60751,Insulin-like growth factor 1 receptor OS=Mus musculus OX=10090 GN=Igf1r PE=1 SV=3,Mus musculus,1373,232.0,1.53e-62,40.071,,282,113,3,8,454,735,992,1265,36,777
+FGFR2,P00521,Tyrosine-protein kinase transforming protein Abl OS=Abelson murine leukemia virus OX=11788 GN=ABL PE=3 SV=1,Abelson murine leukemia virus,746,226.0,2.13e-62,38.854,,314,122,8,29,437,750,107,391,40,777
+FGFR2,Q9PVZ4,Insulin receptor OS=Xenopus laevis OX=8355 GN=insr PE=1 SV=1,Xenopus laevis,1362,231.0,2.31e-62,39.145,,304,119,4,11,435,738,987,1279,39,777
+FGFR2,P08069,Insulin-like growth factor 1 receptor OS=Homo sapiens OX=9606 GN=IGF1R PE=1 SV=1,Homo sapiens,1367,231.0,2.77e-62,40.351,,285,115,4,9,454,738,991,1266,37,777
+FGFR2,Q9PUF6,Platelet-derived growth factor receptor alpha OS=Gallus gallus OX=9031 GN=PDGFRA PE=2 SV=1,Gallus gallus,1087,230.0,2.99e-62,36.815,,383,141,8,87,444,742,575,954,38,777
+FGFR2,P42684,Tyrosine-protein kinase ABL2 OS=Homo sapiens OX=9606 GN=ABL2 PE=1 SV=1,Homo sapiens,1182,229.0,1.26e-61,40.446,,314,127,8,29,437,750,267,551,40,777
+ERBB2,P04626,Receptor tyrosine-protein kinase erbB-2 OS=Homo sapiens OX=9606 GN=ERBB2 PE=1 SV=1,Homo sapiens,1255,2311.0,0.0,95.156,,1280,1218,2,62,22,1285,22,1255,98,1285
+ERBB2,O18735,Receptor tyrosine-protein kinase erbB-2 OS=Canis lupus familiaris OX=9615 GN=ERBB2 PE=2 SV=1,Canis lupus familiaris,1259,2140.0,0.0,87.928,,1284,1129,4,68,23,1285,23,1259,98,1285
+ERBB2,P06494,Receptor tyrosine-protein kinase erbB-2 OS=Rattus norvegicus OX=10116 GN=Erbb2 PE=1 SV=3,Rattus norvegicus,1257,2038.0,0.0,83.828,,1280,1073,3,62,23,1285,23,1257,98,1285
+ERBB2,Q60553,Receptor tyrosine-protein kinase erbB-2 OS=Mesocricetus auratus OX=10036 GN=ERBB2 PE=2 SV=1,Mesocricetus auratus,1254,2036.0,0.0,83.268,,1279,1065,3,63,23,1285,23,1254,98,1285
+ERBB2,P70424,Receptor tyrosine-protein kinase erbB-2 OS=Mus musculus OX=10090 GN=Erbb2 PE=1 SV=3,Mus musculus,1256,2019.0,0.0,83.594,,1280,1070,3,63,23,1285,23,1256,98,1285
+ERBB2,Q01279,Epidermal growth factor receptor OS=Mus musculus OX=10090 GN=Egfr PE=1 SV=1,Mus musculus,1210,1108.0,0.0,47.556,,1289,613,18,142,24,1284,29,1203,98,1285
+ERBB2,P55245,Epidermal growth factor receptor OS=Macaca mulatta OX=9544 GN=EGFR PE=2 SV=2,Macaca mulatta,1210,1100.0,0.0,47.66,,1282,611,16,138,24,1279,29,1198,98,1285
+ERBB2,P00533,Epidermal growth factor receptor OS=Homo sapiens OX=9606 GN=EGFR PE=1 SV=2,Homo sapiens,1210,1099.0,0.0,47.582,,1282,610,16,138,24,1279,29,1198,98,1285
+ERBB2,Q61527,Receptor tyrosine-protein kinase erbB-4 OS=Mus musculus OX=10090 GN=Erbb4 PE=1 SV=5,Mus musculus,1308,1051.0,0.0,46.842,,1219,571,15,112,22,1189,25,1182,91,1285
+ERBB2,Q15303,Receptor tyrosine-protein kinase erbB-4 OS=Homo sapiens OX=9606 GN=ERBB4 PE=1 SV=1,Homo sapiens,1308,1051.0,0.0,46.842,,1219,571,15,112,22,1189,25,1182,91,1285
+ERBB2,Q62956,Receptor tyrosine-protein kinase erbB-4 OS=Rattus norvegicus OX=10116 GN=Erbb4 PE=1 SV=3,Rattus norvegicus,1308,1043.0,0.0,44.711,,1333,596,20,147,22,1279,25,1285,98,1285
+ERBB2,P13388,Melanoma receptor tyrosine-protein kinase OS=Xiphophorus maculatus OX=8083 GN=xmrk PE=2 SV=2,Xiphophorus maculatus,1167,914.0,0.0,49.852,,1013,505,12,78,24,1020,30,980,78,1285
+ERBB2,P21860,Receptor tyrosine-protein kinase erbB-3 OS=Homo sapiens OX=9606 GN=ERBB3 PE=1 SV=1,Homo sapiens,1342,853.0,0.0,44.995,,1029,463,16,91,22,1027,25,985,78,1285
+ERBB2,Q5RB22,Receptor tyrosine-protein kinase erbB-3 OS=Pongo abelii OX=9601 GN=ERBB3 PE=2 SV=1,Pongo abelii,1342,850.0,0.0,44.704,,1029,460,16,91,22,1027,25,985,78,1285
+ERBB2,Q61526,Receptor tyrosine-protein kinase erbB-3 OS=Mus musculus OX=10090 GN=Erbb3 PE=1 SV=2,Mus musculus,1339,846.0,0.0,45.631,,1030,470,16,91,22,1029,25,985,78,1285
+ERBB2,Q62799,Receptor tyrosine-protein kinase erbB-3 OS=Rattus norvegicus OX=10116 GN=Erbb3 PE=1 SV=3,Rattus norvegicus,1339,827.0,0.0,44.66,,1030,460,16,91,22,1029,25,985,78,1285
+ERBB2,P00534,Tyrosine-protein kinase transforming protein erbB OS=Avian leukosis virus OX=11864 GN=V-ERBB PE=2 SV=2,Avian leukosis virus,634,627.0,0.0,52.263,,685,358,11,91,631,1284,1,625,51,1285
+ERBB2,P00535,Tyrosine-protein kinase transforming protein erbB OS=Avian erythroblastosis virus (strain ES4) OX=79685 GN=V-ERBB PE=3 SV=1,Avian erythroblastosis virus (strain ES4),604,617.0,0.0,59.051,,569,336,9,66,631,1181,1,521,43,1285
+ERBB2,P11273,Tyrosine-protein kinase transforming protein erbB OS=Avian erythroblastosis virus (strain ts167) OX=103898 GN=V-ERBB PE=3 SV=1,Avian erythroblastosis virus (strain ts167),540,599.0,0.0,67.865,,445,302,3,15,631,1061,1,444,34,1285
+ERBB2,P13387,Epidermal growth factor receptor (Fragment) OS=Gallus gallus OX=9031 GN=EGFR PE=1 SV=1,Gallus gallus,703,534.0,1.64e-173,42.149,,726,306,9,74,24,732,35,703,55,1285
+ERBB2,P0CY46,Epidermal growth factor receptor OS=Apis mellifera OX=7460 GN=Egfr PE=2 SV=1,Apis mellifera,1292,460.0,4.44e-139,47.297,,518,245,10,31,557,1057,520,1023,70,1285
+ERBB2,P04412,Epidermal growth factor receptor OS=Drosophila melanogaster OX=7227 GN=Egfr PE=1 SV=3,Drosophila melanogaster,1426,397.0,1.7399999999999999e-115,42.185,,531,224,9,35,557,1068,740,1254,81,1285
+ERBB2,P24348,Receptor tyrosine-protein kinase let-23 OS=Caenorhabditis elegans OX=6239 GN=let-23 PE=1 SV=3,Caenorhabditis elegans,1323,244.0,1.63e-64,39.521,,334,132,7,14,719,1040,848,1179,76,1285
+ERBB2,P53356,Tyrosine-protein kinase HTK16 OS=Hydra vulgaris OX=6087 GN=HTK16 PE=2 SV=1,Hydra vulgaris,757,223.0,1.09e-59,44.161,,274,121,2,2,735,1007,469,741,21,1285
+ERBB2,Q8CBF3,Ephrin type-B receptor 1 OS=Mus musculus OX=10090 GN=Ephb1 PE=1 SV=1,Mus musculus,984,216.0,2.11e-56,38.87,,301,117,5,8,737,1030,603,902,23,1285
+ERBB2,P09759,Ephrin type-B receptor 1 OS=Rattus norvegicus OX=10116 GN=Ephb1 PE=1 SV=2,Rattus norvegicus,984,216.0,2.52e-56,38.87,,301,117,5,8,737,1030,603,902,23,1285
+ERBB2,P54762,Ephrin type-B receptor 1 OS=Homo sapiens OX=9606 GN=EPHB1 PE=1 SV=1,Homo sapiens,984,216.0,3.53e-56,38.87,,301,117,5,8,737,1030,603,902,23,1285
+ERBB2,P54755,Ephrin type-A receptor 5 OS=Gallus gallus OX=9031 GN=EPHA5 PE=2 SV=1,Gallus gallus,1013,216.0,5.15e-56,38.39,,323,124,6,15,737,1045,635,956,24,1285
+ERBB2,Q91736,Ephrin type-B receptor 1-B (Fragment) OS=Xenopus laevis OX=8355 GN=ephb1-b PE=1 SV=1,Xenopus laevis,902,214.0,9.56e-56,38.411,,302,116,6,10,737,1030,521,820,23,1285
+ERBB2,Q07494,Ephrin type-B receptor 1 (Fragment) OS=Gallus gallus OX=9031 GN=EPHB1 PE=2 SV=2,Gallus gallus,984,214.0,1.7099999999999998e-55,38.538,,301,116,5,8,737,1030,603,902,23,1285
+ERBB2,P54761,Ephrin type-B receptor 4 OS=Mus musculus OX=10090 GN=Ephb4 PE=1 SV=2,Mus musculus,987,214.0,1.74e-55,38.206,,301,115,4,8,737,1030,599,898,23,1285
+ERBB2,P54760,Ephrin type-B receptor 4 OS=Homo sapiens OX=9606 GN=EPHB4 PE=1 SV=2,Homo sapiens,987,214.0,1.74e-55,38.206,,301,115,4,8,737,1030,599,898,23,1285
+ERBB2,P29317,Ephrin type-A receptor 2 OS=Homo sapiens OX=9606 GN=EPHA2 PE=1 SV=2,Homo sapiens,976,213.0,2.4999999999999997e-55,35.366,,328,116,4,10,706,1023,561,888,25,1285
+ERBB2,P70600,Protein-tyrosine kinase 2-beta OS=Rattus norvegicus OX=10116 GN=Ptk2b PE=1 SV=1,Rattus norvegicus,1009,213.0,3.32e-55,40.076,,262,105,3,5,754,1012,429,688,20,1285
+ERBB2,Q03145,Ephrin type-A receptor 2 OS=Mus musculus OX=10090 GN=Epha2 PE=1 SV=3,Mus musculus,977,212.0,5.6e-55,38.014,,292,111,3,5,737,1023,598,889,22,1285
+ERBB2,P54756,Ephrin type-A receptor 5 OS=Homo sapiens OX=9606 GN=EPHA5 PE=1 SV=3,Homo sapiens,1037,212.0,7.63e-55,37.461,,323,121,6,15,737,1045,659,980,24,1285
+ERBB2,Q9QVP9,Protein-tyrosine kinase 2-beta OS=Mus musculus OX=10090 GN=Ptk2b PE=1 SV=2,Mus musculus,1009,211.0,1.1399999999999999e-54,39.313,,262,103,3,5,754,1012,429,688,20,1285
+ERBB2,Q14289,Protein-tyrosine kinase 2-beta OS=Homo sapiens OX=9606 GN=PTK2B PE=1 SV=2,Homo sapiens,1009,210.0,2.2699999999999997e-54,39.313,,262,103,3,5,754,1012,429,688,20,1285
+ERBB2,Q60629,Ephrin type-A receptor 5 OS=Mus musculus OX=10090 GN=Epha5 PE=1 SV=2,Mus musculus,876,209.0,2.3e-54,37.461,,323,121,6,15,737,1045,498,819,24,1285
+ERBB2,Q91571,Ephrin type-B receptor 1-A OS=Xenopus laevis OX=8355 GN=ephb1-a PE=1 SV=1,Xenopus laevis,985,210.0,2.74e-54,38.079,,302,115,6,10,737,1030,604,903,23,1285
+ERBB2,Q1KL86,Ephrin type-A receptor 2 OS=Macaca fascicularis OX=9541 GN=EPHA2 PE=2 SV=1,Macaca fascicularis,976,210.0,2.7799999999999995e-54,35.061,,328,115,4,10,706,1023,561,888,25,1285
+ERBB2,P29318,Ephrin type-A receptor 3 OS=Gallus gallus OX=9031 GN=EPHA3 PE=1 SV=1,Gallus gallus,983,208.0,9.44e-54,37.333,,300,112,5,8,737,1030,605,902,23,1285
+ERBB2,P10447,Tyrosine-protein kinase transforming protein Abl OS=Feline sarcoma virus (strain Hardy-Zuckerman 2) OX=11776 GN=ABL PE=2 SV=1,Feline sarcoma virus (strain Hardy-Zuckerman 2),439,197.0,1.95e-53,40.146,,274,110,6,10,731,1002,173,438,21,1285
+ERBB2,P42684,Tyrosine-protein kinase ABL2 OS=Homo sapiens OX=9606 GN=ABL2 PE=1 SV=1,Homo sapiens,1182,208.0,2.02e-53,42.593,,270,115,5,9,745,1012,283,545,21,1285
+ERBB2,O73875,Ephrin type-B receptor 4a OS=Danio rerio OX=7955 GN=ephb4a PE=1 SV=3,Danio rerio,987,206.0,3.89e-53,38.944,,303,118,6,12,737,1030,605,904,23,1285
+ERBB2,P00521,Tyrosine-protein kinase transforming protein Abl OS=Abelson murine leukemia virus OX=11788 GN=ABL PE=3 SV=1,Abelson murine leukemia virus,746,203.0,5.32e-53,39.502,,281,111,6,10,734,1012,113,385,22,1285
+ERBB2,Q91738,Focal adhesion kinase 1 OS=Xenopus laevis OX=8355 GN=ptk2 PE=2 SV=2,Xenopus laevis,1068,206.0,5.63e-53,41.27,,252,104,2,2,756,1007,441,690,20,1285
+ERBB2,O13147,Ephrin type-B receptor 3 (Fragment) OS=Danio rerio OX=7955 GN=ephb3 PE=2 SV=1,Danio rerio,500,197.0,5.9999999999999995e-53,38.176,,296,113,4,8,737,1025,171,465,22,1285
+ERBB2,P54757,Ephrin type-A receptor 5 OS=Rattus norvegicus OX=10116 GN=Epha5 PE=1 SV=1,Rattus norvegicus,1005,206.0,7.7199999999999995e-53,36.533,,323,118,6,15,737,1045,661,982,24,1285
+ERBB2,Q07912,Activated CDC42 kinase 1 OS=Homo sapiens OX=9606 GN=TNK2 PE=1 SV=3,Homo sapiens,1038,206.0,9.39e-53,40.143,,279,112,5,7,729,1002,105,381,21,1285
+ERBB2,Q91694,Ephrin type-A receptor 4-B OS=Xenopus laevis OX=8355 GN=epha4-b PE=2 SV=1,Xenopus laevis,985,205.0,9.63e-53,38.567,,293,113,5,8,727,1014,596,885,22,1285
+ERBB2,P28693,Ephrin type-B receptor 2 OS=Gallus gallus OX=9031 GN=EPHB2 PE=1 SV=3,Gallus gallus,1004,205.0,1.0599999999999999e-52,36.697,,327,120,6,11,737,1053,623,948,25,1285
+ERBB2,Q05397,Focal adhesion kinase 1 OS=Homo sapiens OX=9606 GN=PTK2 PE=1 SV=2,Homo sapiens,1052,206.0,1.08e-52,40.074,,272,109,3,3,736,1007,409,677,21,1285
+ERBB2,P34152,Focal adhesion kinase 1 OS=Mus musculus OX=10090 GN=Ptk2 PE=1 SV=4,Mus musculus,1052,205.0,1.5599999999999999e-52,39.706,,272,108,3,3,736,1007,409,677,21,1285
+ERBB2,Q90344,Ephrin type-B receptor 2 OS=Coturnix japonica OX=93934 GN=EPHB2 PE=2 SV=1,Coturnix japonica,987,204.0,1.7299999999999997e-52,35.311,,354,125,8,14,711,1053,581,931,27,1285
+ERBB2,O35346,Focal adhesion kinase 1 OS=Rattus norvegicus OX=10116 GN=Ptk2 PE=1 SV=1,Rattus norvegicus,1055,205.0,1.91e-52,39.706,,272,108,3,3,736,1007,409,677,21,1285
+ERBB2,Q00944,Focal adhesion kinase 1 OS=Gallus gallus OX=9031 GN=PTK2 PE=1 SV=2,Gallus gallus,1053,204.0,1.96e-52,39.706,,272,108,3,3,736,1007,409,677,21,1285
+ERBB2,Q4JIM5,Tyrosine-protein kinase ABL2 OS=Mus musculus OX=10090 GN=Abl2 PE=1 SV=1,Mus musculus,1182,205.0,1.99e-52,41.852,,270,113,5,9,745,1012,283,545,21,1285
+ERBB2,P29320,Ephrin type-A receptor 3 OS=Homo sapiens OX=9606 GN=EPHA3 PE=1 SV=2,Homo sapiens,983,204.0,2.35e-52,36.422,,313,114,6,14,737,1037,605,915,23,1285
+ERBB2,P54763,Ephrin type-B receptor 2 OS=Mus musculus OX=10090 GN=Ephb2 PE=1 SV=3,Mus musculus,986,204.0,2.41e-52,37.179,,312,116,6,11,711,1014,580,888,24,1285
+ERBB2,P29323,Ephrin type-B receptor 2 OS=Homo sapiens OX=9606 GN=EPHB2 PE=1 SV=5,Homo sapiens,1055,204.0,2.6e-52,37.179,,312,116,6,11,711,1014,580,888,24,1285
+ERBB2,Q07496,Ephrin type-A receptor 4 OS=Gallus gallus OX=9031 GN=EPHA4 PE=1 SV=2,Gallus gallus,986,204.0,2.68e-52,36.893,,309,114,5,8,727,1030,597,902,24,1285
+ERBB2,Q03137,Ephrin type-A receptor 4 OS=Mus musculus OX=10090 GN=Epha4 PE=1 SV=2,Mus musculus,986,203.0,3.88e-52,36.893,,309,114,5,8,727,1030,597,902,24,1285
+ERBB2,O54967,Activated CDC42 kinase 1 OS=Mus musculus OX=10090 GN=Tnk2 PE=1 SV=2,Mus musculus,1055,204.0,3.92e-52,36.741,,313,115,7,18,706,1002,71,381,23,1285
+ERBB2,O73878,Ephrin type-B receptor 4b OS=Danio rerio OX=7955 GN=ephb4b PE=1 SV=2,Danio rerio,976,203.0,3.9299999999999995e-52,37.459,,307,115,5,20,737,1030,597,896,23,1285
+ERBB2,Q91845,Ephrin type-A receptor 4-A OS=Xenopus laevis OX=8355 GN=epha4-a PE=2 SV=1,Xenopus laevis,986,203.0,3.98e-52,38.225,,293,112,5,8,727,1014,596,885,22,1285
+ERBB2,O13148,Ephrin type-A receptor 4a (Fragment) OS=Danio rerio OX=7955 GN=epha4a PE=2 SV=1,Danio rerio,292,188.0,4.2999999999999996e-52,36.014,,286,103,3,12,756,1030,1,285,21,1285
+ERBB2,Q07497,Ephrin type-B receptor 5 OS=Gallus gallus OX=9031 GN=EPHB5 PE=2 SV=1,Gallus gallus,1002,203.0,4.51e-52,35.799,,338,121,6,14,706,1032,588,922,25,1285
+ERBB2,P54764,Ephrin type-A receptor 4 OS=Homo sapiens OX=9606 GN=EPHA4 PE=1 SV=1,Homo sapiens,986,203.0,4.969999999999999e-52,36.893,,309,114,5,8,727,1030,597,902,24,1285
+ERBB2,P00520,Tyrosine-protein kinase ABL1 OS=Mus musculus OX=10090 GN=Abl1 PE=1 SV=3,Mus musculus,1123,203.0,7.509999999999999e-52,39.928,,278,111,6,10,734,1009,227,496,21,1285
+ERBB2,Q9V9J3,Tyrosine-protein kinase Src42A OS=Drosophila melanogaster OX=7227 GN=Src42A PE=1 SV=1,Drosophila melanogaster,517,194.0,8.009999999999999e-52,40.283,,283,114,6,13,724,1002,223,496,22,1285
+ERBB2,P00519,Tyrosine-protein kinase ABL1 OS=Homo sapiens OX=9606 GN=ABL1 PE=1 SV=4,Homo sapiens,1130,203.0,8.99e-52,39.502,,281,111,6,10,734,1012,227,499,22,1285
+ERBB2,O08680,Ephrin type-A receptor 3 OS=Rattus norvegicus OX=10116 GN=Epha3 PE=2 SV=1,Rattus norvegicus,984,202.0,1.19e-51,36.333,,300,109,5,8,737,1030,606,903,23,1285
+ERBB2,F1N9Y5,Tyrosine-protein kinase SYK OS=Gallus gallus OX=9031 GN=SYK PE=1 SV=2,Gallus gallus,613,196.0,1.35e-51,40.891,,247,101,5,7,756,999,355,597,19,1285
+ERBB2,Q5U2X5,Activated CDC42 kinase 1 OS=Rattus norvegicus OX=10116 GN=Tnk2 PE=2 SV=1,Rattus norvegicus,1040,201.0,2.99e-51,40.53,,264,107,5,7,744,1002,120,381,20,1285
+ERBB2,Q64725,Tyrosine-protein kinase SYK OS=Rattus norvegicus OX=10116 GN=Syk PE=1 SV=1,Rattus norvegicus,629,195.0,4.88e-51,41.633,,245,102,3,3,756,999,371,613,19,1285
+ERBB2,Q00655,Tyrosine-protein kinase SYK OS=Sus scrofa OX=9823 GN=SYK PE=1 SV=1,Sus scrofa,628,195.0,5.22e-51,41.7,,247,103,3,3,754,999,368,612,19,1285
+ERBB2,P54753,Ephrin type-B receptor 3 OS=Homo sapiens OX=9606 GN=EPHB3 PE=1 SV=2,Homo sapiens,998,200.0,5.48e-51,35.202,,321,113,4,8,737,1050,617,936,24,1285
+ERBB2,Q24145,Tyrosine-protein kinase Shark OS=Drosophila melanogaster OX=7227 GN=Shark PE=1 SV=2,Drosophila melanogaster,939,199.0,7.3e-51,40.068,,292,117,7,13,729,1013,640,925,22,1285
+ERBB2,P29319,Ephrin type-A receptor 3 OS=Mus musculus OX=10090 GN=Epha3 PE=1 SV=1,Mus musculus,983,199.0,7.73e-51,36.0,,300,108,5,8,737,1030,605,902,23,1285
+ERBB2,P07949,Proto-oncogene tyrosine-protein kinase receptor Ret OS=Homo sapiens OX=9606 GN=RET PE=1 SV=3,Homo sapiens,1114,200.0,8.07e-51,34.043,,329,112,5,31,754,1057,728,1050,24,1285
+ERBB2,Q108U6,Hepatocyte growth factor receptor OS=Loxodonta africana OX=9785 GN=MET PE=3 SV=1,Loxodonta africana,1382,200.0,1.52e-50,42.366,,262,111,4,9,754,1009,1083,1341,20,1285
+ERBB2,P16056,Hepatocyte growth factor receptor OS=Mus musculus OX=10090 GN=Met PE=1 SV=1,Mus musculus,1379,200.0,1.54e-50,42.366,,262,111,4,9,754,1009,1080,1338,20,1285
+ERBB2,Q07498,Ephrin type-B receptor 3 (Fragment) OS=Gallus gallus OX=9031 GN=EPHB3 PE=2 SV=1,Gallus gallus,988,198.0,1.63e-50,35.202,,321,113,4,8,737,1050,607,926,24,1285
+ERBB2,Q09YK0,Hepatocyte growth factor receptor OS=Muntiacus muntjak OX=9888 GN=MET PE=3 SV=1,Muntiacus muntjak,1382,199.0,1.7e-50,42.366,,262,111,4,9,754,1009,1083,1341,20,1285
+ERBB2,P43404,Tyrosine-protein kinase ZAP-70 OS=Mus musculus OX=10090 GN=Zap70 PE=1 SV=3,Mus musculus,618,193.0,1.81e-50,39.592,,245,97,2,3,756,999,343,585,19,1285
+ERBB2,Q07E48,Hepatocyte growth factor receptor OS=Dasypus novemcinctus OX=9361 GN=MET PE=3 SV=1,Dasypus novemcinctus,1381,199.0,2.31e-50,39.739,,307,122,6,18,754,1050,1083,1381,23,1285
+ERBB2,P43403,Tyrosine-protein kinase ZAP-70 OS=Homo sapiens OX=9606 GN=ZAP70 PE=1 SV=1,Homo sapiens,619,192.0,2.39e-50,39.592,,245,97,2,3,756,999,344,586,19,1285
+ERBB2,O13146,Ephrin type-A receptor 3 OS=Danio rerio OX=7955 GN=epha3 PE=1 SV=1,Danio rerio,981,197.0,2.49e-50,36.77,,291,107,5,8,737,1021,610,898,22,1285
+ERBB2,Q91735,Ephrin type-B receptor 3 OS=Xenopus laevis OX=8355 GN=ephb3 PE=2 SV=1,Xenopus laevis,974,197.0,2.57e-50,37.37,,289,108,4,8,737,1018,593,880,22,1285
+ERBB2,Q09YN5,Hepatocyte growth factor receptor OS=Oryctolagus cuniculus OX=9986 GN=MET PE=3 SV=1,Oryctolagus cuniculus,1382,199.0,2.61e-50,42.366,,262,111,4,9,754,1009,1083,1341,20,1285
+ERBB2,Q2QLA9,Hepatocyte growth factor receptor OS=Equus caballus OX=9796 GN=MET PE=3 SV=1,Equus caballus,1381,199.0,2.68e-50,42.366,,262,111,4,9,754,1009,1082,1340,20,1285
+ERBB2,Q769I5,Hepatocyte growth factor receptor OS=Bos taurus OX=9913 GN=MET PE=2 SV=1,Bos taurus,1384,199.0,2.81e-50,42.692,,260,111,4,9,754,1007,1083,1339,20,1285
+ERBB2,P42686,Tyrosine-protein kinase isoform SRK1 OS=Spongilla lacustris OX=6055 GN=SRK1 PE=2 SV=1,Spongilla lacustris,505,190.0,2.85e-50,38.909,,275,107,6,14,745,1013,235,501,21,1285
+ERBB2,Q2QLE0,Hepatocyte growth factor receptor OS=Sus scrofa OX=9823 GN=MET PE=2 SV=1,Sus scrofa,1381,199.0,3e-50,42.366,,262,111,4,9,754,1009,1082,1340,20,1285
+ERBB2,Q07E24,Hepatocyte growth factor receptor OS=Mustela putorius furo OX=9669 GN=MET PE=3 SV=1,Mustela putorius furo,1382,198.0,3.59e-50,42.366,,262,111,4,9,754,1009,1083,1341,20,1285
+ERBB2,Q2IBC0,Hepatocyte growth factor receptor OS=Rhinolophus ferrumequinum OX=59479 GN=MET PE=3 SV=1,Rhinolophus ferrumequinum,1381,198.0,3.62e-50,42.366,,262,111,4,9,754,1009,1082,1340,20,1285
+ERBB2,Q75ZY9,Hepatocyte growth factor receptor OS=Canis lupus familiaris OX=9615 GN=MET PE=1 SV=1,Canis lupus familiaris,1382,198.0,3.92e-50,42.366,,262,111,4,9,754,1009,1083,1341,20,1285
+ERBB2,Q07E37,Hepatocyte growth factor receptor OS=Neofelis nebulosa OX=61452 GN=MET PE=3 SV=1,Neofelis nebulosa,1382,198.0,4.05e-50,42.366,,262,111,4,9,754,1009,1083,1341,20,1285
+ERBB2,A0M8S8,Hepatocyte growth factor receptor OS=Felis catus OX=9685 GN=MET PE=3 SV=1,Felis catus,1382,198.0,4.05e-50,42.366,,262,111,4,9,754,1009,1083,1341,20,1285
+FBXW7,Q969H0,F-box/WD repeat-containing protein 7 OS=Homo sapiens OX=9606 GN=FBXW7 PE=1 SV=1,Homo sapiens,707,1041.0,0.0,89.958,,707,636,2,71,67,702,1,707,91,702
+FBXW7,F1MNN4,F-box/WD repeat-containing protein 7 OS=Bos taurus OX=9913 GN=FBXW7 PE=1 SV=3,Bos taurus,706,1028.0,0.0,87.836,,707,621,3,72,67,702,1,706,91,702
+FBXW7,D3Z902,F-box/WD repeat-containing protein 7 OS=Rattus norvegicus OX=10116 GN=Fbxw7 PE=1 SV=2,Rattus norvegicus,713,1021.0,0.0,83.17,,713,593,3,77,67,702,1,713,91,702
+FBXW7,Q8VBV4,F-box/WD repeat-containing protein 7 OS=Mus musculus OX=10090 GN=Fbxw7 PE=1 SV=2,Mus musculus,710,1021.0,0.0,84.93,,710,603,3,74,67,702,1,710,91,702
+FBXW7,Q9VZF4,F-box/WD repeat-containing protein 7 OS=Drosophila melanogaster OX=7227 GN=ago PE=1 SV=1,Drosophila melanogaster,1326,651.0,0.0,73.934,,422,312,2,29,308,700,898,1319,56,702
+FBXW7,Q93794,F-box/WD repeat-containing protein sel-10 OS=Caenorhabditis elegans OX=6239 GN=sel-10 PE=1 SV=3,Caenorhabditis elegans,587,377.0,1.88e-121,47.162,,458,216,9,69,308,699,130,584,56,702
+FBXW7,Q61FW2,F-box/WD repeat-containing protein sel-10 OS=Caenorhabditis briggsae OX=6238 GN=sel-10 PE=3 SV=1,Caenorhabditis briggsae,589,370.0,1.7500000000000001e-118,46.187,,459,212,10,69,308,700,132,587,56,702
+FBXW7,P53699,Cell division control protein 4 OS=Candida albicans OX=5476 GN=CDC4 PE=3 SV=1,Candida albicans,684,206.0,5.900000000000001e-56,30.407,,467,142,12,84,307,697,220,678,56,702
+FBXW7,P39014,F-box protein MET30 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=MET30 PE=1 SV=1,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),640,197.0,3.96e-53,31.1,,418,130,11,89,308,655,190,588,50,702
+FBXW7,A0A2R8QFQ6,F-box and WD repeat domain-containing 11-A OS=Danio rerio OX=7955 GN=fbxw11a PE=2 SV=1,Danio rerio,562,195.0,4.38e-53,29.491,,373,110,7,42,296,649,144,493,51,702
+FBXW7,Q09990,F-box/WD repeat-containing protein lin-23 OS=Caenorhabditis elegans OX=6239 GN=lin-23 PE=1 SV=2,Caenorhabditis elegans,665,197.0,8.24e-53,34.921,,315,110,7,27,343,649,160,455,45,702
+FBXW7,Q9UKB1,F-box/WD repeat-containing protein 11 OS=Homo sapiens OX=9606 GN=FBXW11 PE=1 SV=1,Homo sapiens,542,192.0,4.98e-52,29.363,,361,106,6,36,308,649,130,473,49,702
+FBXW7,Q5SRY7,F-box/WD repeat-containing protein 11 OS=Mus musculus OX=10090 GN=Fbxw11 PE=1 SV=1,Mus musculus,542,192.0,5.8999999999999995e-52,29.363,,361,106,6,36,308,649,130,473,49,702
+FBXW7,A0A2R8RWN9,F-box and WD repeat domain-containing 11-B OS=Danio rerio OX=7955 GN=fbxw11b PE=2 SV=1,Danio rerio,534,191.0,1.08e-51,29.491,,373,110,7,42,296,649,116,465,50,702
+FBXW7,Q91854,Beta-TrCP OS=Xenopus laevis OX=8355 GN=fbxw1 PE=1 SV=1,Xenopus laevis,518,189.0,2.48e-51,30.833,,360,111,7,38,308,646,120,462,56,702
+FBXW7,Q9Y297,F-box/WD repeat-containing protein 1A OS=Homo sapiens OX=9606 GN=BTRC PE=1 SV=1,Homo sapiens,605,189.0,1.61e-50,31.111,,360,112,7,38,308,646,191,533,56,702
+FBXW7,Q3ULA2,F-box/WD repeat-containing protein 1A OS=Mus musculus OX=10090 GN=Btrc PE=1 SV=2,Mus musculus,605,188.0,3.9e-50,30.833,,360,111,7,38,308,646,191,533,56,702
+FBXW7,P87053,F-box/WD repeat-containing protein pof1 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pof1 PE=1 SV=1,Schizosaccharomyces pombe (strain 972 / ATCC 24843),605,187.0,7.76e-50,30.769,,403,124,10,83,308,645,116,500,49,702
+FBXW7,C5FP68,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Arthroderma otae (strain ATCC MYA-4605 / CBS 113480) OX=554155 GN=sconB PE=3 SV=1,Arthroderma otae (strain ATCC MYA-4605 / CBS 113480),674,185.0,1.0999999999999999e-48,27.015,,459,124,10,125,308,647,221,673,48,702
+FBXW7,D4AM37,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371) OX=663331 GN=sconB PE=3 SV=1,Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371),663,176.0,1.18e-45,29.812,,426,127,12,76,308,678,204,608,53,702
+FBXW7,D4D8P3,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Trichophyton verrucosum (strain HKI 0517) OX=663202 GN=sconB PE=3 SV=1,Trichophyton verrucosum (strain HKI 0517),663,176.0,1.4099999999999998e-45,29.812,,426,127,12,76,308,678,204,608,53,702
+FBXW7,P07834,Cell division control protein 4 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=CDC4 PE=1 SV=2,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),779,176.0,2.5899999999999998e-45,27.215,,474,129,15,93,307,697,280,743,56,702
+FBXW7,B6Q4Z5,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Talaromyces marneffei (strain ATCC 18224 / CBS 334.59 / QM 7333) OX=441960 GN=sconB PE=3 SV=1,Talaromyces marneffei (strain ATCC 18224 / CBS 334.59 / QM 7333),660,175.0,3.49e-45,31.818,,352,112,7,80,371,647,313,659,39,702
+FBXW7,O14170,WD repeat-containing protein pop2 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pop2 PE=1 SV=1,Schizosaccharomyces pombe (strain 972 / ATCC 24843),703,175.0,3.5399999999999996e-45,30.556,,360,110,7,76,402,697,351,698,43,702
+FBXW7,Q09855,F-box/WD repeat-containing protein pof11 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pof11 PE=1 SV=2,Schizosaccharomyces pombe (strain 972 / ATCC 24843),506,170.0,2.09e-44,27.456,,397,109,10,69,308,650,79,460,49,702
+FBXW7,B8M7Q5,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Talaromyces stipitatus (strain ATCC 10500 / CBS 375.48 / QM 6759 / NRRL 1006) OX=441959 GN=sconB PE=3 SV=1,Talaromyces stipitatus (strain ATCC 10500 / CBS 375.48 / QM 6759 / NRRL 1006),667,172.0,2.83e-44,31.818,,352,112,7,80,371,647,320,666,42,702
+FBXW7,Q00808,Vegetative incompatibility protein HET-E-1 OS=Podospora anserina OX=2587412 GN=HET-E1 PE=4 SV=1,Podospora anserina,1356,174.0,5.93e-44,35.241,,332,117,10,47,395,687,835,1158,43,702
+FBXW7,A1C7E4,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus clavatus (strain ATCC 1007 / CBS 513.65 / DSM 816 / NCTC 3887 / NRRL 1 / QM 1276 / 107) OX=344612 GN=sconB PE=3 SV=1,Aspergillus clavatus (strain ATCC 1007 / CBS 513.65 / DSM 816 / NCTC 3887 / NRRL 1 / QM 1276 / 107),700,168.0,1.3099999999999999e-42,30.601,,366,112,7,91,369,648,340,700,43,702
+FBXW7,Q8YRI1,Uncharacterized WD repeat-containing protein alr3466 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr3466 PE=4 SV=1,Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576),1526,170.0,1.57e-42,35.357,,280,99,8,26,386,655,891,1154,43,702
+FBXW7,Q0CY32,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus terreus (strain NIH 2624 / FGSC A1156) OX=341663 GN=sconB PE=3 SV=1,Aspergillus terreus (strain NIH 2624 / FGSC A1156),673,167.0,1.79e-42,30.601,,366,112,7,91,369,648,313,673,40,702
+FBXW7,Q4X0A9,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) OX=330879 GN=sconB PE=3 SV=1,Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293),696,166.0,4.01e-42,30.328,,366,111,7,91,369,648,336,696,40,702
+FBXW7,B0XTS1,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus fumigatus (strain CBS 144.89 / FGSC A1163 / CEA10) OX=451804 GN=sconB PE=3 SV=1,Aspergillus fumigatus (strain CBS 144.89 / FGSC A1163 / CEA10),696,166.0,4.01e-42,30.328,,366,111,7,91,369,648,336,696,40,702
+FBXW7,B8NGT5,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus flavus (strain ATCC 200026 / FGSC A1120 / IAM 13836 / NRRL 3357 / JCM 12722 / SRRC 167) OX=332952 GN=sconB PE=3 SV=1,Aspergillus flavus (strain ATCC 200026 / FGSC A1120 / IAM 13836 / NRRL 3357 / JCM 12722 / SRRC 167),706,166.0,4.9299999999999993e-42,31.129,,363,113,7,89,369,647,348,705,40,702
+FBXW7,Q2UFN8,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus oryzae (strain ATCC 42149 / RIB 40) OX=510516 GN=sconB PE=3 SV=1,Aspergillus oryzae (strain ATCC 42149 / RIB 40),705,166.0,5.32e-42,31.129,,363,113,7,89,369,647,347,704,40,702
+FBXW7,A1DHW6,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus fischeri (strain ATCC 1020 / DSM 3700 / CBS 544.65 / FGSC A1164 / JCM 1740 / NRRL 181 / WB 181) OX=331117 GN=sconB PE=3 SV=1,Aspergillus fischeri (strain ATCC 1020 / DSM 3700 / CBS 544.65 / FGSC A1164 / JCM 1740 / NRRL 181 / WB 181),689,166.0,5.979999999999999e-42,30.328,,366,111,7,91,369,648,329,689,40,702
+FBXW7,Q00659,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) OX=227321 GN=sconB PE=3 SV=2,Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139),678,164.0,2.44e-41,30.328,,366,111,7,91,369,648,318,678,40,702
+FBXW7,P90648,Myosin heavy chain kinase B OS=Dictyostelium discoideum OX=44689 GN=mhkB PE=1 SV=1,Dictyostelium discoideum,732,160.0,4.71e-40,35.424,,271,96,6,24,391,659,451,699,39,702
+FBXW7,Q5BK30,Dynein assembly factor with WD repeat domains 1 OS=Rattus norvegicus OX=10116 GN=Daw1 PE=2 SV=1,Rattus norvegicus,415,155.0,7.81e-40,30.565,,301,92,8,43,395,655,86,383,37,702
+FBXW7,A2QCU8,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Aspergillus niger (strain ATCC MYA-4892 / CBS 513.88 / FGSC A1513) OX=425011 GN=sconB PE=3 SV=1,Aspergillus niger (strain ATCC MYA-4892 / CBS 513.88 / FGSC A1513),670,157.0,3.23e-39,28.689,,366,105,7,91,369,648,310,670,40,702
+FBXW7,Q8N136,Dynein assembly factor with WD repeat domains 1 OS=Homo sapiens OX=9606 GN=DAW1 PE=1 SV=1,Homo sapiens,415,152.0,9.14e-39,30.233,,301,91,8,43,395,655,86,383,39,702
+FBXW7,Q498M4,WD repeat-containing protein 5 OS=Rattus norvegicus OX=10116 GN=Wdr5 PE=1 SV=1,Rattus norvegicus,334,148.0,2.69e-38,32.364,,275,89,10,34,397,655,41,297,39,702
+FBXW7,P61965,WD repeat-containing protein 5 OS=Mus musculus OX=10090 GN=Wdr5 PE=1 SV=1,Mus musculus,334,148.0,2.69e-38,32.364,,275,89,10,34,397,655,41,297,39,702
+FBXW7,P61964,WD repeat-containing protein 5 OS=Homo sapiens OX=9606 GN=WDR5 PE=1 SV=1,Homo sapiens,334,148.0,2.69e-38,32.364,,275,89,10,34,397,655,41,297,39,702
+FBXW7,D3Z7A5,Dynein assembly factor with WD repeat domains 1 OS=Mus musculus OX=10090 GN=Daw1 PE=2 SV=1,Mus musculus,415,150.0,2.98e-38,30.233,,301,91,8,43,395,655,86,383,39,702
+FBXW7,Q2KIG2,WD repeat-containing protein 5 OS=Bos taurus OX=9913 GN=WDR5 PE=2 SV=1,Bos taurus,334,148.0,3.44e-38,32.364,,275,89,10,34,397,655,41,297,39,702
+FBXW7,Q0P593,Dynein assembly factor with WD repeat domains 1 OS=Bos taurus OX=9913 GN=DAW1 PE=2 SV=1,Bos taurus,415,150.0,4.19e-38,29.9,,301,90,8,43,395,655,86,383,40,702
+FBXW7,Q8YTC2,Uncharacterized WD repeat-containing protein alr2800 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=alr2800 PE=4 SV=1,Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576),1258,155.0,5.87e-38,34.884,,301,105,9,44,395,655,762,1058,39,702
+FBXW7,Q3Y8L7,Dynein assembly factor with WD repeat domains 1 OS=Chlamydomonas reinhardtii OX=3055 GN=DAW1 PE=1 SV=1,Chlamydomonas reinhardtii,446,149.0,8.87e-38,31.546,,317,100,8,33,353,659,54,347,44,702
+FBXW7,P87060,WD repeat-containing protein pop1 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=pop1 PE=1 SV=1,Schizosaccharomyces pombe (strain 972 / ATCC 24843),775,153.0,1.4e-37,25.918,,463,120,15,104,313,685,312,760,55,702
+FBXW7,Q5FWQ6,Dynein assembly factor with WD repeat domains 1 OS=Xenopus laevis OX=8355 GN=daw1 PE=2 SV=1,Xenopus laevis,415,148.0,1.43e-37,30.605,,281,86,6,38,412,655,104,383,40,702
+FBXW7,Q6P2Y2,Dynein assembly factor with WD repeat domains 1 OS=Xenopus tropicalis OX=8364 GN=daw1 PE=2 SV=1,Xenopus tropicalis,415,148.0,2.1900000000000002e-37,30.249,,281,85,6,38,412,655,104,383,40,702
+FBXW7,Q86VZ2,WD repeat-containing protein 5B OS=Homo sapiens OX=9606 GN=WDR5B PE=1 SV=1,Homo sapiens,330,144.0,4.69e-37,33.21,,271,90,8,24,386,644,68,326,39,702
+FBXW7,Q4V8C4,WD repeat-containing protein 5B OS=Rattus norvegicus OX=10116 GN=Wdr5b PE=2 SV=1,Rattus norvegicus,328,144.0,6.690000000000001e-37,32.472,,271,88,8,24,386,644,66,324,38,702
+FBXW7,Q5M786,WD repeat-containing protein 5 OS=Xenopus tropicalis OX=8364 GN=wdr5 PE=2 SV=1,Xenopus tropicalis,334,144.0,7.9e-37,32.0,,275,88,10,34,397,655,41,297,39,702
+FBXW7,Q9V3J8,Protein will die slowly OS=Drosophila melanogaster OX=7227 GN=wds PE=1 SV=1,Drosophila melanogaster,361,144.0,1.6200000000000002e-36,32.727,,275,90,10,34,397,655,68,324,39,702
+FBXW7,Q5RE95,WD repeat-containing protein 5B OS=Pongo abelii OX=9601 PE=2 SV=1,Pongo abelii,330,143.0,1.72e-36,34.568,,243,84,7,23,413,644,96,326,37,702
+FBXW7,Q1LV15,Dynein assembly factor with WD repeat domains 1 OS=Danio rerio OX=7955 GN=daw1 PE=1 SV=2,Danio rerio,415,145.0,2.13e-36,32.028,,281,90,8,38,412,655,104,383,40,702
+FBXW7,Q4R8E7,Dynein assembly factor with WD repeat domains 1 OS=Macaca fascicularis OX=9541 GN=DAW1 PE=2 SV=1,Macaca fascicularis,415,143.0,7.02e-36,30.605,,281,86,8,27,386,655,119,383,39,702
+FBXW7,Q90ZL4,Lissencephaly-1 homolog OS=Xenopus laevis OX=8355 GN=pafah1b1 PE=2 SV=3,Xenopus laevis,410,143.0,7.05e-36,34.074,,270,92,7,20,395,647,144,410,37,702
+FBXW7,Q6NZH4,Lissencephaly-1 homolog OS=Xenopus tropicalis OX=8364 GN=pafah1b1 PE=2 SV=3,Xenopus tropicalis,410,142.0,1.21e-35,33.704,,270,91,7,20,395,647,144,410,37,702
+FBXW7,Q9D7H2,WD repeat-containing protein 5B OS=Mus musculus OX=10090 GN=Wdr5b PE=1 SV=1,Mus musculus,328,140.0,1.9400000000000002e-35,33.333,,243,81,7,23,413,644,94,324,38,702
+FBXW7,P63004,Platelet-activating factor acetylhydrolase IB subunit alpha OS=Rattus norvegicus OX=10116 GN=Pafah1b1 PE=1 SV=2,Rattus norvegicus,410,141.0,4.28e-35,33.704,,270,91,7,20,395,647,144,410,37,702
+FBXW7,P63005,Platelet-activating factor acetylhydrolase IB subunit beta OS=Mus musculus OX=10090 GN=Pafah1b1 PE=1 SV=2,Mus musculus,410,141.0,4.28e-35,33.704,,270,91,7,20,395,647,144,410,37,702
+FBXW7,B0LSW3,Platelet-activating factor acetylhydrolase IB subunit beta OS=Felis catus OX=9685 GN=PAFAH1B1 PE=2 SV=1,Felis catus,410,141.0,4.28e-35,33.704,,270,91,7,20,395,647,144,410,37,702
+FBXW7,P43033,Platelet-activating factor acetylhydrolase IB subunit beta OS=Bos taurus OX=9913 GN=PAFAH1B1 PE=1 SV=2,Bos taurus,410,141.0,4.6700000000000004e-35,33.704,,270,91,7,20,395,647,144,410,37,702
+FBXW7,P43034,Platelet-activating factor acetylhydrolase IB subunit beta OS=Homo sapiens OX=9606 GN=PAFAH1B1 PE=1 SV=2,Homo sapiens,410,140.0,5.19e-35,33.704,,270,91,7,20,395,647,144,410,37,702
+FBXW7,Q5REG7,Platelet-activating factor acetylhydrolase IB subunit alpha OS=Pongo abelii OX=9601 GN=PAFAH1B1 PE=2 SV=3,Pongo abelii,410,140.0,6.59e-35,33.333,,270,90,7,20,395,647,144,410,37,702
+FBXW7,Q9PTR5,Lissencephaly-1 homolog OS=Gallus gallus OX=9031 GN=PAFAH1B1 PE=2 SV=3,Gallus gallus,410,140.0,8.14e-35,33.333,,270,90,7,20,395,647,144,410,37,702
+FBXW7,Q9GL51,Platelet-activating factor acetylhydrolase IB subunit alpha OS=Sus scrofa OX=9823 GN=PAFAH1B1 PE=2 SV=3,Sus scrofa,410,140.0,9.4e-35,33.333,,270,90,7,20,395,647,144,410,37,702
+FBXW7,Q8HXX0,Platelet-activating factor acetylhydrolase IB subunit alpha OS=Macaca fascicularis OX=9541 GN=PAFAH1B1 PE=2 SV=3,Macaca fascicularis,410,140.0,1.22e-34,33.333,,270,90,7,20,395,647,144,410,37,702
+FBXW7,Q4RJN5,Lissencephaly-1 homolog OS=Tetraodon nigroviridis OX=99883 GN=pafah1b1 PE=3 SV=1,Tetraodon nigroviridis,410,139.0,1.78e-34,33.577,,274,92,8,28,395,647,144,410,38,702
+FBXW7,A8X8C6,WD repeat-containing protein wdr-5.1 OS=Caenorhabditis briggsae OX=6238 GN=wdr-5.1 PE=4 SV=1,Caenorhabditis briggsae,368,138.0,2.46e-34,32.0,,275,88,10,34,397,655,75,331,38,702
+FBXW7,Q5IS43,Platelet-activating factor acetylhydrolase IB subunit alpha OS=Pan troglodytes OX=9598 GN=PAFAH1B1 PE=2 SV=3,Pan troglodytes,410,139.0,2.6099999999999997e-34,33.333,,270,90,7,20,395,647,144,410,37,702
+FBXW7,C4Q0P6,Lissencephaly-1 homolog OS=Schistosoma mansoni OX=6183 GN=Smp_129340 PE=3 SV=1,Schistosoma mansoni,417,138.0,4.05e-34,32.234,,273,88,8,15,385,647,150,417,38,702
+FBXW7,B5X3Z6,Lissencephaly-1 homolog A OS=Salmo salar OX=8030 GN=pafah1b1-1 PE=2 SV=1,Salmo salar,410,138.0,5.3999999999999995e-34,33.212,,274,91,8,28,395,647,144,410,37,702
+FBXW7,C3XVT5,Lissencephaly-1 homolog OS=Branchiostoma floridae OX=7739 GN=BRAFLDRAFT_59218 PE=3 SV=1,Branchiostoma floridae,406,136.0,1.93e-33,33.209,,268,89,7,18,395,647,142,406,40,702
+FBXW7,Q17963,WD repeat-containing protein wdr-5.1 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.1 PE=1 SV=1,Caenorhabditis elegans,376,135.0,2.22e-33,32.117,,274,88,9,32,397,655,83,339,38,702
+FBXW7,Q7T394,Lissencephaly-1 homolog A OS=Danio rerio OX=7955 GN=pafah1b1a PE=2 SV=3,Danio rerio,410,135.0,3.85e-33,33.212,,274,91,8,28,395,647,144,410,38,702
+FBXW7,Q803D2,Lissencephaly-1 homolog B OS=Danio rerio OX=7955 GN=pafah1b1b PE=2 SV=3,Danio rerio,410,135.0,4.07e-33,33.704,,270,91,8,20,395,647,144,410,38,702
+FBXW7,Q86TI4,WD repeat-containing protein 86 OS=Homo sapiens OX=9606 GN=WDR86 PE=1 SV=3,Homo sapiens,376,134.0,8.88e-33,31.89,,254,81,4,19,412,655,27,271,38,702
+FBXW7,Q8YV57,Uncharacterized WD repeat-containing protein all2124 OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=all2124 PE=4 SV=1,Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576),1683,139.0,9.19e-33,32.986,,288,95,10,34,390,666,1061,1325,42,702
+FBXW7,Q23256,WD repeat-containing protein wdr-5.3 OS=Caenorhabditis elegans OX=6239 GN=wdr-5.3 PE=3 SV=1,Caenorhabditis elegans,501,135.0,1.85e-32,30.282,,284,86,9,32,387,655,199,465,38,702
+FBXW7,P42527,Myosin heavy chain kinase A OS=Dictyostelium discoideum OX=44689 GN=mhkA PE=1 SV=2,Dictyostelium discoideum,1146,138.0,1.8700000000000002e-32,34.583,,240,83,6,25,412,645,922,1142,38,702
+FBXW7,Q01277,Probable E3 ubiquitin ligase complex SCF subunit scon-2 OS=Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) OX=367110 GN=scon-2 PE=1 SV=1,Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987),650,136.0,2.3800000000000002e-32,38.235,,204,78,4,15,372,575,266,454,49,702
+FBXW7,Q54R82,Mitogen-activated protein kinase kinase kinase A OS=Dictyostelium discoideum OX=44689 GN=mkkA PE=1 SV=2,Dictyostelium discoideum,942,137.0,2.85e-32,24.76,,416,103,13,77,317,678,536,928,52,702
+FBXW7,Q54KL5,WD repeat-containing protein 5 homolog OS=Dictyostelium discoideum OX=44689 GN=wdr5 PE=3 SV=1,Dictyostelium discoideum,335,129.0,9.76e-32,30.82,,305,94,11,42,397,683,42,322,41,702
+FBXW7,Q8W1K8,Protein Mut11 OS=Chlamydomonas reinhardtii OX=3055 GN=Mut11 PE=2 SV=1,Chlamydomonas reinhardtii,370,130.0,1.1e-31,30.314,,287,87,9,42,391,652,30,299,37,702
+FBXW7,B6GZA1,Probable E3 ubiquitin ligase complex SCF subunit sconB OS=Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255) OX=500485 GN=sconB PE=3 SV=1,Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255),673,134.0,1.55e-31,28.962,,366,106,13,62,308,653,174,497,49,702
+FBXW7,Q9M2Z2,COMPASS-like H3K4 histone methylase component WDR5A OS=Arabidopsis thaliana OX=3702 GN=WDR5A PE=1 SV=1,Arabidopsis thaliana,317,128.0,1.92e-31,31.939,,263,84,9,36,412,655,36,281,35,702
+FBXW7,B3S4I5,Lissencephaly-1 homolog OS=Trichoplax adhaerens OX=10228 GN=TRIADDRAFT_50647 PE=3 SV=1,Trichoplax adhaerens,409,129.0,4.58e-31,31.022,,274,85,8,28,395,647,143,409,37,702
+FBXW7,Q8I0F4,Lissencephaly-1 homolog OS=Dictyostelium discoideum OX=44689 GN=lis1 PE=1 SV=1,Dictyostelium discoideum,419,129.0,7.280000000000001e-31,29.801,,302,90,8,62,401,655,98,384,39,702
+FBXW7,B5X3C4,Lissencephaly-1 homolog B OS=Salmo salar OX=8030 GN=pafah1b1-2 PE=2 SV=1,Salmo salar,410,128.0,1.12e-30,32.593,,270,88,7,20,395,647,144,410,38,702
+FBXW7,Q9SY00,COMPASS-like H3K4 histone methylase component WDR5B OS=Arabidopsis thaliana OX=3702 GN=WDR5B PE=1 SV=1,Arabidopsis thaliana,333,126.0,1.3099999999999999e-30,31.295,,278,87,11,35,395,655,37,296,40,702
+FBXW7,B4JWA1,Lissencephaly-1 homolog OS=Drosophila grimshawi OX=7222 GN=Lis-1 PE=3 SV=1,Drosophila grimshawi,411,127.0,3.2999999999999996e-30,32.103,,271,87,8,21,395,647,144,411,37,702
+FBXW7,D3BUN1,Lissencephaly-1 homolog OS=Heterostelium pallidum (strain ATCC 26659 / Pp 5 / PN500) OX=670386 GN=PPL_11852 PE=3 SV=1,Heterostelium pallidum (strain ATCC 26659 / Pp 5 / PN500),417,127.0,3.8699999999999995e-30,30.696,,316,97,10,64,387,655,84,382,39,702
+FBXW7,Q4P9P9,Nuclear distribution protein PAC1 OS=Mycosarcoma maydis OX=5270 GN=PAC1 PE=3 SV=1,Mycosarcoma maydis,453,127.0,5.93e-30,32.143,,308,99,10,54,385,644,150,451,40,702
+FBXW7,A7S338,Lissencephaly-1 homolog OS=Nematostella vectensis OX=45351 GN=v1g242515 PE=3 SV=1,Nematostella vectensis,409,126.0,6.18e-30,32.841,,271,89,7,21,395,647,142,409,38,702
+FBXW7,B7PS00,Lissencephaly-1 homolog OS=Ixodes scapularis OX=6945 GN=IscW_ISCW007420 PE=3 SV=2,Ixodes scapularis,411,125.0,1.0400000000000001e-29,32.364,,275,89,8,27,395,647,142,411,37,702
+FBXW7,B3MEY6,Lissencephaly-1 homolog OS=Drosophila ananassae OX=7217 GN=Lis-1 PE=3 SV=1,Drosophila ananassae,411,125.0,1.43e-29,32.103,,271,87,8,21,395,647,144,411,37,702
+FBXW7,B4QHG6,Lissencephaly-1 homolog OS=Drosophila simulans OX=7240 GN=Lis-1 PE=3 SV=1,Drosophila simulans,411,125.0,1.47e-29,31.734,,271,86,8,21,395,647,144,411,37,702

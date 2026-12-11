@@ -1,0 +1,201 @@
+orf,rid,accession,description,organism,subject_len,bitscore,evalue,pident,ppos,aln_len,identities,gap_open,q_start,q_end,s_start,s_end,qcov,query_len
+ORF1,HFEP1XD3016,MIO5456593.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.],Duodenibacillus sp.,340,330,1.07e-110,98.204,98.8,167,164,0,1,167,174,340,100.0,167
+ORF1,HFEP1XD3016,HIT9321000.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,341,243,1e-76,71.257,79.04,167,119,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIT9670786.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,341,239,2.72e-75,70.659,78.44,167,118,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,MJG0814797.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,341,239,2.75e-75,70.659,78.44,167,118,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,MIQ6823696.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,341,239,3.1300000000000003e-75,70.659,78.44,167,118,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIQ9318907.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,341,239,7.16e-75,70.06,79.04,167,117,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,WP_118275964.1,L-threonylcarbamoyladenylate synthase [Sutterella sp. AM11-39],Sutterella sp. AM11-39,341,238,8.07e-75,70.06,78.44,167,117,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIQ0699370.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,341,238,1.27e-74,70.659,78.44,167,118,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HJA16917.1,threonylcarbamoyl-AMP synthase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,341,238,1.3599999999999999e-74,70.06,78.44,167,117,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIQ2890171.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,341,237,3.5799999999999995e-74,70.06,77.84,167,117,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIP9989911.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,341,221,3.51e-68,69.461,77.84,167,116,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIQ9155402.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,341,221,5.48e-68,68.862,77.84,167,115,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,MIQ1507616.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,341,221,5.599999999999999e-68,68.862,77.84,167,115,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIQ8398167.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,341,221,7.67e-68,68.862,77.84,167,115,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIQ8622473.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,341,221,7.749999999999999e-68,68.862,77.84,167,115,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HJA10033.1,threonylcarbamoyl-AMP synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,341,220,1.22e-67,68.263,77.84,167,114,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIQ9271193.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,341,220,1.24e-67,68.862,77.25,167,115,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,MJG1587784.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,341,218,8.269999999999999e-67,68.263,77.25,167,114,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,MIP4743312.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,341,217,2.64e-66,67.665,76.65,167,113,0,1,167,175,341,100.0,167
+ORF1,HFEP1XD3016,HIS7848451.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,323,204,2.3e-61,68.276,78.62,145,99,0,1,145,175,319,87.0,167
+ORF1,HFEP1XD3016,HIQ8864522.1,L-threonylcarbamoyladenylate synthase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,317,198,2.48e-59,67.606,78.87,142,96,0,1,142,175,316,85.0,167
+ORF1,HFEP1XD3016,HIR0105253.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.],Duodenibacillus sp.,279,177,1.72e-51,56.97,72.12,165,94,2,1,164,115,276,98.0,167
+ORF1,HFEP1XD3016,MDD7427711.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,338,175,3.55e-50,56.97,71.52,165,94,2,1,164,174,335,98.0,167
+ORF1,HFEP1XD3016,MCI5991195.1,threonylcarbamoyl-AMP synthase [Sutterella sp.],Sutterella sp.,338,175,4.13e-50,56.97,71.52,165,94,2,1,164,174,335,98.0,167
+ORF1,HFEP1XD3016,MIE3919497.1,threonylcarbamoyl-AMP synthase [Burkholderiaceae bacterium],Burkholderiaceae bacterium,338,173,2.1e-49,55.488,71.34,164,91,1,1,164,174,335,98.0,167
+ORF1,HFEP1XD3016,MCI6631438.1,threonylcarbamoyl-AMP synthase [Sutterella sp.],Sutterella sp.,338,173,2.47e-49,56.364,70.91,165,93,2,1,164,174,335,98.0,167
+ORF1,HFEP1XD3016,MIN5625318.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,281,171,3.86e-49,54.321,68.52,162,88,1,1,162,122,281,97.0,167
+ORF1,HFEP1XD3016,HIQ9024319.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.],Duodenibacillus sp.,338,172,4.62e-49,56.97,70.91,165,94,2,1,164,174,335,98.0,167
+ORF1,HFEP1XD3016,WP_062331812.1,MULTISPECIES: L-threonylcarbamoyladenylate synthase [unclassified Sutterella],unclassified Sutterella,331,171,1.09e-48,54.321,68.52,162,88,1,1,162,172,331,97.0,167
+ORF1,HFEP1XD3016,WP_005437266.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,331,171,1.12e-48,54.321,68.52,162,88,1,1,162,172,331,97.0,167
+ORF1,HFEP1XD3016,MIN5621012.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,331,171,1.1499999999999999e-48,54.321,68.52,162,88,1,1,162,172,331,97.0,167
+ORF1,HFEP1XD3016,HIT8698586.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,331,171,1.5e-48,54.321,68.52,162,88,1,1,162,172,331,97.0,167
+ORF1,HFEP1XD3016,HIQ0920424.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,347,171,1.7199999999999998e-48,54.321,68.52,162,88,1,1,162,188,347,97.0,167
+ORF1,HFEP1XD3016,MFR4642677.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,331,170,3.53e-48,53.704,67.9,162,87,1,1,162,172,331,97.0,167
+ORF1,HFEP1XD3016,HIR1183959.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,331,170,4.9299999999999995e-48,53.704,68.52,162,87,1,1,162,172,331,97.0,167
+ORF1,HFEP1XD3016,HIQ0083886.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,331,167,3.28e-47,52.469,67.9,162,85,1,1,162,172,331,97.0,167
+ORF1,HFEP1XD3016,MDY6011080.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.],Duodenibacillus sp.,337,167,7.36e-47,56.098,69.51,164,92,2,1,164,174,334,98.0,167
+ORF1,HFEP1XD3016,MBO5658863.1,threonylcarbamoyl-AMP synthase [Duodenibacillus sp.],Duodenibacillus sp.,328,166,1.4199999999999998e-46,56.098,67.68,164,92,2,1,164,166,327,98.0,167
+ORF1,HFEP1XD3016,HIT0847338.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.],Duodenibacillus sp.,334,162,4.64e-45,55.215,66.87,163,90,1,2,164,171,329,98.0,167
+ORF1,HFEP1XD3016,MDR3898643.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.],Duodenibacillus sp.,334,162,5.94e-45,55.215,66.87,163,90,1,2,164,171,329,98.0,167
+ORF1,HFEP1XD3016,HIT9599568.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.],Duodenibacillus sp.,334,161,7.61e-45,55.215,66.87,163,90,1,2,164,171,329,98.0,167
+ORF1,HFEP1XD3016,HIT8577629.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus sp.],Duodenibacillus sp.,343,161,9.77e-45,55.09,67.66,167,92,2,1,164,174,340,98.0,167
+ORF1,HFEP1XD3016,MFR6358532.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,331,159,5.4e-44,51.852,66.05,162,84,1,1,162,172,331,97.0,167
+ORF1,HFEP1XD3016,HIQ2478403.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,330,156,1.07e-42,49.383,64.81,162,80,1,1,162,171,330,97.0,167
+ORF1,HFEP1XD3016,MBS5490947.1,threonylcarbamoyl-AMP synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,330,155,1.28e-42,49.383,64.81,162,80,1,1,162,171,330,97.0,167
+ORF1,HFEP1XD3016,HIT0378403.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,330,155,1.9699999999999998e-42,53.704,66.05,162,87,2,1,162,171,330,97.0,167
+ORF1,HFEP1XD3016,WP_120177699.1,L-threonylcarbamoyladenylate synthase [Sutterella megalosphaeroides],Sutterella megalosphaeroides,335,154,5.0699999999999994e-42,52.727,66.06,165,87,2,1,162,171,335,97.0,167
+ORF1,HFEP1XD3016,MCI5897282.1,threonylcarbamoyl-AMP synthase [Sutterella sp.],Sutterella sp.,326,154,5.84e-42,50.0,63.58,162,81,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,HIQ8940075.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,332,153,1.6099999999999999e-41,51.205,66.27,166,85,4,1,162,171,332,97.0,167
+ORF1,HFEP1XD3016,MIP8973783.1,L-threonylcarbamoyladenylate synthase [Candidatus Aphodousia sp.],Candidatus Aphodousia sp.,326,152,1.96e-41,49.383,65.43,162,80,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,MBQ9241520.1,threonylcarbamoyl-AMP synthase [Duodenibacillus sp.],Duodenibacillus sp.,329,152,2.91e-41,51.22,64.63,164,84,2,2,162,171,329,96.0,167
+ORF1,HFEP1XD3016,HBC69132.1,translation factor Sua5 [Sutterella sp.],Sutterella sp.,252,150,3.11e-41,51.22,64.02,164,84,2,2,162,94,252,96.0,167
+ORF1,HFEP1XD3016,HET9012632.1,L-threonylcarbamoyladenylate synthase [Gemmatimonadaceae bacterium],Gemmatimonadaceae bacterium,332,151,7.209999999999999e-41,48.503,64.07,167,81,1,1,167,167,331,100.0,167
+ORF1,HFEP1XD3016,MBP3438687.1,threonylcarbamoyl-AMP synthase [Sutterella sp.],Sutterella sp.,330,151,7.91e-41,50.0,65.43,162,81,1,1,162,171,330,97.0,167
+ORF1,HFEP1XD3016,MDY4163229.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,330,151,8.08e-41,49.383,64.81,162,80,1,1,162,171,330,97.0,167
+ORF1,HFEP1XD3016,MDY3115120.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,331,150,1.19e-40,47.273,64.85,165,78,2,1,162,174,331,97.0,167
+ORF1,HFEP1XD3016,HIU36826.1,threonylcarbamoyl-AMP synthase [Candidatus Aphodousia faecigallinarum],Candidatus Aphodousia faecigallinarum,326,150,1.2099999999999999e-40,48.148,62.96,162,78,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,HIR1225357.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,252,148,1.33e-40,49.112,61.54,169,83,3,1,162,94,252,97.0,167
+ORF1,HFEP1XD3016,MHL5350116.1,L-threonylcarbamoyladenylate synthase [Pseudomonadota bacterium],Pseudomonadota bacterium,341,150,2.5599999999999997e-40,53.086,66.05,162,86,1,1,162,175,334,97.0,167
+ORF1,HFEP1XD3016,WP_337389740.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,335,150,3.1499999999999997e-40,50.898,62.87,167,85,2,1,164,170,333,98.0,167
+ORF1,HFEP1XD3016,WP_303333937.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,335,149,7.409999999999999e-40,50.909,64.85,165,84,1,1,162,171,335,97.0,167
+ORF1,HFEP1XD3016,MFU0841534.1,Threonylcarbamoyl-AMP synthase [Burkholderia sp.],Burkholderia sp.,331,149,7.609999999999999e-40,50.909,64.85,165,84,2,1,162,172,331,97.0,167
+ORF1,HFEP1XD3016,MBS5290967.1,threonylcarbamoyl-AMP synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,330,148,1.06e-39,49.112,61.54,169,83,3,1,162,172,330,97.0,167
+ORF1,HFEP1XD3016,MDU5054791.1,L-threonylcarbamoyladenylate synthase [Sutterella wadsworthensis],Sutterella wadsworthensis,331,148,1.06e-39,48.521,61.54,169,82,3,1,162,173,331,97.0,167
+ORF1,HFEP1XD3016,HIP9733634.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,331,148,1.16e-39,49.112,61.54,169,83,3,1,162,173,331,97.0,167
+ORF1,HFEP1XD3016,HIT9760654.1,L-threonylcarbamoyladenylate synthase [Candidatus Aphodousia sp.],Candidatus Aphodousia sp.,326,147,2.35e-39,48.765,62.35,162,79,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,HSS29064.1,L-threonylcarbamoyladenylate synthase [Usitatibacter sp.],Usitatibacter sp.,320,146,6.8e-39,49.689,67.7,161,80,2,2,162,159,313,96.0,167
+ORF1,HFEP1XD3016,WP_418743899.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,335,146,6.8e-39,49.701,62.87,167,83,2,1,164,170,333,98.0,167
+ORF1,HFEP1XD3016,MBS1385910.1,threonylcarbamoyl-AMP synthase [Duodenibacillus sp.],Duodenibacillus sp.,335,146,7.33e-39,50.898,64.67,167,85,3,1,164,170,333,98.0,167
+ORF1,HFEP1XD3016,WP_337474300.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,335,146,7.73e-39,50.299,62.28,167,84,2,1,164,170,333,98.0,167
+ORF1,HFEP1XD3016,HIR0969481.1,L-threonylcarbamoyladenylate synthase [Candidatus Aphodousia sp.],Candidatus Aphodousia sp.,326,145,8.5e-39,48.765,62.35,162,79,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,MCS7102215.1,Sua5/YciO/YrdC/YwlC family protein [Burkholderiaceae bacterium],Burkholderiaceae bacterium,172,141,8.75e-39,50.898,62.87,167,85,3,1,165,4,166,99.0,167
+ORF1,HFEP1XD3016,WP_074009769.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,335,146,9.07e-39,49.701,62.87,167,83,2,1,164,170,333,98.0,167
+ORF1,HFEP1XD3016,HIU83895.1,threonylcarbamoyl-AMP synthase [Candidatus Aphodousia gallistercoris],Candidatus Aphodousia gallistercoris,327,145,1.1999999999999998e-38,50.617,64.2,162,82,3,1,162,170,327,97.0,167
+ORF1,HFEP1XD3016,MGE5338844.1,L-threonylcarbamoyladenylate synthase [Gemmatimonadota bacterium],Gemmatimonadota bacterium,338,145,1.8799999999999998e-38,51.852,64.81,162,84,2,1,162,179,338,97.0,167
+ORF1,HFEP1XD3016,WP_274956589.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,335,145,1.94e-38,49.701,62.28,167,83,2,1,164,170,333,98.0,167
+ORF1,HFEP1XD3016,HPE02683.1,L-threonylcarbamoyladenylate synthase [Burkholderiaceae bacterium],Burkholderiaceae bacterium,329,145,2.0099999999999999e-38,51.235,66.05,162,83,2,1,162,169,328,97.0,167
+ORF1,HFEP1XD3016,MFN9029168.1,L-threonylcarbamoyladenylate synthase [Betaproteobacteria bacterium],Betaproteobacteria bacterium,331,145,2.04e-38,53.125,63.12,160,85,2,2,161,171,328,96.0,167
+ORF1,HFEP1XD3016,HEX5640045.1,L-threonylcarbamoyladenylate synthase [Burkholderiaceae bacterium],Burkholderiaceae bacterium,335,145,2.14e-38,48.765,62.96,162,79,1,1,162,167,326,97.0,167
+ORF1,HFEP1XD3016,WP_288344863.1,L-threonylcarbamoyladenylate synthase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,335,145,2.23e-38,49.102,62.87,167,82,2,1,164,170,333,98.0,167
+ORF1,HFEP1XD3016,MDM8087142.1,L-threonylcarbamoyladenylate synthase [Parasutterella secunda],Parasutterella secunda,326,144,2.56e-38,46.914,62.35,162,76,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,MIP6760946.1,L-threonylcarbamoyladenylate synthase [Candidatus Aphodousia faecalis],Candidatus Aphodousia faecalis,326,144,2.85e-38,46.914,62.35,162,76,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,MGZ8994827.1,L-threonylcarbamoyladenylate synthase [Burkholderiaceae bacterium],Burkholderiaceae bacterium,331,144,2.9e-38,47.273,63.03,165,78,2,1,163,167,327,98.0,167
+ORF1,HFEP1XD3016,HIT0807287.1,L-threonylcarbamoyladenylate synthase [Candidatus Sutterella merdavium],Candidatus Sutterella merdavium,329,144,3.15e-38,50.0,59.88,162,81,1,1,162,170,329,97.0,167
+ORF1,HFEP1XD3016,MCA3218747.1,threonylcarbamoyl-AMP synthase [Burkholderiales bacterium],Burkholderiales bacterium,331,144,3.41e-38,53.125,63.12,160,85,2,2,161,171,328,96.0,167
+ORF1,HFEP1XD3016,CDD69704.1,sua5/YciO/YrdC/YwlC family protein [Sutterella sp. CAG:397],Sutterella sp. CAG:397,335,144,3.45e-38,49.102,62.87,167,82,2,1,164,170,333,98.0,167
+ORF1,HFEP1XD3016,MFO0145121.1,L-threonylcarbamoyladenylate synthase [Betaproteobacteria bacterium],Betaproteobacteria bacterium,331,144,3.4799999999999997e-38,53.125,63.12,160,85,2,2,161,171,328,96.0,167
+ORF1,HFEP1XD3016,HIR2892784.1,L-threonylcarbamoyladenylate synthase [Burkholderiaceae bacterium],Burkholderiaceae bacterium,335,144,4.6099999999999997e-38,48.148,62.35,162,78,1,1,162,167,326,97.0,167
+ORF1,HFEP1XD3016,MFM2445663.1,hypothetical protein [Pseudomonadota bacterium],Pseudomonadota bacterium,329,144,5.5e-38,50.617,65.43,162,82,2,1,162,169,328,97.0,167
+ORF1,HFEP1XD3016,MCF0254369.1,threonylcarbamoyl-AMP synthase [Duodenibacillus sp.],Duodenibacillus sp.,337,144,5.54e-38,52.439,64.63,164,86,1,1,164,170,331,98.0,167
+ORF1,HFEP1XD3016,HRZ02357.1,L-threonylcarbamoyladenylate synthase [Burkholderiaceae bacterium],Burkholderiaceae bacterium,329,144,5.8e-38,50.617,65.43,162,82,2,1,162,169,328,97.0,167
+ORF1,HFEP1XD3016,HIS7727866.1,L-threonylcarbamoyladenylate synthase [Candidatus Aphodousia faecavium],Candidatus Aphodousia faecavium,169,138,9.369999999999999e-38,46.296,62.35,162,75,3,1,162,12,169,97.0,167
+ORF1,HFEP1XD3016,MHT5932443.1,L-threonylcarbamoyladenylate synthase [Burkholderiaceae bacterium],Burkholderiaceae bacterium,205,139,9.66e-38,49.068,63.35,161,79,2,1,161,46,204,96.0,167
+ORF1,HFEP1XD3016,MCR8920465.1,L-threonylcarbamoyladenylate synthase [Parasutterella secunda],Parasutterella secunda,326,143,1.02e-37,46.296,61.73,162,75,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,MHL0225552.1,L-threonylcarbamoyladenylate synthase [Pseudomonadota bacterium],Pseudomonadota bacterium,333,143,1.07e-37,52.439,64.02,164,86,3,1,162,165,324,97.0,167
+ORF1,HFEP1XD3016,HIR1582249.1,L-threonylcarbamoyladenylate synthase [Candidatus Aphodousia faecalis],Candidatus Aphodousia faecalis,326,143,1.1800000000000002e-37,46.296,61.73,162,75,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,HIV7199712.1,L-threonylcarbamoyladenylate synthase [Sutterella sp.],Sutterella sp.,334,143,1.2100000000000002e-37,48.81,63.69,168,82,2,1,162,170,334,97.0,167
+ORF1,HFEP1XD3016,WP_249091375.1,L-threonylcarbamoyladenylate synthase [Parasutterella secunda],Parasutterella secunda,326,143,1.2200000000000002e-37,46.296,61.73,162,75,2,1,162,169,326,97.0,167
+ORF1,HFEP1XD3016,MEF9943809.1,L-threonylcarbamoyladenylate synthase [Burkholderiaceae bacterium],Burkholderiaceae bacterium,330,143,1.2800000000000001e-37,51.235,64.81,162,83,2,1,162,170,329,97.0,167
+ORF1,HFEP1XD3016,MDM8218259.1,L-threonylcarbamoyladenylate synthase [Parasutterella secunda],Parasutterella secunda,326,142,1.3000000000000001e-37,46.296,62.35,162,75,2,1,162,169,326,97.0,167
+ORF2,HFFPNN64016,MIO5456594.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,285,546,0.0,99.281,99.64,278,276,0,1,278,5,282,96.0,290
+ORF2,HFFPNN64016,HJA10032.1,glutamate racemase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,263,343,2.4999999999999997e-115,65.357,74.64,280,183,2,1,280,1,262,97.0,290
+ORF2,HFFPNN64016,MIP4743311.1,glutamate racemase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,263,343,2.88e-115,65.0,74.64,280,182,2,1,280,1,262,97.0,290
+ORF2,HFFPNN64016,MIQ1507615.1,glutamate racemase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,263,343,5.68e-115,65.0,74.64,280,182,2,1,280,1,262,97.0,290
+ORF2,HFFPNN64016,HIQ9271194.1,glutamate racemase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,263,342,1.45e-114,64.643,74.64,280,181,2,1,280,1,262,97.0,290
+ORF2,HFFPNN64016,HIQ9155401.1,glutamate racemase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,263,342,2.02e-114,64.643,74.29,280,181,2,1,280,1,262,97.0,290
+ORF2,HFFPNN64016,HIR0790197.1,glutamate racemase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,263,341,2.2e-114,64.643,74.64,280,181,2,1,280,1,262,97.0,290
+ORF2,HFFPNN64016,MJG1587783.1,glutamate racemase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,263,340,6.29e-114,64.643,74.29,280,181,2,1,280,1,262,97.0,290
+ORF2,HFFPNN64016,HIQ2890172.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,338,8.35e-113,64.364,74.91,275,177,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,HJA16918.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,337,1.6599999999999999e-112,64.0,75.27,275,176,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,HIT9634565.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,337,1.9e-112,63.636,75.27,275,175,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,HIQ9318908.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,337,2.16e-112,63.636,75.27,275,175,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,HIQ0696900.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,336,2.66e-112,64.0,74.91,275,176,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,HIT9321001.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,336,2.78e-112,64.0,74.91,275,176,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,MJG0814798.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,336,4.07e-112,64.0,74.91,275,176,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,HIS9960153.1,glutamate racemase [Candidatus Duodenibacillus intestinavium],Candidatus Duodenibacillus intestinavium,244,332,3.73e-111,67.176,76.72,262,176,2,1,262,1,244,90.0,290
+ORF2,HFFPNN64016,WP_118275965.1,glutamate racemase [Sutterella sp. AM11-39],Sutterella sp. AM11-39,272,333,6.33e-111,63.636,74.91,275,175,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,MIQ6823695.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,331,4.2900000000000005e-110,63.273,74.55,275,174,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,HIT8644459.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,330,8.540000000000001e-110,63.273,73.82,275,174,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,HIQ0699369.1,glutamate racemase [Candidatus Duodenibacillus intestinigallinarum],Candidatus Duodenibacillus intestinigallinarum,272,328,6.590000000000001e-109,62.909,74.18,275,173,2,1,275,1,259,95.0,290
+ORF2,HFFPNN64016,MDY6011079.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,273,300,4.04e-98,58.824,69.49,272,160,2,7,278,16,270,94.0,290
+ORF2,HFFPNN64016,HIT9599569.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,290,277,1.28e-88,55.16,67.97,281,155,2,7,280,11,289,94.0,290
+ORF2,HFFPNN64016,MDR3898644.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,290,273,2.67e-87,54.448,67.62,281,153,2,7,280,11,289,94.0,290
+ORF2,HFFPNN64016,HIT0847337.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,262,271,1e-86,65.421,78.97,214,140,0,7,220,11,224,74.0,290
+ORF2,HFFPNN64016,MCI6631439.1,glutamate racemase [Sutterella sp.],Sutterella sp.,263,268,2.0100000000000002e-85,51.264,63.54,277,142,1,2,278,1,260,96.0,290
+ORF2,HFFPNN64016,MBO5658864.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,263,266,6.32e-85,60.619,72.57,226,137,0,2,227,1,226,78.0,290
+ORF2,HFFPNN64016,HIV8161582.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,263,266,6.46e-85,51.264,63.18,277,142,1,2,278,1,260,96.0,290
+ORF2,HFFPNN64016,MIE3919498.1,glutamate racemase [Burkholderiaceae bacterium],Burkholderiaceae bacterium,263,266,7.69e-85,51.264,63.18,277,142,1,2,278,1,260,96.0,290
+ORF2,HFFPNN64016,MCI5991194.1,glutamate racemase [Sutterella sp.],Sutterella sp.,263,265,1.67e-84,50.903,63.18,277,141,1,2,278,1,260,96.0,290
+ORF2,HFFPNN64016,HIQ9024318.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,263,263,2.46e-83,50.903,62.82,277,141,1,2,278,1,260,96.0,290
+ORF2,HFFPNN64016,CDD69705.1,pseudomonas pseudoalcaligenes strain CECT 5344 WGS project CAIG00000000 data contig Ppseudo_draft_110510_contig_6 [Sutterella sp. CAG:397],Sutterella sp. CAG:397,269,261,1.41e-82,60.526,74.12,228,138,1,1,227,1,228,78.0,290
+ORF2,HFFPNN64016,WP_288344861.1,glutamate racemase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,269,259,6.67e-82,60.088,73.68,228,137,1,1,227,1,228,78.0,290
+ORF2,HFFPNN64016,WP_440265124.1,glutamate racemase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,269,259,8.95e-82,60.088,73.25,228,137,1,1,227,1,228,78.0,290
+ORF2,HFFPNN64016,HAF65773.1,glutamate racemase [Sutterella sp.],Sutterella sp.,287,259,1.55e-81,60.088,73.68,228,137,1,1,227,19,246,78.0,290
+ORF2,HFFPNN64016,WP_418743898.1,glutamate racemase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,269,257,4.69e-81,59.649,73.25,228,136,1,1,227,1,228,78.0,290
+ORF2,HFFPNN64016,WP_274956590.1,glutamate racemase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,269,257,5.58e-81,52.92,65.33,274,145,2,1,273,1,259,94.0,290
+ORF2,HFFPNN64016,HIT8577630.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,266,256,6.5e-81,60.811,73.87,222,135,1,1,221,1,222,76.0,290
+ORF2,HFFPNN64016,WP_337608531.1,glutamate racemase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,269,256,1.02e-80,59.649,73.25,228,136,1,1,227,1,228,78.0,290
+ORF2,HFFPNN64016,WP_337474301.1,glutamate racemase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,269,256,1.0300000000000001e-80,52.555,65.33,274,144,2,1,273,1,259,94.0,290
+ORF2,HFFPNN64016,WP_418497609.1,glutamate racemase [Duodenibacillus massiliensis],Duodenibacillus massiliensis,269,256,1.42e-80,59.649,73.25,228,136,1,1,227,1,228,78.0,290
+ORF2,HFFPNN64016,WP_457136506.1,glutamate racemase [Methylobacillus pratensis],Methylobacillus pratensis,282,255,3.03e-80,54.338,76.71,219,119,0,8,226,19,237,76.0,290
+ORF2,HFFPNN64016,HIU83898.1,glutamate racemase [Candidatus Aphodousia gallistercoris],Candidatus Aphodousia gallistercoris,267,254,3.4800000000000004e-80,56.579,70.18,228,129,3,8,233,7,233,78.0,290
+ORF2,HFFPNN64016,WP_337389742.1,"glutamate racemase, partial [Duodenibacillus massiliensis]",Duodenibacillus massiliensis,251,253,7.540000000000001e-80,58.772,73.25,228,134,1,1,227,1,228,78.0,290
+ORF2,HFFPNN64016,WP_459724675.1,glutamate racemase [Methylobacillus methanolivorans],Methylobacillus methanolivorans,275,253,1.57e-79,52.018,74.89,223,116,0,8,230,11,233,77.0,290
+ORF2,HFFPNN64016,WP_281537082.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,253,1.9200000000000002e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_279126579.1,MULTISPECIES: glutamate racemase [Parasutterella],Parasutterella,272,253,2.0000000000000003e-79,54.018,73.21,224,121,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_480221245.1,glutamate racemase [Methylobacillus sp. DLP286],Methylobacillus sp. DLP286,282,253,2.0600000000000002e-79,54.018,75.89,224,121,0,3,226,14,237,77.0,290
+ORF2,HFFPNN64016,WP_449026903.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,253,2.3600000000000003e-79,54.018,73.21,224,121,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_302178641.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,3.0300000000000004e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_244862367.1,MULTISPECIES: glutamate racemase [Parasutterella],Parasutterella,272,252,3.06e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_021868253.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,3.41e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_476444137.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,3.45e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,MIP6249416.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,271,252,3.5700000000000004e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,MIP6189693.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,3.6e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,MIP6163374.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,270,252,3.69e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_278660719.1,MULTISPECIES: glutamate racemase [Parasutterella],Parasutterella,272,252,3.8500000000000004e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_279175463.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,3.89e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_270208428.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,3.97e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,HIQ7858460.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,4.34e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_302295548.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,4.6300000000000006e-79,54.299,73.3,221,120,1,7,226,5,225,76.0,290
+ORF2,HFFPNN64016,WP_302300671.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,4.9900000000000007e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_370845595.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,252,5.880000000000001e-79,53.571,73.21,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_304733979.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,251,7.310000000000001e-79,53.571,72.77,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,MFL9608782.1,glutamate racemase [Methylobacillus draconifructus],Methylobacillus draconifructus,282,251,8.560000000000001e-79,53.881,76.26,219,118,0,8,226,19,237,76.0,290
+ORF2,HFFPNN64016,WP_283388085.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,251,9.91e-79,53.571,72.77,224,120,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_293737683.1,glutamate racemase [uncultured Parasutterella sp.],uncultured Parasutterella sp.,272,251,1.08e-78,53.125,72.32,224,119,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_418805986.1,glutamate racemase [Parasutterella sp.],Parasutterella sp.,272,251,1.26e-78,53.125,72.32,224,119,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,WP_300874013.1,glutamate racemase [Parasutterella sp.],Parasutterella sp.,272,250,1.93e-78,53.125,72.32,224,119,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,MDO8262683.1,glutamate racemase [Gallionella sp.],Gallionella sp.,270,250,2.42e-78,55.804,70.54,224,125,0,3,226,6,229,77.0,290
+ORF2,HFFPNN64016,MFL9711752.1,glutamate racemase [Methylobacillus draconifructus],Methylobacillus draconifructus,282,250,3.56e-78,53.425,76.26,219,117,0,8,226,19,237,76.0,290
+ORF2,HFFPNN64016,WP_337409999.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,249,7.42e-78,52.679,72.77,224,118,1,4,226,2,225,77.0,290
+ORF2,HFFPNN64016,HEU0189519.1,glutamate racemase [Gallionella sp.],Gallionella sp.,275,249,7.49e-78,56.757,70.72,222,126,0,5,226,7,228,77.0,290
+ORF2,HFFPNN64016,WP_289077461.1,glutamate racemase [uncultured Parasutterella sp.],uncultured Parasutterella sp.,263,248,9.89e-78,55.093,75.0,216,119,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,WP_290144485.1,glutamate racemase [uncultured Parasutterella sp.],uncultured Parasutterella sp.,263,248,1.03e-77,55.093,75.0,216,119,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,MJB1960641.1,glutamate racemase [Gallionella sp.],Gallionella sp.,282,248,1.5e-77,49.609,68.75,256,127,0,8,263,5,260,88.0,290
+ORF2,HFFPNN64016,MBI4755919.1,glutamate racemase [Betaproteobacteria bacterium],Betaproteobacteria bacterium,280,248,1.56e-77,55.752,70.8,226,126,0,1,226,1,226,78.0,290
+ORF2,HFFPNN64016,WP_418941546.1,glutamate racemase [Parasutterella excrementihominis],Parasutterella excrementihominis,272,248,2.16e-77,53.846,72.85,221,119,1,7,226,5,225,76.0,290
+ORF2,HFFPNN64016,MDR2880892.1,glutamate racemase [Azoarcus sp.],Azoarcus sp.,269,248,2.3300000000000003e-77,53.247,69.7,231,123,1,5,235,3,232,80.0,290
+ORF2,HFFPNN64016,WP_289171967.1,MULTISPECIES: glutamate racemase [Parasutterella],Parasutterella,264,247,3.49e-77,55.093,74.54,216,119,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,WP_304625531.1,"glutamate racemase, partial [uncultured Parasutterella sp.]",uncultured Parasutterella sp.,237,246,3.74e-77,54.63,74.07,216,118,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,MBQ9241521.1,glutamate racemase [Duodenibacillus sp.],Duodenibacillus sp.,267,247,4.11e-77,57.674,71.16,215,124,1,7,220,9,223,74.0,290
+ORF2,HFFPNN64016,MCB5191409.1,glutamate racemase [Methylobacillus arboreus],Methylobacillus arboreus,275,247,4.22e-77,52.679,72.77,224,118,0,3,226,5,228,77.0,290
+ORF2,HFFPNN64016,WP_407659203.1,glutamate racemase [Methylobacillus arboreus],Methylobacillus arboreus,279,247,4.5e-77,52.679,72.77,224,118,0,3,226,9,232,77.0,290
+ORF2,HFFPNN64016,WP_243376951.1,glutamate racemase [Mesosutterella faecium],Mesosutterella faecium,279,247,5.3500000000000005e-77,55.357,70.54,224,124,0,3,226,9,232,77.0,290
+ORF2,HFFPNN64016,WP_476403466.1,glutamate racemase [Halopseudomonas sabulinigri],Halopseudomonas sabulinigri,261,246,5.46e-77,49.219,69.92,256,126,3,7,255,4,259,86.0,290
+ORF2,HFFPNN64016,MIU6798252.1,glutamate racemase [Candidatus Sumerlaeaceae bacterium],Candidatus Sumerlaeaceae bacterium,283,247,6.5600000000000005e-77,52.889,72.0,225,119,0,2,226,20,244,78.0,290
+ORF2,HFFPNN64016,WP_290149841.1,"glutamate racemase, partial [uncultured Parasutterella sp.]",uncultured Parasutterella sp.,257,246,9.43e-77,54.63,74.07,216,118,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,MFU0841532.1,Glutamate racemase [Burkholderia sp.],Burkholderia sp.,263,246,1e-76,55.909,71.36,220,123,0,7,226,6,225,76.0,290
+ORF2,HFFPNN64016,WP_304626506.1,glutamate racemase [uncultured Parasutterella sp.],uncultured Parasutterella sp.,264,246,1.06e-76,54.63,74.07,216,118,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,WP_289163737.1,glutamate racemase [uncultured Parasutterella sp.],uncultured Parasutterella sp.,264,246,1.19e-76,54.63,74.07,216,118,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,WP_160335083.1,glutamate racemase [Parasutterella muris],Parasutterella muris,264,245,1.26e-76,54.63,74.07,216,118,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,MBS5224766.1,glutamate racemase [Parasutterella sp.],Parasutterella sp.,265,245,1.48e-76,53.67,72.94,218,117,1,10,226,1,218,75.0,290
+ORF2,HFFPNN64016,EFL83322.1,glutamate racemase [Burkholderiales bacterium 1_1_47],Burkholderiales bacterium 1_1_47,265,245,1.6e-76,53.67,72.94,218,117,1,10,226,1,218,75.0,290
+ORF2,HFFPNN64016,WP_289175366.1,glutamate racemase [uncultured Parasutterella sp.],uncultured Parasutterella sp.,264,245,1.89e-76,54.63,74.07,216,118,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,RHU68156.1,glutamate racemase [Burkholderiales bacterium],Burkholderiales bacterium,265,245,2.22e-76,53.67,72.94,218,117,1,10,226,1,218,75.0,290
+ORF2,HFFPNN64016,WP_301001585.1,glutamate racemase [uncultured Parasutterella sp.],uncultured Parasutterella sp.,264,245,2.4e-76,54.63,74.07,216,118,1,7,221,5,220,74.0,290
+ORF2,HFFPNN64016,HEY8353769.1,glutamate racemase [Methylophilaceae bacterium],Methylophilaceae bacterium,270,245,2.63e-76,53.219,71.24,233,124,1,2,233,1,233,80.0,290
+ORF2,HFFPNN64016,MDS4027143.1,glutamate racemase [Candidatus Contendibacter sp.],Candidatus Contendibacter sp.,279,245,2.79e-76,53.982,69.91,226,122,0,1,226,1,226,78.0,290
+ORF2,HFFPNN64016,WP_110020574.1,glutamate racemase [Plasticicumulans acidivorans],Plasticicumulans acidivorans,270,245,2.91e-76,51.046,68.2,239,122,0,1,239,1,239,82.0,290
+ORF2,HFFPNN64016,GAA6132824.1,glutamate racemase [Halopseudomonas sabulinigri],Halopseudomonas sabulinigri,261,244,3.15e-76,53.043,72.61,230,122,1,5,234,2,229,79.0,290
